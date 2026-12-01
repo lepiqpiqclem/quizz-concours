@@ -3,47 +3,70 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Révision concours PF</title>
+<meta name="color-scheme" content="light dark">
+<title>Quiz — révision concours PF</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <h1>Révision concours — ingénieur, fonction publique de la Polynésie française</h1>
-  <p class="sub"><a href="cours.html"><strong>→ Cours de première lecture</strong></a> (à lire avant le quiz). Questions sourcées. Les sujets « annale » viennent d'autres concours (attaché, CSAD) ; tout le reste est créé à partir de sources officielles.</p>
-</header>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<nav class="barre" aria-label="Sections du site">
+  <span class="marque">Concours ingénieur PF</span>
+  <a href="./" aria-current="page">Quiz</a>
+  <a href="cours.html">Cours</a>
+</nav>
 
-<main>
+<main id="contenu">
   <section id="config" aria-labelledby="cfg-title">
-    <h2 id="cfg-title">Préparer une série</h2>
+    <h1 id="cfg-title">Préparer une série</h1>
+    <p class="sub">Révision du concours d'ingénieur de la fonction publique de la Polynésie française. Première fois ? Lisez d'abord le <a href="cours.html">cours de première lecture</a>.</p>
+    <p class="sub">Questions sourcées. Les sujets « annale » viennent d'autres concours (attaché, CSAD) ; tout le reste est créé à partir de sources officielles.</p>
     <form id="filtres">
-      <fieldset><legend>Thèmes</legend><div id="themes" class="chips"></div></fieldset>
+      <fieldset><legend>Thèmes</legend>
+        <div id="themes" class="chips"></div>
+        <button type="button" id="tous" class="lien">Tout cocher / décocher</button>
+      </fieldset>
       <fieldset><legend>Mode</legend>
-        <label><input type="radio" name="mode" value="tout" checked> Tout</label>
-        <label><input type="radio" name="mode" value="ecrit"> QCM / vrai-faux</label>
-        <label><input type="radio" name="mode" value="oral"> Oral (jury, ouvertes, situations)</label>
+        <div class="segments">
+          <label><input type="radio" name="mode" value="tout" checked> Tout</label>
+          <label><input type="radio" name="mode" value="ecrit"> QCM / vrai-faux</label>
+          <label><input type="radio" name="mode" value="oral"> Oral (jury, ouvertes, situations)</label>
+        </div>
       </fieldset>
       <fieldset><legend>Options</legend>
-        <label>Difficulté
-          <select name="difficulte">
-            <option value="">toutes</option><option>facile</option><option>intermediaire</option><option>difficile</option><option>expert</option>
-          </select></label>
-        <label><input type="checkbox" name="verifiees"> Questions vérifiées seulement</label>
-        <label><input type="checkbox" name="arevoir"> À revoir seulement (ratées ou non maîtrisées)</label>
-        <label><input type="checkbox" name="annales"> Sujets d'annales seulement</label>
-        <label>Nombre <input type="number" name="nombre" value="20" min="1" max="500"></label>
+        <div class="champs">
+          <label>Difficulté
+            <select name="difficulte">
+              <option value="">toutes</option><option>facile</option><option>intermediaire</option><option>difficile</option><option>expert</option>
+            </select></label>
+          <label>Nombre de questions <input type="number" name="nombre" value="20" min="1" max="500" inputmode="numeric"></label>
+        </div>
+        <label class="case"><input type="checkbox" name="verifiees"> Questions vérifiées seulement</label>
+        <label class="case"><input type="checkbox" name="arevoir"> À revoir seulement (ratées ou non maîtrisées)</label>
+        <label class="case"><input type="checkbox" name="annales"> Sujets d'annales seulement</label>
       </fieldset>
-      <p id="compte" aria-live="polite"></p>
-      <button type="submit">Commencer</button>
-      <button type="button" id="reset" class="secondaire">Effacer ma progression</button>
+      <div class="actions">
+        <p id="compte" aria-live="polite"></p>
+        <button type="submit">Commencer</button>
+      </div>
     </form>
     <h2>Ma progression</h2>
-    <table id="stats"><thead><tr><th>Thème</th><th>Questions</th><th>Vues</th><th>Réussies / maîtrisées</th></tr></thead><tbody></tbody></table>
+    <p class="sub">Enregistrée sur ce navigateur uniquement.</p>
+    <div class="defile"><table id="stats"><thead><tr><th scope="col">Thème</th><th scope="col">Vues</th><th scope="col">Acquises</th></tr></thead><tbody></tbody></table></div>
+    <button type="button" id="reset" class="secondaire">Effacer ma progression</button>
   </section>
 
-  <section id="quiz" hidden aria-live="polite">
-    <p class="progression"><span id="pos"></span> <button type="button" id="quitter" class="secondaire">Terminer la série</button></p>
-    <article id="carte"></article>
+  <section id="quiz" hidden aria-label="Série en cours">
+    <div class="progression">
+      <p><strong id="pos"></strong> <span id="score"></span></p>
+      <button type="button" id="quitter" class="secondaire">Terminer la série</button>
+    </div>
+    <ol id="bande" class="bande" aria-hidden="true"></ol>
+    <article id="carte" tabindex="-1"></article>
   </section>
+  <p id="annonce" class="invisible" aria-live="assertive"></p>
 </main>
 <script src="app.js"></script>
 </body>

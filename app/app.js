@@ -9,7 +9,7 @@ const ORAL = new Set(["ouverte", "situation", "jury"]);
 const CLE = "quizz-concours-progression";
 const $ = (s) => document.querySelector(s);
 
-let questions = [], serie = [], pos = 0;
+let questions = [], serie = [], pos = 0, resultats = [];
 
 function lireProgression() {
   try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch { return {}; }
@@ -65,7 +65,7 @@ function majStats() {
     const qs = questions.filter((q) => q.fichier === f);
     if (!qs.length) continue;
     const vues = qs.filter((q) => prog[q.id]).length, ok = qs.filter((q) => prog[q.id]?.reussi).length;
-    tb.append(el("tr", {}, el("td", {}, nom), el("td", {}, String(qs.length)), el("td", {}, String(vues)), el("td", {}, String(ok))));
+    tb.append(el("tr", {}, el("th", { scope: "row" }, nom), el("td", {}, `${vues} / ${qs.length}`), el("td", {}, String(ok))));
   }
 }
 
@@ -98,65 +98,106 @@ function correction(q) {
 
 function suivant() {
   const fin = pos + 1 >= serie.length;
-  return el("button", { type: "button", onclick: () => (fin ? terminer() : afficher(pos + 1)) }, fin ? "Voir le bilan" : "Question suivante");
+  return el("button", { type: "button", class: "principal", onclick: () => (fin ? terminer() : afficher(pos + 1)) }, fin ? "Voir le bilan" : "Question suivante");
+}
+
+// Enregistre le résultat, met à jour la bande de progression et l'annonce lecteur d'écran.
+function resultat(q, ok, message) {
+  noter(q.id, ok);
+  resultats[pos] = ok;
+  majBande();
+  $("#annonce").textContent = message;
+}
+function majBande() {
+  const faites = resultats.filter((r) => r != null).length, bonnes = resultats.filter(Boolean).length;
+  $("#score").textContent = faites ? `· ${bonnes} réussie(s) sur ${faites}` : "";
+  $("#bande").replaceChildren(...serie.map((_, k) =>
+    el("li", { class: resultats[k] == null ? (k === pos ? "en-cours" : "") : resultats[k] ? "ok" : "ko" })));
 }
 
 function afficher(i) {
   pos = i;
   const q = serie[i], carte = $("#carte");
   $("#pos").textContent = `Question ${i + 1} / ${serie.length}`;
-  carte.replaceChildren(entete(q), el("p", { class: "enonce" }, q.enonce));
+  $("#annonce").textContent = "";
+  majBande();
+  carte.replaceChildren(entete(q), el("h2", { class: "enonce" }, q.enonce));
+  window.scrollTo(0, 0);
+  carte.focus({ preventScroll: true });
 
   if (ORAL.has(q.type)) {
-    const notes = el("textarea", { "aria-label": "Votre réponse (brouillon personnel, non conservé)", placeholder: "Préparez votre réponse ici, ou à voix haute…" });
-    const voir = el("button", { type: "button", onclick: () => {
-      voir.remove();
-      const auto = el("p", {}, "Votre auto-évaluation : ",
+    const notes = el("textarea", { id: "notes", placeholder: "Préparez votre réponse ici, ou à voix haute…" });
+    const voir = el("button", { type: "button", class: "principal", onclick: () => {
+      barre.remove();
+      const corr = correction(q);
+      const auto = el("div", { class: "barre-action auto", role: "group", "aria-label": "Votre auto-évaluation" }, el("p", {}, "Votre auto-évaluation :"),
         ...[["Maîtrisé", true], ["Partiel", false], ["À revoir", false]].map(([t, ok]) =>
-          el("button", { type: "button", class: ok ? "" : "secondaire", onclick: () => { noter(q.id, ok); auto.replaceChildren(suivant()); } }, t)));
-      carte.append(correction(q), auto);
+          el("button", { type: "button", class: ok ? "" : "secondaire", onclick: () => {
+            resultat(q, ok, `Auto-évaluation enregistrée : ${t}.`);
+            const s = suivant();
+            auto.replaceChildren(el("p", { class: "verdict" }, `Noté : ${t}`), s);
+            s.focus();
+          } }, t)));
+      carte.append(corr, auto);
+      corr.scrollIntoView({ block: "start" });
     } }, "Voir la réponse attendue");
-    carte.append(notes, voir);
-    notes.focus();
+    const barre = el("div", { class: "barre-action" }, voir);
+    carte.append(el("label", { for: "notes", class: "sub" }, "Votre brouillon (non conservé)"), notes, barre);
     return;
   }
 
   const multiple = q.type === "qcm" && q.reponses.length > 1;
   const props = el("div", { class: "props", role: "group", "aria-label": "Propositions" },
-    q.propositions.map((p, k) => el("label", {}, el("input", { type: multiple ? "checkbox" : "radio", name: "rep", value: k }), " ", p)));
+    q.propositions.map((p, k) => el("label", {}, el("input", { type: multiple ? "checkbox" : "radio", name: "rep", value: k }), el("span", {}, p))));
   if (multiple) carte.append(el("p", { class: "meta" }, "Plusieurs réponses possibles."));
   const valider = el("button", { type: "button", onclick: () => {
     const choix = [...props.querySelectorAll("input:checked")].map((x) => Number(x.value));
-    if (!choix.length) return;
+    if (!choix.length) { $("#annonce").textContent = "Choisissez au moins une proposition."; return; }
     const ok = choix.length === q.reponses.length && choix.every((c) => q.reponses.includes(c));
     props.querySelectorAll("label").forEach((l, k) => {
       l.querySelector("input").disabled = true;
-      if (q.reponses.includes(k)) l.classList.add("juste");
-      else if (choix.includes(k)) l.classList.add("faux");
+      if (q.reponses.includes(k)) { l.classList.add("juste"); l.append(el("em", {}, choix.includes(k) ? "Bonne réponse, votre choix" : "Bonne réponse")); }
+      else if (choix.includes(k)) { l.classList.add("faux"); l.append(el("em", {}, "Votre choix")); }
     });
-    noter(q.id, ok);
-    valider.replaceWith(el("p", { class: `verdict ${ok ? "ok" : "ko"}` }, ok ? "Bonne réponse" : "Réponse incorrecte"), correction(q), suivant());
+    const texte = ok ? "Bonne réponse" : "Réponse incorrecte";
+    resultat(q, ok, `${texte}. Explication ci-dessous.`);
+    const s = suivant(), verdict = el("p", { class: `verdict ${ok ? "ok" : "ko"}` }, texte);
+    barre.remove();
+    carte.append(verdict, correction(q), el("div", { class: "barre-action" }, s));
+    verdict.scrollIntoView({ block: "nearest" });
+    s.focus({ preventScroll: true });
   } }, "Valider");
-  carte.append(props, valider);
+  const barre = el("div", { class: "barre-action" }, valider);
+  valider.classList.add("principal");
+  carte.append(props, barre);
 }
 
 function terminer() {
   const prog = lireProgression(), ok = serie.filter((q) => prog[q.id]?.reussi).length;
   $("#pos").textContent = "Bilan";
-  $("#carte").replaceChildren(el("p", { class: "enonce" }, `${ok} / ${serie.length} réussies ou maîtrisées.`),
+  $("#score").textContent = "";
+  const b = el("button", { type: "button", class: "principal", onclick: retour }, "Nouvelle série");
+  $("#carte").replaceChildren(el("h2", { class: "enonce" }, `${ok} / ${serie.length} réussies ou maîtrisées.`),
     el("p", {}, "Les autres sont accessibles avec l'option « À revoir seulement »."),
-    el("button", { type: "button", onclick: retour }, "Retour"));
+    el("div", { class: "barre-action" }, b));
+  b.focus();
 }
-function retour() { $("#quiz").hidden = true; $("#config").hidden = false; majCompte(); majStats(); }
+function retour() { $("#quiz").hidden = true; $("#config").hidden = false; majCompte(); majStats(); window.scrollTo(0, 0); }
 
 $("#filtres").addEventListener("change", majCompte);
 $("#filtres").addEventListener("submit", (e) => {
   e.preventDefault();
   const n = Number(new FormData(e.target).get("nombre")) || 20;
   serie = melanger(filtrer()).slice(0, n);
-  if (!serie.length) return;
+  if (!serie.length) { $("#compte").textContent = "Aucune question ne correspond : élargissez les filtres."; return; }
+  resultats = [];
   $("#config").hidden = true; $("#quiz").hidden = false;
   afficher(0);
+});
+$("#tous").addEventListener("click", () => {
+  const cases = [...document.querySelectorAll("input[name=theme]")], tout = cases.every((c) => c.checked);
+  cases.forEach((c) => { c.checked = !tout; });
+  majCompte();
 });
 $("#quitter").addEventListener("click", () => (pos > 0 ? terminer() : retour()));
 $("#reset").addEventListener("click", () => {

@@ -3,19 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Cours — révision concours PF</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&display=swap">
 <link rel="stylesheet" href="style.css">
 <!-- shortcut: Markdown rendu via CDN, donc il faut Internet ; embarquer marked.min.js dans app/ si le site doit marcher hors ligne. -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
 </head>
 <body>
-<header>
-  <h1>Cours de première lecture</h1>
-  <p class="sub"><a href="./">← Quiz</a> · Un module par jour, puis le quiz du thème le jour même, à J+3 et à J+7.</p>
-</header>
+<a class="evitement" href="#module">Aller au contenu</a>
+<nav class="barre" aria-label="Sections du site">
+  <span class="marque">Concours ingénieur PF</span>
+  <a href="./">Quiz</a>
+  <a href="cours.html" aria-current="page">Cours</a>
+</nav>
 <main>
-  <nav aria-label="Modules"><ol id="modules" class="modules"></ol></nav>
-  <article id="module" class="cours"></article>
+  <p class="sub">Cours de première lecture : un module par jour, puis le quiz du thème le jour même, à J+3 et à J+7.</p>
+  <details id="sommaire" class="sommaire">
+    <summary>Modules — <span id="actuel"></span></summary>
+    <nav aria-label="Modules"><ol id="modules" class="modules"></ol></nav>
+  </details>
+  <article id="module" class="cours" tabindex="-1"></article>
+  <nav class="suite" aria-label="Module précédent ou suivant"><span id="prec"></span><span id="suiv"></span></nav>
 </main>
 <script>
 "use strict";
@@ -28,17 +39,33 @@ const MODULES = [
   ["09-demographie-societe", "Démographie et société"], ["10-geographie-culture", "Géographie et culture"],
   ["11-environnement", "Environnement"], ["12-actualite-2026", "Actualité 2026"], ["13-reussir-entretien", "Réussir l'entretien"],
 ];
-const liste = document.getElementById("modules"), art = document.getElementById("module");
-for (const [f, nom] of MODULES) {
+const titre = ([f, nom]) => (f === "README" ? "" : f.slice(0, 2) + " · ") + nom;
+const liste = document.getElementById("modules"), art = document.getElementById("module"), sommaire = document.getElementById("sommaire");
+for (const m of MODULES) {
   const a = document.createElement("a");
-  a.href = "#" + f; a.textContent = (f === "README" ? "" : f.slice(0, 2) + " · ") + nom;
+  a.href = "#" + m[0]; a.textContent = titre(m);
   const li = document.createElement("li");
   li.append(a); liste.append(li);
 }
+const large = matchMedia("(min-width: 960px)");
+function lien(id, i, sens) {
+  const zone = document.getElementById(id);
+  zone.replaceChildren();
+  if (!MODULES[i]) return;
+  const a = document.createElement("a");
+  a.href = "#" + MODULES[i][0]; a.className = "bouton-lien";
+  a.textContent = `${sens} ${titre(MODULES[i])}`;
+  zone.append(a);
+}
 async function afficher() {
   const f = decodeURIComponent(location.hash.slice(1)) || "README";
-  if (!MODULES.some(([m]) => m === f)) { art.textContent = "Module inconnu."; return; }
+  const i = MODULES.findIndex(([m]) => m === f);
+  sommaire.open = large.matches;
+  if (i < 0) { art.textContent = "Module inconnu. Choisissez-en un dans la liste des modules."; sommaire.open = true; return; }
   for (const a of liste.querySelectorAll("a")) a.toggleAttribute("aria-current", a.hash === "#" + f);
+  document.getElementById("actuel").textContent = titre(MODULES[i]);
+  document.title = `${MODULES[i][1]} — cours concours PF`;
+  lien("prec", i - 1, "Précédent :"); lien("suiv", i + 1, "Suivant :");
   try {
     const r = await fetch(`../cours/${f}.md`);
     if (!r.ok) throw new Error(r.status);
@@ -49,6 +76,7 @@ async function afficher() {
     for (const n of art.querySelectorAll("a[href^='img/']")) n.href = "../cours/" + n.getAttribute("href");
   } catch { art.textContent = "Module pas encore disponible."; }
   window.scrollTo(0, 0);
+  if (location.hash) art.focus({ preventScroll: true });
 }
 addEventListener("hashchange", afficher);
 afficher();
