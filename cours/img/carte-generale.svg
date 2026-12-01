@@ -45,9 +45,10 @@
 <text class="mut s" x="40" y="357">…</text>
 <rect class="box" x="25" y="385" width="230" height="120" rx="6"/>
 <text class="ink b" x="140" y="410" text-anchor="middle">Les juges</text>
-<text class="ink" x="40" y="436">• Tribunal administratif de la PF</text>
-<text class="ink" x="40" y="460">• Chambre territoriale des comptes</text>
-<text class="ink" x="40" y="484">• Conseil d'État (à Paris)</text>
+<text class="ink" x="40" y="434">• Tribunal administratif</text>
+<text class="ink" x="40" y="456">• Chambre territoriale</text>
+<text class="ink" x="52" y="474">des comptes</text>
+<text class="ink" x="40" y="496">• Conseil d'État (à Paris)</text>
 
 <!-- Pays -->
 <rect class="pays" x="290" y="100" width="320" height="460" rx="10" stroke-width="2"/>
@@ -63,7 +64,8 @@
 <path class="ln" d="M370 270V306" marker-end="url(#fl)"/>
 <text class="mut s" x="364" y="293" text-anchor="end">élit</text>
 <path class="ln" d="M430 306V272" marker-end="url(#fl)"/>
-<text class="mut s" x="437" y="293">peut renverser</text>
+<text class="mut s" x="437" y="287">peut</text>
+<text class="mut s" x="437" y="301">renverser</text>
 <rect class="box" x="305" y="308" width="190" height="50" rx="6"/>
 <text class="ink b" x="400" y="329" text-anchor="middle">PRÉSIDENT</text>
 <text class="mut s" x="400" y="348" text-anchor="middle">+ gouvernement (ministres)</text>
@@ -71,15 +73,15 @@
 <text class="mut s" x="408" y="376">dirige</text>
 <rect class="box" x="305" y="386" width="190" height="160" rx="6"/>
 <text class="ink b" x="400" y="408" text-anchor="middle">ADMINISTRATION</text>
-<text class="ink s" x="318" y="432">• ~50 services (directions)</text>
-<text class="ink s" x="318" y="454">• 12 établissements publics</text>
+<text class="ink s" x="400" y="432" text-anchor="middle">~50 services (directions)</text>
+<text class="ink s" x="400" y="454" text-anchor="middle">12 établissements publics</text>
 <rect class="moi" x="330" y="464" width="140" height="34" rx="17"/>
 <text class="moi-t b" x="400" y="486" text-anchor="middle">ISPF ← toi</text>
-<text class="ink s" x="318" y="526">• fonction publique de la PF</text>
-<rect class="box" x="508" y="240" width="92" height="70" rx="6"/>
-<text class="ink b" x="554" y="262" text-anchor="middle">CESEC</text>
-<text class="mut s" x="554" y="281" text-anchor="middle">société civile</text>
-<text class="mut s" x="554" y="298" text-anchor="middle">donne des avis</text>
+<text class="ink s" x="400" y="526" text-anchor="middle">fonction publique de la PF</text>
+<rect class="box" x="504" y="240" width="102" height="70" rx="6"/>
+<text class="ink b" x="555" y="262" text-anchor="middle">CESEC</text>
+<text class="mut s" x="555" y="281" text-anchor="middle">société civile</text>
+<text class="mut s" x="555" y="298" text-anchor="middle">donne des avis</text>
 
 <!-- Communes -->
 <rect class="com" x="630" y="100" width="260" height="460" rx="10" stroke-width="2"/>
@@ -88,7 +90,7 @@
 <rect class="box" x="645" y="160" width="230" height="135" rx="6"/>
 <text class="ink b" x="760" y="185" text-anchor="middle">Leurs missions</text>
 <text class="ink" x="660" y="212">• eau potable, déchets</text>
-<text class="ink" x="660" y="236">• écoles primaires</text>
+<text class="ink" x="660" y="236">• bâtiments des écoles</text>
 <text class="ink" x="660" y="260">• police municipale</text>
 <text class="mut s" x="660" y="282">…</text>
 <rect class="box" x="645" y="310" width="230" height="60" rx="6"/>
@@ -101,5 +103,5 @@
 <!-- Contrôle de légalité -->
 <path class="ctl" d="M140 560V588H400V562" marker-end="url(#fr)"/>
 <text class="ctl-t b s" x="450" y="608" text-anchor="middle">Contrôle de légalité : le haut-commissaire saisit le juge</text>
-<text class="ctl-t s" x="450" y="624" text-anchor="middle">si un acte du Pays est illégal</text>
+<text class="ctl-t s" x="450" y="624" text-anchor="middle">si un acte du Pays est illégal ; seul le juge peut l'annuler</text>
 </svg>

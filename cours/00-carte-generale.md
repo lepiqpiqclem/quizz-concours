@@ -33,9 +33,9 @@ On dit **compétence d'attribution** pour l'État et **compétence de droit comm
 - **À gauche, l'État sur place**. Il n'agit que dans les matières de sa liste : justice, police, défense, monnaie, recensement… Le **haut-commissaire** le représente. Les **juges** (tribunal administratif, chambre territoriale des comptes, Conseil d'État à Paris) relèvent de l'État.
 - **Au centre, le Pays**. C'est lui qui fait tout le reste. Les électeurs élisent l'**assemblée** pour 5 ans. L'assemblée élit le **Président**, qui forme son gouvernement, et elle peut le renverser. Le gouvernement dirige l'**administration du Pays**, dont fait partie l'**ISPF**, ton futur employeur. Le **CESEC** ne décide pas : il donne des avis.
 - **À droite, les 48 communes**. Elles assurent les services de proximité. Leurs règles sont fixées par l'**État**, et une partie de leur argent vient du **Pays** (FIP).
-- **En bas, en rouge** : le contrôle de légalité. Si un acte du Pays est illégal, le haut-commissaire saisit le juge.
+- **En bas, en rouge** : le contrôle de légalité. Si un acte du Pays est illégal, le haut-commissaire saisit le juge. Lui ne peut pas l'annuler : seul le juge le peut.
 
-(→ inst-01, inst-02, inst-07, inst-08, adm-08, geo-07)
+(→ inst-01, inst-02, inst-03, inst-04, inst-06, inst-07, inst-08, adm-08, geo-07)
 
 ---
 
