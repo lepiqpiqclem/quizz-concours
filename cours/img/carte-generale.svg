@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 630" font-family="system-ui, -apple-system, Segoe UI, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Carte générale : la République, l'État sur place, le Pays et les 48 communes</title>
+<style>
+  .bg{fill:#ffffff} .ink{fill:#1d1d1b} .mut{fill:#5d5d58} .ln{stroke:#6f6c63;fill:none;stroke-width:1.6}
+  .etat{fill:#e7eef6;stroke:#2f5f8a} .etat-t{fill:#2f5f8a}
+  .pays{fill:#e8f2f1;stroke:#0b6e69} .pays-t{fill:#0b6e69}
+  .com{fill:#f6efe2;stroke:#8a5a00} .com-t{fill:#8a5a00}
+  .box{fill:#ffffff;stroke:#b9b5aa} .rep{fill:#f1efe8;stroke:#6f6c63}
+  .moi{fill:#0b6e69} .moi-t{fill:#ffffff} .ctl{stroke:#b3261e;fill:none;stroke-width:2} .ctl-t{fill:#b3261e}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#22221f} .ink{fill:#ecebe6} .mut{fill:#a8a69f} .ln{stroke:#a8a69f}
+    .etat{fill:#1d2a36;stroke:#7fb0dc} .etat-t{fill:#9cc4e8}
+    .pays{fill:#1f3432;stroke:#4fc1b9} .pays-t{fill:#4fc1b9}
+    .com{fill:#33291a;stroke:#e3b456} .com-t{fill:#e3b456}
+    .box{fill:#2b2b27;stroke:#4a4943} .rep{fill:#2b2b27;stroke:#a8a69f}
+    .moi{fill:#4fc1b9} .moi-t{fill:#161615} .ctl{stroke:#f08b84} .ctl-t{fill:#f08b84}
+  }
+  text{font-size:14px} .h{font-size:17px;font-weight:700} .b{font-weight:700} .s{font-size:12.5px}
+</style>
+<defs>
+  <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6f6c63"/></marker>
+  <marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker>
+</defs>
+<rect class="bg" width="900" height="630" rx="10"/>
+
+<!-- République -->
+<rect class="rep" x="250" y="10" width="400" height="56" rx="8" stroke-width="1.5"/>
+<text class="ink h" x="450" y="34" text-anchor="middle">RÉPUBLIQUE FRANÇAISE</text>
+<text class="mut s" x="450" y="54" text-anchor="middle">Constitution, art. 74 + loi organique de 2004</text>
+<path class="ln" d="M450 66V82M140 82H760M450 82V98" marker-end="url(#fl)"/>
+<path class="ln" d="M140 82V98" marker-end="url(#fl)"/><path class="ln" d="M760 82V98" marker-end="url(#fl)"/>
+
+<!-- État sur place -->
+<rect class="etat" x="10" y="100" width="260" height="460" rx="10" stroke-width="2"/>
+<text class="etat-t h" x="140" y="126" text-anchor="middle">L'ÉTAT SUR PLACE</text>
+<text class="mut s" x="140" y="144" text-anchor="middle">compétence d'attribution : une liste</text>
+<rect class="box" x="25" y="160" width="230" height="60" rx="6"/>
+<text class="ink b" x="140" y="185" text-anchor="middle">Haut-commissaire</text>
+<text class="mut s" x="140" y="205" text-anchor="middle">représente l'État</text>
+<rect class="box" x="25" y="235" width="230" height="135" rx="6"/>
+<text class="ink b" x="140" y="260" text-anchor="middle">Services de l'État</text>
+<text class="ink" x="40" y="287">• justice, police, défense</text>
+<text class="ink" x="40" y="311">• monnaie</text>
+<text class="ink" x="40" y="335">• recensement (INSEE)</text>
+<text class="mut s" x="40" y="357">…</text>
+<rect class="box" x="25" y="385" width="230" height="120" rx="6"/>
+<text class="ink b" x="140" y="410" text-anchor="middle">Les juges</text>
+<text class="ink" x="40" y="436">• Tribunal administratif de la PF</text>
+<text class="ink" x="40" y="460">• Chambre territoriale des comptes</text>
+<text class="ink" x="40" y="484">• Conseil d'État (à Paris)</text>
+
+<!-- Pays -->
+<rect class="pays" x="290" y="100" width="320" height="460" rx="10" stroke-width="2"/>
+<text class="pays-t h" x="450" y="126" text-anchor="middle">LE PAYS (la PF)</text>
+<text class="mut s" x="450" y="144" text-anchor="middle">compétence de droit commun : tout le reste</text>
+<rect class="box" x="340" y="158" width="120" height="32" rx="16"/>
+<text class="ink b" x="400" y="179" text-anchor="middle">Électeurs</text>
+<path class="ln" d="M400 190V222" marker-end="url(#fl)"/>
+<text class="mut s" x="408" y="211">élisent (5 ans)</text>
+<rect class="box" x="305" y="224" width="190" height="46" rx="6"/>
+<text class="ink b" x="400" y="245" text-anchor="middle">ASSEMBLÉE</text>
+<text class="mut s" x="400" y="262" text-anchor="middle">57 représentants</text>
+<path class="ln" d="M370 270V306" marker-end="url(#fl)"/>
+<text class="mut s" x="364" y="293" text-anchor="end">élit</text>
+<path class="ln" d="M430 306V272" marker-end="url(#fl)"/>
+<text class="mut s" x="437" y="293">peut renverser</text>
+<rect class="box" x="305" y="308" width="190" height="50" rx="6"/>
+<text class="ink b" x="400" y="329" text-anchor="middle">PRÉSIDENT</text>
+<text class="mut s" x="400" y="348" text-anchor="middle">+ gouvernement (ministres)</text>
+<path class="ln" d="M400 358V384" marker-end="url(#fl)"/>
+<text class="mut s" x="408" y="376">dirige</text>
+<rect class="box" x="305" y="386" width="190" height="160" rx="6"/>
+<text class="ink b" x="400" y="408" text-anchor="middle">ADMINISTRATION</text>
+<text class="ink s" x="318" y="432">• ~50 services (directions)</text>
+<text class="ink s" x="318" y="454">• 12 établissements publics</text>
+<rect class="moi" x="330" y="464" width="140" height="34" rx="17"/>
+<text class="moi-t b" x="400" y="486" text-anchor="middle">ISPF ← toi</text>
+<text class="ink s" x="318" y="526">• fonction publique de la PF</text>
+<rect class="box" x="508" y="240" width="92" height="70" rx="6"/>
+<text class="ink b" x="554" y="262" text-anchor="middle">CESEC</text>
+<text class="mut s" x="554" y="281" text-anchor="middle">société civile</text>
+<text class="mut s" x="554" y="298" text-anchor="middle">donne des avis</text>
+
+<!-- Communes -->
+<rect class="com" x="630" y="100" width="260" height="460" rx="10" stroke-width="2"/>
+<text class="com-t h" x="760" y="126" text-anchor="middle">48 COMMUNES</text>
+<text class="mut s" x="760" y="144" text-anchor="middle">maires et conseils municipaux</text>
+<rect class="box" x="645" y="160" width="230" height="135" rx="6"/>
+<text class="ink b" x="760" y="185" text-anchor="middle">Leurs missions</text>
+<text class="ink" x="660" y="212">• eau potable, déchets</text>
+<text class="ink" x="660" y="236">• écoles primaires</text>
+<text class="ink" x="660" y="260">• police municipale</text>
+<text class="mut s" x="660" y="282">…</text>
+<rect class="box" x="645" y="310" width="230" height="60" rx="6"/>
+<text class="ink b" x="760" y="335" text-anchor="middle">Leurs règles</text>
+<text class="mut s" x="760" y="355" text-anchor="middle">fixées par l'ÉTAT</text>
+<rect class="box" x="645" y="385" width="230" height="60" rx="6"/>
+<text class="ink b" x="760" y="410" text-anchor="middle">Leur argent</text>
+<text class="mut s" x="760" y="430" text-anchor="middle">en partie du PAYS (fonds FIP)</text>
+
+<!-- Contrôle de légalité -->
+<path class="ctl" d="M140 560V588H400V562" marker-end="url(#fr)"/>
+<text class="ctl-t b s" x="450" y="608" text-anchor="middle">Contrôle de légalité : le haut-commissaire saisit le juge</text>
+<text class="ctl-t s" x="450" y="624" text-anchor="middle">si un acte du Pays est illégal</text>
+</svg>

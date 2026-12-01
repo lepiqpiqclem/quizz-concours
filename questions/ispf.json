@@ -1,0 +1,2714 @@
+[
+  {
+    "id": "ispf-q001",
+    "theme": "ispf",
+    "sous_theme": "creation",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Par quel texte l'institut statistique de la Polynésie française (alors Institut territorial de la statistique) a-t-il été créé ?",
+    "propositions": [
+      "L'arrêté n° 770 CM du 13 août 1985",
+      "La délibération n° 99-57 APF du 22 avril 1999",
+      "La délibération n° 76-50 du 9 juillet 1976",
+      "L'arrêté n° 991 CM du 3 juillet 2025"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "L'institut a été créé par la délibération n° 76-50 du 9 juillet 1976 de l'Assemblée territoriale. L'arrêté n° 770 CM de 1985 est le texte d'organisation, la délibération n° 99-57 APF de 1999 l'a renommé ISPF, et l'arrêté n° 991 CM de 2025 a réécrit ses missions : aucun de ces textes n'est l'acte de création.",
+    "erreurs_frequentes": [
+      "Confondre le texte de création (1976) avec le texte d'organisation (1985) ou le changement de nom (1999)."
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "intitulé et art. 1er"
+      },
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "historique"
+      }
+    ],
+    "fiche": "ispf-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q002",
+    "theme": "ispf",
+    "sous_theme": "debut-activite",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Pourquoi l'institut créé en 1976 n'a-t-il réellement commencé à fonctionner qu'en 1980 ?",
+    "propositions": [
+      "Parce qu'il attendait le statut d'autonomie de 2004",
+      "Parce que la compétence statistique (hors recensement) n'a été transférée au Territoire qu'en 1980",
+      "Parce que le recensement de la population lui a été transféré en 1980",
+      "Parce qu'il a changé de nom en 1980 pour devenir l'ISPF"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "L'institut commence ses activités en 1980, après le transfert de la compétence statistique au Territoire, recensement de la population excepté. Création juridique (1976) et transfert de compétence (1980) sont deux étapes distinctes. Le changement de nom date de 1999, le statut d'autonomie de 2004 est bien postérieur, et le recensement n'a jamais été transféré.",
+    "sources": [
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "historique"
+      },
+      {
+        "titre": "L'ISPF, trente ans de statistiques publiques (Points forts n° 9/2010)",
+        "url": "https://data.ispf.pf/docs/default-source/publi-pf-bilans-et-etudes/PF_2010_n09_Trente_ans_de_statistiques_publiques.pdf",
+        "precision": "chronologie"
+      }
+    ],
+    "fiche": "ispf-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q003",
+    "theme": "ispf",
+    "sous_theme": "nom-ispf",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "En 1999, l'ITSTAT a été dissous et remplacé par un nouvel établissement, l'ISPF.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La délibération n° 99-57 APF du 22 avril 1999 a seulement modifié le nom (et réécrit l'art. 1er de la délibération 76-50) : l'ITSTAT et l'ISPF sont le même établissement public.",
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 1er, rédaction 99-57 APF"
+      },
+      {
+        "titre": "L'ISPF, trente ans de statistiques publiques (Points forts n° 9/2010)",
+        "url": "https://data.ispf.pf/docs/default-source/publi-pf-bilans-et-etudes/PF_2010_n09_Trente_ans_de_statistiques_publiques.pdf",
+        "precision": "chronologie"
+      }
+    ],
+    "fiche": "ispf-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q004",
+    "theme": "ispf",
+    "sous_theme": "recensement",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel recensement de la population a été le premier et le dernier réalisé par l'ITSTAT sur financement territorial ?",
+    "propositions": [
+      "1983",
+      "1996",
+      "2022",
+      "1988"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Selon la publication de l'ISPF de 2010, le RP de 1988 est « le premier et le dernier » réalisé par l'ITSTAT sur financement territorial. Les suivants (1996, 2002, 2007…) ont été faits en partenariat avec l'INSEE et financés par l'État ; 1983 précède cette opération et 2022 est un RP de l'INSEE.",
+    "sources": [
+      {
+        "titre": "L'ISPF, trente ans de statistiques publiques (Points forts n° 9/2010)",
+        "url": "https://data.ispf.pf/docs/default-source/publi-pf-bilans-et-etudes/PF_2010_n09_Trente_ans_de_statistiques_publiques.pdf",
+        "precision": "chronologie et partie recensements"
+      }
+    ],
+    "fiche": "ispf-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q005",
+    "theme": "ispf",
+    "sous_theme": "raison-d-etre",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "Pourquoi la Polynésie française dispose-t-elle de son propre institut statistique, alors que les départements d'outre-mer dépendent de l'INSEE ?",
+    "explication": "La compétence statistique a été transférée au Territoire en 1980, dans la logique de l'autonomie, à l'exception du recensement qui reste à l'État (INSEE). Le Pays exerce des compétences économiques et fiscales propres et a besoin d'indicateurs adaptés (PIB, prix, emploi, tourisme). L'institut reste adossé à l'INSEE (cadres détachés, partenariat RP).",
+    "points_cles": [
+      "Transfert de la compétence statistique au Territoire en 1980",
+      "Recensement exclu du transfert : il reste à l'État (INSEE)",
+      "Besoin d'indicateurs propres pour les compétences du Pays (PIB, prix, emploi, tourisme)",
+      "Adossement durable à l'INSEE (cadres détachés)"
+    ],
+    "relances": [
+      "Quelle différence avec la situation d'un DOM ?",
+      "Quelles étapes de modernisation numérique connaissez-vous dans l'histoire de l'ISPF ?"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "historique, missions"
+      },
+      {
+        "titre": "L'ISPF, trente ans de statistiques publiques (Points forts n° 9/2010)",
+        "url": "https://data.ispf.pf/docs/default-source/publi-pf-bilans-et-etudes/PF_2010_n09_Trente_ans_de_statistiques_publiques.pdf",
+        "precision": "contexte de création"
+      }
+    ],
+    "fiche": "ispf-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q006",
+    "theme": "ispf",
+    "sous_theme": "statut-epa",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel est le statut juridique de l'ISPF ?",
+    "propositions": [
+      "Un établissement public administratif de la Polynésie française",
+      "Une direction régionale de l'INSEE",
+      "Un service du Haut-commissariat de la République",
+      "Un groupement d'intérêt public entre l'État et le Pays"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "L'ISPF est un établissement public administratif du Pays, doté de la personnalité morale et de l'autonomie financière (art. 1er de la délibération 76-50). Ce n'est ni un service de l'État, ni une direction régionale de l'INSEE (il n'en existe pas en PF), ni un service déconcentré du Haut-commissariat.",
+    "erreurs_frequentes": [
+      "Présenter l'ISPF comme une antenne de l'INSEE."
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 1er"
+      },
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "présentation"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'APF - Année 2025, fiche 3.6.1.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6.1.10_EPA_ISPF_Institut_statistique.pdf",
+        "precision": "rubrique 3.6.1 EPA"
+      }
+    ],
+    "fiche": "ispf-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q007",
+    "theme": "ispf",
+    "sous_theme": "texte-organisation",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel texte fixe l'organisation et le fonctionnement de l'ISPF (conseil d'administration, directeur, personnel) ?",
+    "propositions": [
+      "La loi n° 51-711 du 7 juin 1951",
+      "L'arrêté n° 1025/CM du 27 août 1986",
+      "La délibération n° 76-50 du 9 juillet 1976, seule",
+      "L'arrêté n° 770 CM du 13 août 1985 modifié"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "L'art. 10 de la délibération 76-50 renvoie à un arrêté pris en conseil des ministres : c'est l'arrêté n° 770 CM du 13 août 1985 modifié (dernière modification par l'arrêté n° 2282 CM du 21 novembre 2025). La délibération 76-50 porte création et missions ; l'arrêté n° 1025/CM de 1986 crée le RTE ; la loi de 1951 est la loi d'État sur le secret statistique.",
+    "sources": [
+      {
+        "titre": "Arrêté n° 770 CM du 13 août 1985 relatif à l'organisation, au fonctionnement et aux règles financières, budgétaires et comptables de l'institut territorial de la statistique (version consolidée au 25/11/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=157117",
+        "precision": "titres I et II"
+      },
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 10"
+      }
+    ],
+    "fiche": "ispf-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q008",
+    "theme": "ispf",
+    "sous_theme": "missions-2025",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "L'article 2 de la délibération 76-50, qui fixe les missions de l'ISPF, a été entièrement réécrit par l'arrêté n° 991 CM du 3 juillet 2025.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. L'arrêté n° 991 CM du 3 juillet 2025 (JOPF n° 159 du 08/07/2025) a remplacé l'ancienne liste des missions par 12 missions, avec une référence explicite aux principes fondamentaux de la statistique officielle de l'ONU.",
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 2, rédaction arrêté n° 991 CM"
+      }
+    ],
+    "fiche": "ispf-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q009",
+    "theme": "ispf",
+    "sous_theme": "missions-2025",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "qcm",
+    "enonce": "Laquelle de ces missions a été supprimée de l'article 2 de la délibération 76-50 par la réforme de juillet 2025 ?",
+    "propositions": [
+      "Tenir un répertoire d'entreprises compatible avec les normes de Sirene",
+      "Assurer la coordination de l'emploi des moyens mécanographiques ou informatiques du secteur public",
+      "Élaborer les comptes macroéconomiques permettant d'estimer le PIB",
+      "Rendre publics les résultats conformément au secret statistique"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "La réforme de 2025 a supprimé la coordination « de l'emploi des moyens mécanographiques ou informatiques du secteur public », ainsi que l'« inventaire permanent de l'économie ». Le répertoire compatible Sirene, les comptes macroéconomiques (PIB, SCN) et la diffusion conforme au secret et à la protection des données figurent au contraire dans la rédaction en vigueur.",
+    "erreurs_frequentes": [
+      "Citer l'ancienne liste des missions comme si elle était en vigueur."
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 2 en vigueur"
+      },
+      {
+        "titre": "Rapport du Président à l'APF (exercice 2024), fiche 9.3.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/02/9.3.10-INSTITUT-DE-LA-STATISTIQUE-DE-LA-POLYNESIE-FRANCAISE-_ISPF_.pdf",
+        "precision": "ancienne rédaction reproduite"
+      }
+    ],
+    "fiche": "ispf-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q010",
+    "theme": "ispf",
+    "sous_theme": "reforme-2025",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Qu'a changé la réécriture des missions de l'ISPF en 2025, et en quoi cela concerne-t-il un futur ingénieur développeur de l'institut ?",
+    "explication": "La réforme (arrêté n° 991 CM du 3/07/2025) aligne l'ISPF sur les standards internationaux : principes de l'ONU, système de comptabilité nationale, répertoire compatible Sirene, diffusion conforme au secret et à la protection des données. Elle limite la coordination statistique aux demandes du Pays et supprime des missions historiques, dont la coordination des moyens informatiques du secteur public. Pour un développeur : l'informatique de l'ISPF se recentre sur ses propres chaînes (collecte, traitement, répertoires, diffusion, sécurité), la stratégie numérique transversale relevant d'autres services du Pays ; l'exigence Sirene et la protection des données deviennent des contraintes de conception.",
+    "points_cles": [
+      "Référence aux principes fondamentaux de l'ONU",
+      "Comptes macroéconomiques dans le cadre du SCN",
+      "Répertoire compatible Sirene : contrainte d'interopérabilité",
+      "Diffusion conforme au secret et à la protection des données",
+      "Coordination « sur demande du pays » ; abandon de la coordination informatique du secteur public",
+      "Conséquence : SI recentré sur les besoins propres de l'ISPF"
+    ],
+    "relances": [
+      "Quel texte a opéré cette réforme ?",
+      "Concrètement, que suppose la compatibilité avec Sirene pour le RTE ?"
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 2, rédaction 2025"
+      },
+      {
+        "titre": "Rapport du Président à l'APF (exercice 2024), fiche 9.3.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/02/9.3.10-INSTITUT-DE-LA-STATISTIQUE-DE-LA-POLYNESIE-FRANCAISE-_ISPF_.pdf",
+        "precision": "ancienne rédaction"
+      }
+    ],
+    "fiche": "ispf-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q011",
+    "theme": "ispf",
+    "sous_theme": "hierarchie-normes",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Décrivez l'architecture des textes qui régissent l'ISPF et le rôle respectif de l'Assemblée et du conseil des ministres.",
+    "explication": "La délibération n° 76-50 du 9/07/1976 (acte de l'Assemblée territoriale, aujourd'hui APF) crée l'établissement, fixe ses missions (art. 2) et le régime des enquêtes, de l'obligation de réponse et du secret (art. 3 à 8). L'arrêté n° 770 CM de 1985, pris en conseil des ministres en application de l'art. 10, fixe l'organisation (CA, directeur, personnel). Depuis 2012, des arrêtés CM (1702 CM, 958 CM, 991 CM) ont modifié la délibération elle-même ; le fondement de cette compétence n'a pas été vérifié dans le corpus et peut être mentionné comme point d'interrogation. Les délibérations du CA (budget, programme d'enquêtes) ne s'appliquent qu'une fois rendues exécutoires par arrêté CM.",
+    "points_cles": [
+      "Délibération 76-50 : création, missions, enquêtes et secret",
+      "Arrêté 770 CM : organisation et fonctionnement (art. 10)",
+      "Modifications de la délibération par arrêtés CM depuis 2012 (fondement non vérifié)",
+      "Délibérations du CA rendues exécutoires par arrêté CM",
+      "Un arrêté CM est un acte du gouvernement du Pays, pas de l'État"
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 1er à 10 et liste des modifications"
+      },
+      {
+        "titre": "Arrêté n° 770 CM du 13 août 1985 relatif à l'organisation, au fonctionnement et aux règles financières, budgétaires et comptables de l'institut territorial de la statistique (version consolidée au 25/11/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=157117",
+        "precision": "arrêté 770 CM"
+      },
+      {
+        "titre": "Arrêté n° 48 CM du 16 janvier 2026 rendant exécutoire la délibération n° 12-2025 ISPF du 5 décembre 2025 (programme d'enquêtes 2026), JOPF n° 14 du 19/01/2026",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1035249",
+        "precision": "force exécutoire du programme d'enquêtes"
+      }
+    ],
+    "fiche": "ispf-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q012",
+    "theme": "ispf",
+    "sous_theme": "conseil-administration",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Qui préside le conseil d'administration de l'ISPF ?",
+    "propositions": [
+      "Le directeur de l'ISPF",
+      "Le ministre chargé du tourisme",
+      "Le ministre chargé de l'économie",
+      "Le directeur de l'IEOM"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Selon l'art. 2 de l'arrêté n° 770 CM, le ministre chargé de l'économie préside le CA ; le ministre chargé du tourisme en est vice-président. Le directeur de l'ISPF n'a que voix consultative, et le directeur de l'IEOM est un simple membre.",
+    "erreurs_frequentes": [
+      "Croire que le directeur préside le CA."
+    ],
+    "sources": [
+      {
+        "titre": "Arrêté n° 770 CM du 13 août 1985 relatif à l'organisation, au fonctionnement et aux règles financières, budgétaires et comptables de l'institut territorial de la statistique (version consolidée au 25/11/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=157117",
+        "precision": "art. 2 et 4"
+      }
+    ],
+    "fiche": "ispf-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q013",
+    "theme": "ispf",
+    "sous_theme": "conseil-administration",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Combien de membres ayant voix délibérative compte le conseil d'administration de l'ISPF dans sa rédaction en vigueur ?",
+    "propositions": [
+      "8",
+      "6",
+      "10",
+      "12"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Le CA compte 8 membres (art. 2 de l'arrêté n° 770 CM, rédaction de l'arrêté n° 1163 CM du 24 juin 2021) : trois ministres (économie, tourisme, modernisation), un représentant de l'APF, du CESEC, de la CCISM, le directeur de l'IEOM et celui de la CPS.",
+    "sources": [
+      {
+        "titre": "Arrêté n° 770 CM du 13 août 1985 relatif à l'organisation, au fonctionnement et aux règles financières, budgétaires et comptables de l'institut territorial de la statistique (version consolidée au 25/11/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=157117",
+        "precision": "art. 2"
+      }
+    ],
+    "fiche": "ispf-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q014",
+    "theme": "ispf",
+    "sous_theme": "directeur",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Le directeur de l'ISPF siège au conseil d'administration avec voix délibérative.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Le directeur, l'agent comptable et le représentant du personnel siègent avec voix consultative (art. 4 de l'arrêté 770 CM). Le directeur est ordonnateur, nomme les agents et représente l'institut en justice (art. 14), mais ne vote pas au CA.",
+    "sources": [
+      {
+        "titre": "Arrêté n° 770 CM du 13 août 1985 relatif à l'organisation, au fonctionnement et aux règles financières, budgétaires et comptables de l'institut territorial de la statistique (version consolidée au 25/11/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=157117",
+        "precision": "art. 4 et 14"
+      }
+    ],
+    "fiche": "ispf-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q015",
+    "theme": "ispf",
+    "sous_theme": "nomination",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Selon les visas de l'arrêté nommant le directeur actuel de l'ISPF, en fonction depuis le 15 juillet 2025, quelle procédure a été suivie ?",
+    "propositions": [
+      "Nomination par décret du Premier ministre sur proposition de l'INSEE",
+      "Nomination par le haut-commissaire après avis du CA",
+      "Arrêté en conseil des ministres, sur proposition du CA et après avis de la CCBF de l'APF",
+      "Élection par le CA parmi les agents de catégorie A"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "L'arrêté de nomination de M. Hugues Horatius-Clovis vise une délibération du CA proposant la nomination (n° 3-2025 ISPF), puis l'avis de la commission de contrôle budgétaire et financier (CCBF) de l'APF ; la nomination est prononcée par arrêté en conseil des ministres. Ni le haut-commissaire, ni l'INSEE, ni une élection par le CA n'interviennent dans cette procédure.",
+    "erreurs_frequentes": [
+      "Confondre la date d'effet (15/07/2025) et la date de signature de l'arrêté."
+    ],
+    "sources": [
+      {
+        "titre": "Arrêté n° 634 CM du 9 mai 2025 portant nomination de M. Hugues HORATIUS-CLOVIS en qualité de directeur de l'ISPF (JOPF n° 106 du 13/05/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1020046",
+        "precision": "visas et art. 1er"
+      }
+    ],
+    "fiche": "ispf-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigee : explication alignée sur le distracteur D (élection), pas de concours dans les propositions)"
+  },
+  {
+    "id": "ispf-q016",
+    "theme": "ispf",
+    "sous_theme": "independance",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Comment l'indépendance professionnelle de l'ISPF est-elle garantie, et quelles en sont les limites ?",
+    "explication": "Garanties surtout pratiques : direction et soutien technique assurés par des cadres INSEE détachés « afin de garantir l'indépendance professionnelle » ; principes fondamentaux de l'ONU inscrits dans les missions depuis 2025 ; secret statistique inscrit dans la délibération 76-50 ; calendrier public (IPC le 20 du mois). Limites : le CA est présidé par le ministre de l'économie, le conseil des ministres rend exécutoires budget et programme d'enquêtes, et il n'existe pas d'équivalent local de l'Autorité de la statistique publique.",
+    "points_cles": [
+      "Cadres INSEE détachés à la direction",
+      "Principes de l'ONU dans l'art. 2 depuis 2025",
+      "Secret statistique dans les textes",
+      "Calendrier de diffusion public",
+      "Limite : CA présidé par un ministre",
+      "Limite : pas d'autorité indépendante de la statistique en PF"
+    ],
+    "relances": [
+      "Que propose le code de bonnes pratiques européen sur ce point ?",
+      "Un ministre vous demande de décaler une publication défavorable : que répondez-vous ?"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "direction"
+      },
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 2 et 7"
+      },
+      {
+        "titre": "Arrêté n° 770 CM du 13 août 1985 relatif à l'organisation, au fonctionnement et aux règles financières, budgétaires et comptables de l'institut territorial de la statistique (version consolidée au 25/11/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=157117",
+        "precision": "art. 2"
+      },
+      {
+        "titre": "ISPF - Thème Prix (IPC)",
+        "url": "https://www.ispf.pf/themes/prix",
+        "precision": "calendrier IPC"
+      }
+    ],
+    "fiche": "ispf-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q017",
+    "theme": "ispf",
+    "sous_theme": "departements",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Combien de départements compte l'ISPF, et lequel est le plus récent ?",
+    "propositions": [
+      "5 départements ; le plus récent est le département Informatique",
+      "7 départements ; le plus récent est le département Enquêtes",
+      "7 départements ; le plus récent est le département Recensement",
+      "9 départements ; le plus récent est le département Diffusion"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "L'ISPF compte 7 départements (administratif et financier, informatique, diffusion, SIEP, études et économie, prix et bâtiment, enquêtes). Le département Enquêtes a été mis en place le 1er février 2025. Il n'existe pas de département « Recensement », le RP relevant de l'INSEE.",
+    "sources": [
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "départements"
+      },
+      {
+        "titre": "Rapport du Président à l'APF (exercice 2024), fiche 9.3.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/02/9.3.10-INSTITUT-DE-LA-STATISTIQUE-DE-LA-POLYNESIE-FRANCAISE-_ISPF_.pdf",
+        "precision": "faits marquants 2024-2025"
+      }
+    ],
+    "fiche": "ispf-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q018",
+    "theme": "ispf",
+    "sous_theme": "budget",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "qcm",
+    "enonce": "Selon le compte financier provisoire 2025, quelle part approximative des recettes de l'ISPF provient de la subvention du Pays ?",
+    "propositions": [
+      "Environ 30 %",
+      "Environ 50 %",
+      "Environ 65 %",
+      "Environ 89 %"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "En 2025, les recettes totales s'élèvent à environ 689,5 MF CFP, dont 612,4 MF de subvention du Pays, soit environ 89 %. Les recettes propres (ventes de fichiers, exploitations sur demande) sont marginales ; les recensements, financés par l'État, ne passent pas par ce budget ordinaire.",
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'APF - Année 2025, fiche 3.6.1.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6.1.10_EPA_ISPF_Institut_statistique.pdf",
+        "precision": "données financières 2025"
+      }
+    ],
+    "fiche": "ispf-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q019",
+    "theme": "ispf",
+    "sous_theme": "budget",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Le coût du recensement de la population est principalement supporté par le budget ordinaire de l'ISPF, financé par le Pays.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Le recensement est une opération de l'État (INSEE), financée par l'État depuis le RP 1988, dernier financé par le Territoire. Les grandes opérations font varier les dépenses de l'ISPF (personnel temporaire), mais le coût du RP n'est pas une dépense du Pays.",
+    "sources": [
+      {
+        "titre": "L'ISPF, trente ans de statistiques publiques (Points forts n° 9/2010)",
+        "url": "https://data.ispf.pf/docs/default-source/publi-pf-bilans-et-etudes/PF_2010_n09_Trente_ans_de_statistiques_publiques.pdf",
+        "precision": "partie recensements"
+      },
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "historique"
+      }
+    ],
+    "fiche": "ispf-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q020",
+    "theme": "ispf",
+    "sous_theme": "effectifs",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "situation",
+    "enonce": "Le jury vous indique que l'ISPF compte « environ 45 agents » et vous demande ce que la taille de l'établissement implique pour son département informatique. Que répondez-vous ?",
+    "explication": "Commencer par préciser les chiffres : le site parle d'environ 45 agents permanents, alors que le bilan social du rapport du Président compte 55 agents présents et payés au 31/12/2025 (dont 28 de catégorie A) ; les périmètres diffèrent (non-titulaires inclus). Ensuite : une petite équipe informatique polyvalente (infrastructure, développement web, outils de collecte, support), d'où l'intérêt d'industrialiser (conteneurs, gestion de version, supervision), de privilégier des outils maîtrisés, de documenter pour éviter la dépendance à une seule personne, et de prioriser selon le calendrier (RP 2027, enquêtes).",
+    "points_cles": [
+      "Distinguer 45 permanents (site) et 55 présents et payés (bilan social 31/12/2025)",
+      "Citer la source et la date de chaque chiffre",
+      "Équipe réduite et polyvalente",
+      "Industrialisation et automatisation",
+      "Documentation et réduction de la dépendance aux personnes",
+      "Priorisation selon les grandes opérations"
+    ],
+    "relances": [
+      "Comment assureriez-vous la continuité de service en cas d'absence ?"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "présentation"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'APF - Année 2025, fiche 3.6.1.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6.1.10_EPA_ISPF_Institut_statistique.pdf",
+        "precision": "bilan social au 31/12/2025"
+      },
+      {
+        "titre": "ISPF - Fiche de poste « Technicien d'administration et d'exploitation des systèmes et réseaux » (poste 161 201, mise à jour 29/08/2024)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/06/FP_03_ISPF_161201_B_TECH_Technicien-dadministration-et-dexploitation-des-systemes-et-reseaux_29-08-2024-BAC.pdf",
+        "precision": "compétences demandées"
+      }
+    ],
+    "fiche": "ispf-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q021",
+    "theme": "ispf",
+    "sous_theme": "rte",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Depuis le 10 octobre 2011, comment se compose le numéro TAHITI attribué à une entreprise par le RTE ?",
+    "propositions": [
+      "9 chiffres, comme le SIREN",
+      "Une lettre suivie de cinq chiffres",
+      "15 chiffres, comme le NIR",
+      "Deux lettres suivies de sept chiffres"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Depuis le 10/10/2011, le numéro TAHITI d'une entreprise est composé d'une lettre suivie de cinq chiffres ; l'établissement porte un numéro à 9 caractères (les 6 de l'entreprise plus 3). Le SIREN à 9 chiffres est l'identifiant du répertoire Sirene de l'INSEE ; le NIR compte 15 chiffres.",
+    "erreurs_frequentes": [
+      "Confondre numéro TAHITI (RTE, ISPF) et SIREN (Sirene, INSEE)."
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Répertoire territorial des entreprises (RTE) / numéro TAHITI",
+        "url": "https://ispf.pf/rte",
+        "precision": "numéro TAHITI"
+      }
+    ],
+    "fiche": "ispf-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q022",
+    "theme": "ispf",
+    "sous_theme": "nir",
+    "difficulte": "facile",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Quel organisme attribue le NIR (numéro d'inscription au répertoire) aux personnes nées en Polynésie française ?",
+    "propositions": [
+      "La commune de naissance",
+      "La CPS",
+      "L'ISPF",
+      "L'INSEE, l'ISPF servant de relais"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "L'INSEE attribue le NIR. L'ISPF centralise les naissances transmises par les communes, les envoie à l'INSEE, puis communique le NIR aux personnes nées en PF (base : décret n° 2006-278 et loi 78-17). La CPS et les communes n'attribuent pas ce numéro.",
+    "sources": [
+      {
+        "titre": "ISPF - NIR",
+        "url": "https://www.ispf.pf/nir",
+        "precision": "NIR"
+      }
+    ],
+    "fiche": "ispf-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q023",
+    "theme": "ispf",
+    "sous_theme": "rte",
+    "difficulte": "facile",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Le code APE attribué par l'ISPF lors de l'inscription au RTE détermine notamment la convention collective et le régime fiscal de l'entreprise.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Le code APE, issu de la NAF, a une vocation statistique et ne crée ni droits ni obligations pour l'entreprise.",
+    "sources": [
+      {
+        "titre": "ISPF - Répertoire territorial des entreprises (RTE) / numéro TAHITI",
+        "url": "https://ispf.pf/rte",
+        "precision": "code APE"
+      }
+    ],
+    "fiche": "ispf-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q024",
+    "theme": "ispf",
+    "sous_theme": "rte",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Le RTE est à la fois un outil administratif et un outil statistique. Expliquez cette double nature et la façon dont la tension qu'elle crée est gérée.",
+    "explication": "Le RTE (arrêté n° 1025/CM de 1986) délivre le numéro TAHITI et des attestations : c'est un outil administratif, alimenté via plusieurs guichets (CDFE, DICP, Haut-commissariat, ISPF pour le secteur primaire). Il sert aussi de base de sondage pour les enquêtes auprès des entreprises. La tension est gérée par le principe d'usage et le secret : seules les données non confidentielles sont cédées (listes payantes, licence), avec des règles de seuil ; le RTE est soumis aux lois 51-711 et 78-17. Depuis 2025, il doit être compatible avec les normes de Sirene.",
+    "points_cles": [
+      "Outil administratif : numéro TAHITI, attestations, guichets multiples",
+      "Outil statistique : base de sondage des enquêtes",
+      "Cession limitée aux données non confidentielles, sous licence",
+      "Soumis aux lois 51-711 et 78-17",
+      "Compatibilité Sirene exigée depuis 2025"
+    ],
+    "relances": [
+      "Quels flux informatiques imaginez-vous entre les guichets et le RTE ?"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Répertoire territorial des entreprises (RTE) / numéro TAHITI",
+        "url": "https://ispf.pf/rte",
+        "precision": "RTE"
+      },
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 2, 5e tiret"
+      }
+    ],
+    "fiche": "ispf-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q025",
+    "theme": "ispf",
+    "sous_theme": "sources-administratives",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Pourquoi l'ISPF exploite-t-il des données administratives (CPS, douanes, DICP…) plutôt que de tout mesurer par enquête ? Quelles en sont les limites ?",
+    "explication": "Les sources administratives réduisent le coût, sont exhaustives et allègent la charge des répondants ; elles permettent aussi des délais courts (en 2007, une méthode d'estimation de l'emploi salarié CPS a permis de publier à M-2 au lieu de M-6). Limites : les concepts sont administratifs (et non statistiques), il faut des conventions d'échange avec les organismes producteurs, et respecter les finalités des traitements.",
+    "points_cles": [
+      "Coût réduit et exhaustivité",
+      "Moins de charge pour les répondants",
+      "Exemple : emploi salarié CPS publié à M-2",
+      "Limite : concepts administratifs",
+      "Conventions d'échange et respect des finalités"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "sources administratives"
+      },
+      {
+        "titre": "L'ISPF, trente ans de statistiques publiques (Points forts n° 9/2010)",
+        "url": "https://data.ispf.pf/docs/default-source/publi-pf-bilans-et-etudes/PF_2010_n09_Trente_ans_de_statistiques_publiques.pdf",
+        "precision": "conventions et emploi salarié"
+      }
+    ],
+    "fiche": "ispf-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q026",
+    "theme": "ispf",
+    "sous_theme": "loi-1951",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel article de la loi n° 51-711 du 7 juin 1951 la rend applicable dans les territoires d'outre-mer, dont relevait la Polynésie française ?",
+    "propositions": [
+      "Article 3",
+      "Article 6",
+      "Article 9",
+      "Article 7"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "L'art. 9 de la loi 51-711 dispose : « La présente loi est applicable dans les territoires d'outre-mer et les territoires associés ». L'art. 3 porte sur l'obligation de réponse, l'art. 6 sur le secret statistique, l'art. 7 sur l'amende administrative.",
+    "sources": [
+      {
+        "titre": "Loi n° 51-711 du 7 juin 1951 sur l'obligation, la coordination et le secret en matière de statistiques (version consolidée au 23 avril 2020)",
+        "url": "https://isee.nc/sites/default/files/2025-11/loi-51-711-07061951.pdf",
+        "precision": "art. 9"
+      },
+      {
+        "titre": "L'élaboration de la loi de 1951 (note DEJS n° 26/D110 du 23/01/2006, G. Lang)",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/2590966/texte_lang.pdf",
+        "precision": "amendement outre-mer de 1951"
+      }
+    ],
+    "fiche": "ispf-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q027",
+    "theme": "ispf",
+    "sous_theme": "deliberation-76-50",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon l'article 7 de la délibération 76-50, à quoi les renseignements économiques et financiers recueillis par enquête ne peuvent-ils jamais servir ?",
+    "propositions": [
+      "À des fins de contrôle fiscal ou de répression économique",
+      "À la publication de résultats agrégés",
+      "Au calcul des pondérations de l'IPC",
+      "À la constitution d'une base de sondage"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "L'art. 7 interdit l'utilisation de ces renseignements « à des fins de contrôle fiscal ou de répression économique ». La publication d'agrégats respectant le secret, la pondération d'indices ou la constitution de bases de sondage sont des usages statistiques normaux.",
+    "erreurs_frequentes": [
+      "Confondre secret statistique et secret fiscal."
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 7"
+      }
+    ],
+    "fiche": "ispf-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q028",
+    "theme": "ispf",
+    "sous_theme": "regles-diffusion",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelles règles de confidentialité l'ISPF applique-t-il aux listes et tableaux issus du RTE ?",
+    "propositions": [
+      "Au moins 5 unités par case, dominance ≤ 50 %",
+      "Au moins 10 unités par case, sans règle de dominance",
+      "Au moins 3 unités par case, dominance ≤ 85 %",
+      "Au moins 1 unité par case, dominance ≤ 95 %"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Aucune case ne doit compter moins de 3 unités, et aucune unité ne doit peser plus de 85 % d'une case (règle de dominance). Les autres combinaisons de seuils proposées ne correspondent pas à la règle publiée par l'ISPF.",
+    "sources": [
+      {
+        "titre": "ISPF - Répertoire territorial des entreprises (RTE) / numéro TAHITI",
+        "url": "https://ispf.pf/rte",
+        "precision": "règles de confidentialité"
+      }
+    ],
+    "fiche": "ispf-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q029",
+    "theme": "ispf",
+    "sous_theme": "deliberation-76-50",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Pour les enquêtes du Pays, le défaut de réponse après mise en demeure peut être sanctionné d'une amende plafonnée au montant prévu pour les contraventions de seconde classe.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. L'art. 8 de la délibération 76-50 (rédaction 2000-31 APF) prévoit, en cas de défaut de réponse après mise en demeure ou de réponse sciemment inexacte, une amende qui « ne saurait excéder le montant prévu pour les contraventions de seconde classe ».",
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 8"
+      }
+    ],
+    "fiche": "ispf-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q030",
+    "theme": "ispf",
+    "sous_theme": "principes-onu",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Combien de principes fondamentaux de la statistique officielle l'ONU a-t-elle adoptés, principes désormais cités dans les missions de l'ISPF ?",
+    "propositions": [
+      "5",
+      "10",
+      "16",
+      "12"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Les principes fondamentaux sont au nombre de 10 (dont le principe 6, confidentialité). Adoptés par la Commission de statistique de l'ONU en 1994, endossés par l'Assemblée générale en 2014 (A/RES/68/261). Le chiffre 16 correspond au code de bonnes pratiques de la statistique européenne, qui ne s'impose pas à l'ISPF.",
+    "erreurs_frequentes": [
+      "Confondre les 10 principes de l'ONU avec les 16 principes du code européen."
+    ],
+    "sources": [
+      {
+        "titre": "UNSD - Principes fondamentaux de la statistique officielle",
+        "url": "https://unstats.un.org/fpos/",
+        "precision": "liste des principes"
+      },
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 2, 1er tiret"
+      }
+    ],
+    "fiche": "ispf-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q031",
+    "theme": "ispf",
+    "sous_theme": "loi-1951",
+    "difficulte": "expert",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "La loi de 1951 sur le secret statistique s'applique-t-elle en Polynésie française ?",
+    "explication": "Réponse en deux couches. 1) Oui dans son principe : son art. 9 la rend applicable aux TOM ; l'ISPF la cite pour le secret statistique et les décrets de l'État sur le RP la visent. Mais, en vertu de la spécialité législative, ses modifications postérieures (Autorité de la statistique publique, art. 6 bis, 7 bis…) ne s'appliquent que sur mention expresse : point non vérifié article par article, à présenter comme une incertitude. 2) Pour ses propres enquêtes, le Pays, compétent en matière statistique depuis 1980, a adopté des règles équivalentes : délibération 76-50, art. 3 à 8 (programme, visa, obligation de réponse, secret, amende). Le RP, opération de l'État, relève de la loi 51-711 et des décrets d'État.",
+    "points_cles": [
+      "Art. 9 : applicable aux TOM",
+      "Spécialité législative : modifications postérieures applicables seulement sur mention expresse (non vérifié)",
+      "Délibération 76-50 art. 3-8 pour les enquêtes du Pays",
+      "RP : loi 51-711 et décrets d'État",
+      "Ne pas répondre par un simple oui ou non"
+    ],
+    "erreurs_frequentes": [
+      "Dire que la loi ne s'applique pas du tout en PF.",
+      "Dire qu'elle s'applique exactement comme en métropole."
+    ],
+    "relances": [
+      "Qu'est-ce que la spécialité législative ?",
+      "Quelle sanction en cas de refus de répondre à une enquête du Pays ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi n° 51-711 du 7 juin 1951 sur l'obligation, la coordination et le secret en matière de statistiques (version consolidée au 23 avril 2020)",
+        "url": "https://isee.nc/sites/default/files/2025-11/loi-51-711-07061951.pdf",
+        "precision": "art. 9"
+      },
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "textes de référence"
+      },
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 3 à 8"
+      },
+      {
+        "titre": "Décret n° 2022-361 du 14 mars 2022 organisant le recensement de la population de la Polynésie française de 2022 (JORF 16/03/2022)",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045358438",
+        "precision": "visas"
+      }
+    ],
+    "fiche": "ispf-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q032",
+    "theme": "ispf",
+    "sous_theme": "secret-statistique",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "situation",
+    "enonce": "Un chef de département vous demande en urgence d'extraire un fichier de réponses individuelles d'enquête pour un ministère qui veut repérer des entreprises en infraction. Que faites-vous ?",
+    "explication": "Refuser la transmission de données individuelles : l'art. 7 de la délibération 76-50 interdit leur communication et leur usage à des fins de contrôle fiscal ou de répression économique ; les agents sont tenus au secret professionnel (art. 16 de l'arrêté 770 CM, art. 226-13 du code pénal). Remonter à la hiérarchie et au DPO, proposer des agrégats respectant les seuils (≥ 3 unités, dominance ≤ 85 %), tracer la demande. Expliquer l'enjeu : la confiance des répondants conditionne les taux de réponse.",
+    "points_cles": [
+      "Refus de transmettre des données individuelles",
+      "Art. 7 délib. 76-50 : pas d'usage de contrôle ou de répression",
+      "Secret professionnel des agents",
+      "Alerte de la hiérarchie et du DPO",
+      "Alternative : agrégats conformes aux seuils",
+      "Traçabilité de la demande",
+      "Enjeu de confiance des répondants"
+    ],
+    "relances": [
+      "Et si la demande vient du ministre de tutelle ?",
+      "Quelles mesures techniques empêcheraient une telle extraction ?"
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 7"
+      },
+      {
+        "titre": "Arrêté n° 770 CM du 13 août 1985 relatif à l'organisation, au fonctionnement et aux règles financières, budgétaires et comptables de l'institut territorial de la statistique (version consolidée au 25/11/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=157117",
+        "precision": "art. 16"
+      },
+      {
+        "titre": "ISPF - Répertoire territorial des entreprises (RTE) / numéro TAHITI",
+        "url": "https://ispf.pf/rte",
+        "precision": "règles de confidentialité"
+      },
+      {
+        "titre": "ISPF - Protection des données (RGPD)",
+        "url": "https://ispf.pf/ispf/rgpd",
+        "precision": "DPO"
+      }
+    ],
+    "fiche": "ispf-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q033",
+    "theme": "ispf",
+    "sous_theme": "open-data-secret",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Comment concilier diffusion ouverte des données et secret statistique ? Appuyez-vous sur les règles appliquées par l'ISPF.",
+    "explication": "Le secret porte sur les données individuelles. On diffuse des agrégats après règles de seuil et de dominance (RTE : ≥ 3 unités, ≤ 85 %) et contrôle du secret secondaire. Pour le RP 2022, nationalité et migrations ne sont diffusées qu'au niveau des subdivisions et communes de 5 000 habitants ou plus, les comptages par district ne sont cédés qu'à des organismes publics sous licence, et des fichiers détail anonymisés sont publiés ; les noms des recensés ne sont pas enregistrés dans le fichier informatisé. L'accès aux données identifiantes n'est possible qu'à des fins de statistique publique ou de recherche (art. 6 de la loi de 1951).",
+    "points_cles": [
+      "Secret = données individuelles ; agrégats diffusables",
+      "Seuils et dominance",
+      "Restrictions géographiques du RP 2022",
+      "Fichiers anonymisés",
+      "Accès dérogatoire recherche (art. 6 loi 1951)",
+      "Minimisation : pas de noms dans les fichiers RP"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Répertoire territorial des entreprises (RTE) / numéro TAHITI",
+        "url": "https://ispf.pf/rte",
+        "precision": "règles de confidentialité"
+      },
+      {
+        "titre": "Arrêté du 10 janvier 2024 relatif à la diffusion des résultats du recensement de la population de la Polynésie française de 2022 (JORF 07/02/2024)",
+        "url": "https://www.ispf.pf/content//uploads/RP_2022_Arrete_du_10_janvier_2024_relatif_a_la_diffusion_des_resultats_du_recensement_de_la_population_de_la_Polynesie_francaise_de_2022_ab13a321c3.pdf",
+        "precision": "art. 4, 6 et 7"
+      },
+      {
+        "titre": "ISPF - Recensement de la population 2027 (page enquête RP2027)",
+        "url": "https://ispf.pf/ispf/enquete/RP2027",
+        "precision": "absence des noms"
+      }
+    ],
+    "fiche": "ispf-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q034",
+    "theme": "ispf",
+    "sous_theme": "rp-2027",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quand se déroulera la collecte du prochain recensement de la population en Polynésie française ?",
+    "propositions": [
+      "Du 18 août au 17 septembre 2026",
+      "En janvier-février 2027, comme en métropole",
+      "Du 2 septembre au 2 octobre 2027",
+      "Du 2 septembre au 2 octobre 2028"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Selon l'ISPF, la collecte du RP 2027 aura lieu du 2 septembre au 2 octobre 2027. Le RP est quinquennal en PF (2017, 2022, 2027) ; le 18 août - 17 septembre correspond au RP 2022.",
+    "sources": [
+      {
+        "titre": "ISPF - Recensement de la population 2027 (page enquête RP2027)",
+        "url": "https://ispf.pf/ispf/enquete/RP2027",
+        "precision": "dates de collecte"
+      }
+    ],
+    "fiche": "ispf-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q035",
+    "theme": "ispf",
+    "sous_theme": "rp-2022",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle est la population municipale de la Polynésie française authentifiée à l'issue du RP 2022 ?",
+    "propositions": [
+      "278 786",
+      "283 147",
+      "279 500",
+      "275 918"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Le décret n° 2022-1592 authentifie une population municipale de 278 786 habitants et une population totale de 283 147. Le chiffre de 279 500 est une estimation au 31/12/2025 issue du bilan démographique, pas un résultat de recensement.",
+    "erreurs_frequentes": [
+      "Confondre population municipale, population totale et estimation annuelle."
+    ],
+    "sources": [
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JORF 21/12/2022)",
+        "url": "https://ispf.pf/content/uploads/Decret_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_de_Polynesie_francaise_7ed43eca47.pdf",
+        "precision": "art. 1er et tableaux"
+      }
+    ],
+    "fiche": "ispf-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q036",
+    "theme": "ispf",
+    "sous_theme": "rp-methode",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Comme en métropole, la Polynésie française est recensée chaque année par roulement depuis la loi du 27 février 2002.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La loi n° 2002-276 a instauré le recensement annuel tournant en métropole et dans les DOM. La Polynésie française conserve un recensement général et exhaustif tous les 5 ans (rythme quinquennal depuis 2007).",
+    "sources": [
+      {
+        "titre": "ISPF - Recensement général de la population (page RP)",
+        "url": "https://www.ispf.pf/ispf/enquete/RP",
+        "precision": "historique des RP"
+      },
+      {
+        "titre": "Décret n° 2022-361 du 14 mars 2022 organisant le recensement de la population de la Polynésie française de 2022 (JORF 16/03/2022)",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045358438",
+        "precision": "visas : loi 2002-276"
+      }
+    ],
+    "fiche": "ispf-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q037",
+    "theme": "ispf",
+    "sous_theme": "roles-insee-ispf",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Qui est compétent pour le recensement de la population en Polynésie française, et comment se répartissent les rôles entre l'INSEE, l'ISPF et les communes ? Pourquoi le RP est-il resté à l'État ?",
+    "explication": "Le RP relève de l'État : il n'a jamais été transféré au Pays. Le décret n° 2022-361 dispose qu'il est « exécuté par l'INSEE en partenariat avec l'ISPF et avec la collaboration des communes » ; le directeur général de l'INSEE peut modifier les dates. L'INSEE pilote, garantit la méthode (label du CNIS) et fait authentifier les chiffres par décret ; l'ISPF recrute et forme les agents recenseurs (environ 730 en 2022), assure cartographie, traitement et diffusion ; les communes apportent leur concours. Le RP reste à l'État car les populations ont des effets juridiques nationaux (application des lois et règlements, dotations, seuils électoraux).",
+    "points_cles": [
+      "Compétence de l'État, non transférée",
+      "INSEE responsable, ISPF partenaire, communes en collaboration",
+      "Rôle de l'ISPF : recrutement, cartographie, traitement, diffusion",
+      "Authentification par décret",
+      "Effets juridiques nationaux des populations"
+    ],
+    "erreurs_frequentes": [
+      "Dire que l'ISPF réalise le recensement sans nuance."
+    ],
+    "sources": [
+      {
+        "titre": "Décret n° 2022-361 du 14 mars 2022 organisant le recensement de la population de la Polynésie française de 2022 (JORF 16/03/2022)",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045358438",
+        "precision": "art. 1er et 2"
+      },
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "missions"
+      },
+      {
+        "titre": "ISPF - Recensement général de la population (page RP)",
+        "url": "https://www.ispf.pf/ispf/enquete/RP",
+        "precision": "organisation RP 2022"
+      },
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JORF 21/12/2022)",
+        "url": "https://ispf.pf/content/uploads/Decret_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_de_Polynesie_francaise_7ed43eca47.pdf",
+        "precision": "art. 4"
+      }
+    ],
+    "fiche": "ispf-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q038",
+    "theme": "ispf",
+    "sous_theme": "rp-2022",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "À partir de quelle date les populations du RP 2022 ont-elles été prises en compte pour l'application des lois et règlements ?",
+    "propositions": [
+      "18 août 2022",
+      "20 décembre 2022",
+      "1er janvier 2024",
+      "1er janvier 2023"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "L'art. 4 du décret n° 2022-1592 du 20 décembre 2022 prévoit que ces chiffres s'appliquent à compter du 1er janvier 2023. Le 18 août 2022 est le début de la collecte ; le 20 décembre 2022 la date du décret.",
+    "sources": [
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JORF 21/12/2022)",
+        "url": "https://ispf.pf/content/uploads/Decret_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_de_Polynesie_francaise_7ed43eca47.pdf",
+        "precision": "art. 4"
+      }
+    ],
+    "fiche": "ispf-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q039",
+    "theme": "ispf",
+    "sous_theme": "rp-2027",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Quels apports du numérique proposeriez-vous pour le RP 2027, et quelles précautions prendriez-vous ?",
+    "explication": "Partir des faits : collecte du 2/09 au 2/10/2027 sous la responsabilité de l'INSEE ; préparation par un test de questionnaires (août 2026) et un repérage cartographique du bâti (octobre 2026 - mars 2027) ; tablettes déjà généralisées pour les enquêtes de l'ISPF depuis 2024. Propositions (à présenter comme telles) : SIG pour le repérage et le découpage en districts, suivi de collecte en temps réel, contrôles de cohérence à la saisie, synchronisation hors ligne dans les îles. Précautions : les noms ne sont pas enregistrés dans le fichier informatisé, les communes ne peuvent pas conserver les informations, chiffrement, contrôle possible de la CNIL, et respect des choix de l'INSEE, responsable de l'opération.",
+    "points_cles": [
+      "Dates et responsabilité de l'INSEE",
+      "Repérage du bâti et SIG",
+      "Tablettes déjà utilisées depuis 2024",
+      "Suivi temps réel, contrôles à la saisie, hors ligne",
+      "Pas de noms dans le fichier, interdiction pour les communes de conserver les données",
+      "Distinguer faits et propositions personnelles"
+    ],
+    "relances": [
+      "Qui décide des outils de collecte du RP ?",
+      "Comment gérer la connectivité dans les Tuamotu ?"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Recensement de la population 2027 (page enquête RP2027)",
+        "url": "https://ispf.pf/ispf/enquete/RP2027",
+        "precision": "RP 2027"
+      },
+      {
+        "titre": "ISPF - Liste des enquêtes (rubrique Enquêtes) et FAQ",
+        "url": "https://ispf.pf/ispf/enquete",
+        "precision": "repérage du bâti et test"
+      },
+      {
+        "titre": "Rapport du Président à l'APF (exercice 2024), fiche 9.3.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/02/9.3.10-INSTITUT-DE-LA-STATISTIQUE-DE-LA-POLYNESIE-FRANCAISE-_ISPF_.pdf",
+        "precision": "tablettes 2024"
+      }
+    ],
+    "fiche": "ispf-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q040",
+    "theme": "ispf",
+    "sous_theme": "ipc",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle affirmation sur l'indice des prix à la consommation (IPC) de la Polynésie française est exacte ?",
+    "propositions": [
+      "Il est calculé par l'INSEE avec le panier national",
+      "Il est publié chaque trimestre depuis 2004",
+      "Il est en base 100 en décembre 2017 et publié le 20 de chaque mois",
+      "Il est pondéré à partir du recensement de la population"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "L'IPC de l'ISPF est en base 100 en décembre 2017 (pondérations tirées du budget des familles 2015) et publié le 20 de chaque mois ; environ 14 000 prix sont relevés par mois. Il n'est pas calculé par l'INSEE, n'est pas trimestriel et l'enquête IPC existe depuis janvier 1981.",
+    "sources": [
+      {
+        "titre": "ISPF - Thème Prix (IPC)",
+        "url": "https://www.ispf.pf/themes/prix",
+        "precision": "méthodologie IPC"
+      },
+      {
+        "titre": "ISPF - Liste des enquêtes (rubrique Enquêtes) et FAQ",
+        "url": "https://ispf.pf/ispf/enquete",
+        "precision": "liste des enquêtes"
+      }
+    ],
+    "fiche": "ispf-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q041",
+    "theme": "ispf",
+    "sous_theme": "collecte",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Depuis quand l'enquête annuelle entreprises (EAE) de l'ISPF est-elle réalisée en ligne ?",
+    "propositions": [
+      "2021",
+      "1995",
+      "2024",
+      "2025"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "L'EAE, qui interroge environ 700 entreprises marchandes hors secteur primaire, est en ligne depuis 2021. Les tablettes ont été généralisées pour les enquêtes en 2024, et la collecte du budget des familles est 100 % dématérialisée en 2025 ; 1995 est l'année de la première EAE.",
+    "sources": [
+      {
+        "titre": "ISPF - Liste des enquêtes (rubrique Enquêtes) et FAQ",
+        "url": "https://ispf.pf/ispf/enquete",
+        "precision": "EAE"
+      }
+    ],
+    "fiche": "ispf-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q042",
+    "theme": "ispf",
+    "sous_theme": "emploi",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "vrai_faux",
+    "enonce": "Le taux de chômage de 7,5 % au 2e trimestre 2024 est un chiffre officiel publié par l'ISPF.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Le site de l'ISPF ne met pas en avant de taux de chômage BIT récent ; 7,5 % résulte d'un calcul fait à partir des actifs et des emplois, non publié. Le chiffre publié est le taux d'emploi des 15-64 ans (57,7 % au T2 2024).",
+    "sources": [
+      {
+        "titre": "ISPF - Thème Emploi",
+        "url": "https://www.ispf.pf/themes/emploi",
+        "precision": "thème emploi"
+      }
+    ],
+    "fiche": "ispf-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q043",
+    "theme": "ispf",
+    "sous_theme": "tourisme",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon le bilan du tourisme 2025 de l'ISPF, combien de touristes la Polynésie française a-t-elle accueillis en 2025 ?",
+    "propositions": [
+      "54 281",
+      "278 786",
+      "283 333",
+      "4,69 millions"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "L'ISPF compte 283 333 touristes en 2025 (+7,4 %), un record, pour environ 4,69 millions de nuitées. Les croisiéristes (54 281) et les résidents de retour ne sont pas comptés comme touristes. 278 786 est la population municipale du RP 2022.",
+    "erreurs_frequentes": [
+      "Confondre touristes et passagers ou nuitées."
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Le bilan du tourisme de l'année 2025 (Points Études et Bilans n° 1543)",
+        "url": "https://www.ispf.pf/publication/le-bilan-du-tourisme-de-l-annee-2025-1",
+        "precision": "bilan 2025"
+      }
+    ],
+    "fiche": "ispf-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q044",
+    "theme": "ispf",
+    "sous_theme": "circuit-enquete",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Décrivez le circuit d'une enquête statistique de l'ISPF, de sa programmation à la diffusion des résultats.",
+    "explication": "Programmation : l'ISPF établit le programme annuel des enquêtes des services publics ; le CA donne son avis sur leur caractère d'utilité publique et obligatoire ; le programme est approuvé et rendu exécutoire par arrêté en conseil des ministres (pour 2026 : délibération n° 12-2025 ISPF, arrêté n° 48 CM du 16/01/2026). Visa préalable du ministre de tutelle, qui rend la réponse obligatoire (art. 4-5). Collecte multimode (terrain sur tablette, téléphone, internet), traitement, contrôle du secret avant diffusion, puis publication selon un calendrier.",
+    "points_cles": [
+      "Programme annuel établi par l'ISPF",
+      "Avis du CA, approbation par arrêté CM",
+      "Visa du ministre ; obligation de réponse",
+      "Collecte terrain/téléphone/internet",
+      "Contrôle du secret puis diffusion calendée"
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 3 à 5"
+      },
+      {
+        "titre": "Arrêté n° 48 CM du 16 janvier 2026 rendant exécutoire la délibération n° 12-2025 ISPF du 5 décembre 2025 (programme d'enquêtes 2026), JOPF n° 14 du 19/01/2026",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1035249",
+        "precision": "programme 2026"
+      },
+      {
+        "titre": "ISPF - Liste des enquêtes (rubrique Enquêtes) et FAQ",
+        "url": "https://ispf.pf/ispf/enquete",
+        "precision": "modes de collecte"
+      }
+    ],
+    "fiche": "ispf-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q045",
+    "theme": "ispf",
+    "sous_theme": "data-gouv",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Au 30/11/2026, quelle est la situation de l'ISPF sur data.gouv.fr ?",
+    "propositions": [
+      "111 jeux de données et une API REST documentée",
+      "15 jeux de données et aucune API référencée",
+      "Aucune présence : l'ISPF publie uniquement sur data.ispf.pf",
+      "data.gouv.fr est le portail propre de l'ISPF"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "L'organisation ISPF publie 15 jeux de données sur data.gouv.fr (IPC, répertoire des entreprises, démographie, limites administratives…) et aucune API n'y est référencée. data.gouv.fr est la plateforme nationale : l'ISPF y publie en tant qu'organisation, ce n'est pas son portail. Les 111 jeux correspondent à la rubrique « Chiffres détaillés » du site de l'ISPF.",
+    "sources": [
+      {
+        "titre": "data.gouv.fr - Organisation Institut de la statistique de la Polynésie française",
+        "url": "https://www.data.gouv.fr/fr/organizations/institut-de-la-statistique-de-la-polynesie-francaise/",
+        "precision": "page de l'organisation"
+      }
+    ],
+    "fiche": "ispf-09",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q046",
+    "theme": "ispf",
+    "sous_theme": "api",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "L'ISPF met à disposition une API publique documentée pour accéder à ses séries statistiques.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Au 30/11/2026, aucune API publique n'est documentée, ni sur le site de l'ISPF ni sur data.gouv.fr (0 API référencée). C'est un axe de progrès plausible, non annoncé par l'ISPF.",
+    "sources": [
+      {
+        "titre": "data.gouv.fr - Organisation Institut de la statistique de la Polynésie française",
+        "url": "https://www.data.gouv.fr/fr/organizations/institut-de-la-statistique-de-la-polynesie-francaise/",
+        "precision": "API référencées"
+      },
+      {
+        "titre": "ISPF - Chiffres détaillés (/data)",
+        "url": "https://ispf.pf/data",
+        "precision": "chiffres détaillés"
+      }
+    ],
+    "fiche": "ispf-09",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q047",
+    "theme": "ispf",
+    "sous_theme": "site-web",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "D'après l'observation technique du site www.ispf.pf, quelles technologies le site utilise-t-il ?",
+    "propositions": [
+      "WordPress et Google Analytics",
+      "Drupal et Matomo",
+      "SharePoint et Power BI",
+      "Astro, Strapi et Umami"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "L'observation (non officielle) montre un front-end Astro (ressources /_astro/), un CMS headless Strapi (en-tête X-Powered-By, chemins /content/uploads/) et une mesure d'audience Umami auto-hébergée. Il faut présenter cela comme une observation, pas comme un schéma d'architecture publié.",
+    "sources": [
+      {
+        "titre": "Observation technique de www.ispf.pf (HTML de la page d'accueil et en-têtes HTTP)",
+        "url": "https://www.ispf.pf/",
+        "precision": "HTML et en-têtes HTTP"
+      }
+    ],
+    "fiche": "ispf-09",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q048",
+    "theme": "ispf",
+    "sous_theme": "amelioration-diffusion",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Comment amélioreriez-vous la diffusion des données de l'ISPF ?",
+    "explication": "Partir de l'existant : 111 jeux en « Chiffres détaillés », 15 jeux sur data.gouv.fr, 0 API, référentiels en XLS/XLSX, site Astro/Strapi. Propositions personnelles : API REST ou SDMX documentée (OpenAPI), publications automatisées vers data.gouv.fr, formats ouverts (CSV, Parquet), métadonnées normalisées (DCAT, SDMX), accessibilité RGAA, tableaux de bord ; le tout avec un contrôle automatique du secret (seuils, dominance) dans la chaîne et une gestion des révisions de séries.",
+    "points_cles": [
+      "État des lieux chiffré et daté",
+      "API documentée",
+      "Automatisation des publications open data",
+      "Formats ouverts et métadonnées",
+      "Accessibilité",
+      "Contrôle du secret intégré à la chaîne",
+      "Distinguer propositions et faits"
+    ],
+    "relances": [
+      "Par quoi commenceriez-vous avec une petite équipe ?",
+      "Comment gérer les révisions des séries ?"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Chiffres détaillés (/data)",
+        "url": "https://ispf.pf/data",
+        "precision": "chiffres détaillés"
+      },
+      {
+        "titre": "data.gouv.fr - Organisation Institut de la statistique de la Polynésie française",
+        "url": "https://www.data.gouv.fr/fr/organizations/institut-de-la-statistique-de-la-polynesie-francaise/",
+        "precision": "data.gouv.fr"
+      },
+      {
+        "titre": "ISPF - Référentiels",
+        "url": "https://ispf.pf/ispf/referentiels",
+        "precision": "référentiels"
+      },
+      {
+        "titre": "ISPF - Répertoire territorial des entreprises (RTE) / numéro TAHITI",
+        "url": "https://ispf.pf/rte",
+        "precision": "règles de confidentialité"
+      }
+    ],
+    "fiche": "ispf-09",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q049",
+    "theme": "ispf",
+    "sous_theme": "api",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "La direction envisage d'ouvrir une API publique sur les données de l'ISPF. Quels risques identifiez-vous et comment les maîtriser ?",
+    "explication": "Risques : charge et déni de service (quotas, cache, limitation de débit) ; reconstitution de données confidentielles par croisement de requêtes (ne servir que des agrégats déjà validés au regard du secret, pas de requêtes libres sur les microdonnées) ; versionnage et révisions des séries (une rubrique /revision existe déjà sur le site) ; sécurité et journalisation. Gouvernance : périmètre défini, documentation, licence (Licence Ouverte 2.0 pour le contenu du site sauf indication contraire).",
+    "points_cles": [
+      "Quotas, cache, limitation de débit",
+      "Risque de reconstitution par croisement : agrégats validés uniquement",
+      "Versionnage et révisions",
+      "Sécurité et journalisation",
+      "Licence et documentation"
+    ],
+    "sources": [
+      {
+        "titre": "data.gouv.fr - Organisation Institut de la statistique de la Polynésie française",
+        "url": "https://www.data.gouv.fr/fr/organizations/institut-de-la-statistique-de-la-polynesie-francaise/",
+        "precision": "licence et API"
+      },
+      {
+        "titre": "ISPF - Répertoire territorial des entreprises (RTE) / numéro TAHITI",
+        "url": "https://ispf.pf/rte",
+        "precision": "règles de confidentialité"
+      },
+      {
+        "titre": "Observation technique de www.ispf.pf (HTML de la page d'accueil et en-têtes HTTP)",
+        "url": "https://www.ispf.pf/",
+        "precision": "rubriques du site"
+      }
+    ],
+    "fiche": "ispf-09",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q050",
+    "theme": "ispf",
+    "sous_theme": "collecte",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Dans le vocabulaire de la collecte statistique, que désigne le sigle CAWI, mode utilisé par exemple pour l'EAE en ligne ?",
+    "propositions": [
+      "Un entretien en face à face sur tablette",
+      "Un entretien téléphonique assisté par ordinateur",
+      "Un questionnaire auto-administré sur le web",
+      "Une saisie différée de questionnaires papier"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "CAWI désigne un questionnaire auto-administré sur le web. CAPI désigne l'entretien en face à face assisté par ordinateur ou tablette, CATI l'entretien téléphonique. L'ISPF pratique les trois modes (terrain, téléphone, internet), l'EAE étant en ligne depuis 2021.",
+    "sources": [
+      {
+        "titre": "ISPF - Liste des enquêtes (rubrique Enquêtes) et FAQ",
+        "url": "https://ispf.pf/ispf/enquete",
+        "precision": "modes de collecte, EAE"
+      }
+    ],
+    "fiche": "ispf-10",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigee : suppression du développé anglais du sigle, absent du corpus)"
+  },
+  {
+    "id": "ispf-q051",
+    "theme": "ispf",
+    "sous_theme": "modernisation",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "En 2025, la collecte de l'enquête budget des familles 2025-2026 a été entièrement dématérialisée, avec des outils de collecte sur tablette développés en amont.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. Selon le rapport du Président pour 2025, la collecte est 100 % dématérialisée ; « les développements informatiques ont été menés en amont de la collecte afin de créer les outils nécessaires à la collecte sur tablette ».",
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'APF - Année 2025, fiche 3.6.1.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6.1.10_EPA_ISPF_Institut_statistique.pdf",
+        "precision": "faits marquants 2025"
+      }
+    ],
+    "fiche": "ispf-10",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q052",
+    "theme": "ispf",
+    "sous_theme": "collecte-tablette",
+    "difficulte": "expert",
+    "niveau": "argumenter",
+    "type": "situation",
+    "enonce": "On vous confie la conception d'une application de collecte sur tablette utilisable dans tous les archipels. Quels choix d'architecture faites-vous ?",
+    "explication": "Contexte sourcé : tablettes généralisées depuis 2024, outils développés en interne pour le budget des familles 2025, SIG maintenu par le bureau cartographie (districts, constructions). Proposition : mode hors ligne avec synchronisation différée (connectivité limitée dans les îles), chiffrement au repos et en transit, authentification des enquêteurs, contrôles de cohérence intégrés, géolocalisation reliée aux districts du SIG, tableau de bord de suivi de collecte, exports vers SAS/R, minimisation des données (pas de noms dans les fichiers d'analyse), tests terrain avant déploiement.",
+    "points_cles": [
+      "Hors ligne et synchronisation différée",
+      "Chiffrement et authentification",
+      "Contrôles de saisie",
+      "Lien avec le SIG et les districts",
+      "Suivi de collecte",
+      "Exports vers les outils des statisticiens",
+      "Minimisation des données",
+      "Tests terrain"
+    ],
+    "relances": [
+      "Comment gérer les conflits de synchronisation ?",
+      "Développement interne ou solution existante ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président à l'APF (exercice 2024), fiche 9.3.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/02/9.3.10-INSTITUT-DE-LA-STATISTIQUE-DE-LA-POLYNESIE-FRANCAISE-_ISPF_.pdf",
+        "precision": "tablettes 2024"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'APF - Année 2025, fiche 3.6.1.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6.1.10_EPA_ISPF_Institut_statistique.pdf",
+        "precision": "outils de collecte 2025"
+      },
+      {
+        "titre": "ISPF - Fiche de poste « Assistant géomaticien cartographe » (poste 161 211, mise à jour 27/03/2025)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/06/FP_03_ISPF_161211_B_TEC_Assistant-geomaticien-cartographe_27-03-2025_CMC.pdf",
+        "precision": "SIG"
+      },
+      {
+        "titre": "ISPF - Fiche de poste « Chargé d'études statistiques Tourisme » (mise à jour 26/01/2021)",
+        "url": "https://ispf.pf/content//uploads/Fiche_de_poste_Charge_d_etudes_statistiques_Tourisme_d449be2660.pdf",
+        "precision": "SAS et R"
+      }
+    ],
+    "fiche": "ispf-10",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q053",
+    "theme": "ispf",
+    "sous_theme": "echanges-communes",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "situation",
+    "enonce": "Le rapport du Président signale des difficultés pour dématérialiser les transmissions d'état civil avec les communes. Comment sécuriseriez-vous et fiabiliseriez-vous ces échanges ?",
+    "explication": "Faits : en 2024, difficultés informatiques pour dématérialiser les transmissions avec les communes ; en 2025, 70 % des actes reçus sont dématérialisés grâce à des conventions, avec des échanges « simplifiés et sécurisés ». Propositions : conventions précisant formats et responsabilités, canal chiffré (HTTPS ou SFTP, API authentifiée), contrôle d'intégrité et de complétude, accusés de réception, traçabilité, accompagnement des communes les moins équipées, et prise en compte de la suite du circuit (transmission des naissances à l'INSEE pour le NIR).",
+    "points_cles": [
+      "Point de départ : 70 % en 2025, difficultés en 2024",
+      "Conventions",
+      "Canal chiffré et authentifié",
+      "Intégrité, accusés de réception, traçabilité",
+      "Accompagnement des communes",
+      "Lien avec le circuit NIR vers l'INSEE"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président à l'APF (exercice 2024), fiche 9.3.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/02/9.3.10-INSTITUT-DE-LA-STATISTIQUE-DE-LA-POLYNESIE-FRANCAISE-_ISPF_.pdf",
+        "precision": "difficultés 2024"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'APF - Année 2025, fiche 3.6.1.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6.1.10_EPA_ISPF_Institut_statistique.pdf",
+        "precision": "état civil 2025"
+      },
+      {
+        "titre": "ISPF - NIR",
+        "url": "https://www.ispf.pf/nir",
+        "precision": "circuit NIR"
+      }
+    ],
+    "fiche": "ispf-10",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q054",
+    "theme": "ispf",
+    "sous_theme": "stack-technique",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "Quelle pile technique connaissez-vous à l'ISPF, et comment la présenteriez-vous au jury sans affirmer plus que ce que disent les sources ?",
+    "explication": "Dire « d'après les fiches de poste publiées et l'observation du site » : Microsoft AD et SQL Server, Debian/Ubuntu/Alpine, Proxmox ; supervision Graylog, Observium, Grafana ; OPNsense, GLPI, WAPT ; Docker, GitLab, pm2 ; site Astro et Strapi, audience Umami ; SAS et R pour les études ; ArcGIS et QGIS pour le SIG. Signaler les inférences (pm2 suggère Node.js) et ce qui n'est pas sourcé (logiciel de collecte, usage de Python, migration SAS vers R). Puis proposer une démarche : CI/CD, infrastructure as code, documentation.",
+    "points_cles": [
+      "Citer la source (fiches de poste, observation)",
+      "Infrastructure : AD, SQL Server, Linux, Proxmox",
+      "Supervision et DevOps : Graylog/Grafana, Docker, GitLab",
+      "Site : Astro, Strapi",
+      "Études : SAS, R ; SIG : ArcGIS, QGIS",
+      "Signaler inférences et inconnues"
+    ],
+    "relances": [
+      "Aucune fiche « ingénieur développeur » de l'ISPF n'a été trouvée : comment imaginez-vous le poste ?"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Fiche de poste « Technicien d'administration et d'exploitation des systèmes et réseaux » (poste 161 201, mise à jour 29/08/2024)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/06/FP_03_ISPF_161201_B_TECH_Technicien-dadministration-et-dexploitation-des-systemes-et-reseaux_29-08-2024-BAC.pdf",
+        "precision": "compétences demandées"
+      },
+      {
+        "titre": "Observation technique de www.ispf.pf (HTML de la page d'accueil et en-têtes HTTP)",
+        "url": "https://www.ispf.pf/",
+        "precision": "observation du site"
+      },
+      {
+        "titre": "ISPF - Fiche de poste « Chargé d'études statistiques Tourisme » (mise à jour 26/01/2021)",
+        "url": "https://ispf.pf/content//uploads/Fiche_de_poste_Charge_d_etudes_statistiques_Tourisme_d449be2660.pdf",
+        "precision": "SAS et R"
+      },
+      {
+        "titre": "ISPF - Fiche de poste « Assistant géomaticien cartographe » (poste 161 211, mise à jour 27/03/2025)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/06/FP_03_ISPF_161211_B_TEC_Assistant-geomaticien-cartographe_27-03-2025_CMC.pdf",
+        "precision": "ArcGIS, QGIS"
+      }
+    ],
+    "fiche": "ispf-10",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q055",
+    "theme": "ispf",
+    "sous_theme": "ieom",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Quelle est la nature de l'IEOM, dont le directeur siège au conseil d'administration de l'ISPF ?",
+    "propositions": [
+      "Un établissement public national, institut d'émission du franc CFP",
+      "L'organisme de tutelle de l'ISPF",
+      "Le service statistique de la CPS",
+      "Un service du Pays chargé du commerce extérieur"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "L'IEOM est l'institut d'émission d'outre-mer, établissement public national qui émet le franc CFP et assure des missions de banque centrale déléguée. Ce n'est ni un institut statistique, ni un organisme de tutelle de l'ISPF, ni un service du Pays.",
+    "erreurs_frequentes": [
+      "Croire que la présence au CA vaut tutelle."
+    ],
+    "sources": [
+      {
+        "titre": "Arrêté n° 770 CM du 13 août 1985 relatif à l'organisation, au fonctionnement et aux règles financières, budgétaires et comptables de l'institut territorial de la statistique (version consolidée au 25/11/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=157117",
+        "precision": "art. 2 (composition du CA)"
+      },
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "partenaires"
+      }
+    ],
+    "fiche": "ispf-11",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q056",
+    "theme": "ispf",
+    "sous_theme": "cerom",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quels sont les partenaires locaux du dispositif CEROM (comptes économiques rapides pour l'outre-mer) cités par l'ISPF ?",
+    "propositions": [
+      "ISPF, CPS, CCISM et douanes",
+      "ISPF, CESEC et APF",
+      "ISPF, SPPE, AFD et IEOM",
+      "ISPF et ISEE uniquement"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Selon la publication de l'ISPF de 2010, le CEROM associe l'ISPF, le service du plan et de la prévision économique (SPPE), l'AFD et l'IEOM, et s'intègre dans une comitologie nationale (avec l'INSEE). La CPS, la CCISM ou les douanes sont des producteurs de données, pas des partenaires du CEROM.",
+    "sources": [
+      {
+        "titre": "L'ISPF, trente ans de statistiques publiques (Points forts n° 9/2010)",
+        "url": "https://data.ispf.pf/docs/default-source/publi-pf-bilans-et-etudes/PF_2010_n09_Trente_ans_de_statistiques_publiques.pdf",
+        "precision": "partenariat CEROM"
+      }
+    ],
+    "fiche": "ispf-11",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q057",
+    "theme": "ispf",
+    "sous_theme": "coordination",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Qui coordonne la statistique publique en Polynésie française ? Existe-t-il un équivalent local du CNIS ou de l'Autorité de la statistique publique ?",
+    "explication": "La coordination relève de l'ISPF, « sur demande du pays » depuis 2025 (art. 2), et passe par le programme annuel de toutes les enquêtes des services publics, que les services déclarent à l'ISPF, et par le visa obligatoire du ministre (art. 3-4 de la délibération 76-50). Il n'existe pas d'équivalent local du CNIS ni de l'Autorité de la statistique publique : le « conseil de la statistique » créé en 1976 a disparu (arrêté n° 578 CM de 1985 abrogé en 1999), et c'est le CA de l'ISPF qui donne son avis sur le programme. Les organes nationaux interviennent pour le RP (label CNIS n° 2022X064EC).",
+    "points_cles": [
+      "ISPF coordinateur, sur demande du Pays",
+      "Programme annuel et visa ministériel",
+      "Pas de CNIS ni d'autorité statistique locale",
+      "Conseil de la statistique de 1976 disparu en 1999",
+      "CNIS présent pour le RP (label)"
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 2, 3, 4 et 9"
+      },
+      {
+        "titre": "Arrêté du 10 janvier 2024 relatif à la diffusion des résultats du recensement de la population de la Polynésie française de 2022 (JORF 07/02/2024)",
+        "url": "https://www.ispf.pf/content//uploads/RP_2022_Arrete_du_10_janvier_2024_relatif_a_la_diffusion_des_resultats_du_recensement_de_la_population_de_la_Polynesie_francaise_de_2022_ab13a321c3.pdf",
+        "precision": "label CNIS"
+      }
+    ],
+    "fiche": "ispf-11",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q058",
+    "theme": "ispf",
+    "sous_theme": "producteurs",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "L'emploi en Polynésie peut être mesuré par plusieurs sources. Lesquelles, produites par qui, et pourquoi le jury attend-il que vous sachiez « qui produit quoi » ?",
+    "explication": "L'enquête emploi de l'ISPF mesure l'emploi au sens du BIT (taux d'emploi des 15-64 ans : 57,7 % au T2 2024). Les déclarations à la CPS mesurent l'emploi salarié (75 755 emplois en moyenne en 2025, +2,5 %), exploitées par l'ISPF. Un même phénomène peut donc avoir plusieurs chiffres selon les concepts et sources. Plus largement : l'INSEE est responsable du RP et du NIR, l'IEOM produit les données monétaires, les douanes le commerce extérieur, la DICP les données fiscales. Savoir qui produit quoi évite les confusions et permet de commenter un chiffre avec sa source et son concept.",
+    "points_cles": [
+      "Enquête emploi (BIT) vs déclarations CPS (emploi salarié)",
+      "Chiffres datés et sourcés",
+      "Rôle de l'INSEE, de l'IEOM, des douanes, de la DICP",
+      "Concept + source + date pour tout chiffre"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Thème Emploi",
+        "url": "https://www.ispf.pf/themes/emploi",
+        "precision": "thème emploi"
+      },
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "sources administratives"
+      },
+      {
+        "titre": "ISPF - NIR",
+        "url": "https://www.ispf.pf/nir",
+        "precision": "NIR"
+      }
+    ],
+    "fiche": "ispf-11",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q059",
+    "theme": "ispf",
+    "sous_theme": "ipc",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Comment le niveau mensuel de l'indice des prix à la consommation est-il officiellement constaté en Polynésie française ?",
+    "propositions": [
+      "Par décret du Premier ministre",
+      "Par arrêté du conseil des ministres publié au JOPF",
+      "Par arrêté du haut-commissaire",
+      "Par délibération du conseil d'administration de l'ISPF"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Le niveau mensuel de l'IPC est constaté par arrêté du conseil des ministres publié au JOPF. Il n'est pas fixé par décret, ni par le haut-commissaire, et l'ISPF ne fixe pas les prix : il les mesure.",
+    "sources": [
+      {
+        "titre": "ISPF - Thème Prix (IPC)",
+        "url": "https://www.ispf.pf/themes/prix",
+        "precision": "IPC, arrêté de constatation"
+      }
+    ],
+    "fiche": "ispf-12",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q060",
+    "theme": "ispf",
+    "sous_theme": "vie-chere",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon l'enquête de comparaison spatiale des prix 2022, de combien les prix en Polynésie dépassent-ils ceux de la métropole, à panier comparable ?",
+    "propositions": [
+      "+31 %",
+      "+12 %",
+      "+45 %",
+      "+60 %"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "L'écart mesuré en 2022 est de +31 %. Cet indicateur alimente le débat sur la vie chère ; les autres valeurs ne correspondent pas au résultat publié.",
+    "sources": [
+      {
+        "titre": "ISPF - Thème Prix (IPC)",
+        "url": "https://www.ispf.pf/themes/prix",
+        "precision": "comparaison spatiale 2022"
+      }
+    ],
+    "fiche": "ispf-12",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q061",
+    "theme": "ispf",
+    "sous_theme": "role-ispf",
+    "difficulte": "facile",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "L'ISPF fixe les prix réglementés en fonction de l'évolution de l'IPC qu'il calcule.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. L'ISPF mesure ; les décisions (prix réglementés, revalorisations) relèvent du gouvernement. Le principe d'accès égal et d'impartialité impose de séparer la mesure de la décision.",
+    "sources": [
+      {
+        "titre": "ISPF - Thème Prix (IPC)",
+        "url": "https://www.ispf.pf/themes/prix",
+        "precision": "IPC"
+      },
+      {
+        "titre": "UNSD - Principes fondamentaux de la statistique officielle",
+        "url": "https://unstats.un.org/fpos/",
+        "precision": "principe 1"
+      }
+    ],
+    "fiche": "ispf-12",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q062",
+    "theme": "ispf",
+    "sous_theme": "decision-publique",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Donnez des exemples concrets d'utilisation des statistiques de l'ISPF dans la décision publique en Polynésie française.",
+    "explication": "Prix : IPC constaté chaque mois par arrêté CM, servant aux indexations ; comparaison spatiale (+31 % en 2022) dans le débat sur la vie chère. BTP : observatoire recréé par l'arrêté n° 2262 CM du 03/12/2024, index BTP. Emploi : emploi salarié CPS (75 755 en 2025). Tourisme : bilan annuel (283 333 touristes en 2025, record). Population : chiffres du RP 2022 applicables aux lois et règlements depuis le 1er janvier 2023 ; fécondité de 1,6 et vieillissement, enjeux pour retraites, santé, éducation. Macroéconomie : croissance 2025 portée principalement par la demande extérieure. L'ISPF fournit la mesure, le politique décide.",
+    "points_cles": [
+      "IPC et indexations / vie chère",
+      "Observatoire du BTP",
+      "Emploi CPS",
+      "Tourisme",
+      "Populations du RP et dotations",
+      "Vieillissement démographique",
+      "La mesure n'est pas la décision"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Thème Prix (IPC)",
+        "url": "https://www.ispf.pf/themes/prix",
+        "precision": "IPC"
+      },
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "textes BTP"
+      },
+      {
+        "titre": "ISPF - Thème Emploi",
+        "url": "https://www.ispf.pf/themes/emploi",
+        "precision": "emploi"
+      },
+      {
+        "titre": "ISPF - Le bilan du tourisme de l'année 2025 (Points Études et Bilans n° 1543)",
+        "url": "https://www.ispf.pf/publication/le-bilan-du-tourisme-de-l-annee-2025-1",
+        "precision": "tourisme"
+      },
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JORF 21/12/2022)",
+        "url": "https://ispf.pf/content/uploads/Decret_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_de_Polynesie_francaise_7ed43eca47.pdf",
+        "precision": "art. 4"
+      },
+      {
+        "titre": "ISPF - Thème Population (Bilan démographique 2025)",
+        "url": "https://www.ispf.pf/themes/population",
+        "precision": "bilan démographique"
+      },
+      {
+        "titre": "ISPF - Thème Conjoncture et PIB",
+        "url": "https://www.ispf.pf/themes/pib",
+        "precision": "PIB 2025"
+      }
+    ],
+    "fiche": "ispf-12",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q063",
+    "theme": "ispf",
+    "sous_theme": "statistique-confiance",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Commentez cette citation : « Il y a trois sortes de mensonges : les mensonges, les sacrés mensonges et les statistiques » (Mark Twain).",
+    "explication": "Reconnaître la part de vérité : une statistique peut être mal construite, sortie de son contexte ou instrumentalisée (choix de l'indicateur, du concept, de la date). Répondre par les garanties de la statistique publique : principes fondamentaux de l'ONU (impartialité, accès égal, transparence des méthodes, prévention de l'usage abusif), désormais inscrits dans les missions de l'ISPF ; calendriers de diffusion publics (IPC le 20 du mois) ; publication des révisions. Illustrer en PF : population municipale (278 786) vs estimation (279 500) vs population totale (283 147), emploi BIT vs emploi CPS. Ouvrir sur le rôle du développeur : traçabilité, reproductibilité, documentation des chaînes.",
+    "points_cles": [
+      "Admettre le risque d'instrumentalisation",
+      "Principes de l'ONU comme garde-fous",
+      "Transparence : méthodes, calendrier, révisions",
+      "Exemple polynésien de concepts différents",
+      "Rôle du numérique : traçabilité et reproductibilité"
+    ],
+    "relances": [
+      "Un indicateur vous paraît mal interprété dans la presse : que faites-vous ?"
+    ],
+    "sources": [
+      {
+        "titre": "UNSD - Principes fondamentaux de la statistique officielle",
+        "url": "https://unstats.un.org/fpos/",
+        "precision": "principes 1, 3 et 4"
+      },
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 2"
+      },
+      {
+        "titre": "ISPF - Thème Prix (IPC)",
+        "url": "https://www.ispf.pf/themes/prix",
+        "precision": "calendrier IPC"
+      },
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JORF 21/12/2022)",
+        "url": "https://ispf.pf/content/uploads/Decret_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_de_Polynesie_francaise_7ed43eca47.pdf",
+        "precision": "populations RP 2022"
+      }
+    ],
+    "fiche": "ispf-12",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Attaché d'administration de la fonction publique de la Polynésie française",
+      "annee": 2006,
+      "epreuve": "Entretien avec le jury (oral)",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/Entretien_avec_le_jury_Attache_2006-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q064",
+    "theme": "ispf",
+    "sous_theme": "presentation",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "Présentez l'ISPF en deux minutes.",
+    "explication": "EPA du Pays créé par la délibération n° 76-50 du 9/07/1976, actif depuis 1980, nom actuel depuis 1999. Tutelle du ministère de l'économie ; CA de 8 membres présidé par le ministre de l'économie. Directeur : M. Hugues Horatius-Clovis depuis le 15/07/2025. 7 départements, 55 agents présents et payés au 31/12/2025 (environ 45 permanents selon le site : périmètres différents), environ 690 MF CFP de recettes en 2025 dont environ 89 % de subvention du Pays. Missions réécrites en 2025 : indicateurs et enquêtes conformes aux principes de l'ONU, comptes et PIB, répertoire compatible Sirene, diffusion respectant le secret, coordination sur demande du Pays. Partenaire de l'INSEE pour le RP (prochain : septembre 2027).",
+    "points_cles": [
+      "Statut et date de création",
+      "Tutelle et CA",
+      "Directeur actuel",
+      "Organisation et moyens chiffrés et datés",
+      "Missions 2025",
+      "Lien avec l'INSEE et RP 2027"
+    ],
+    "relances": [
+      "Et le département informatique, que fait-il ?",
+      "Pouvez-vous préciser la source de ces chiffres ?"
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 1er et 2"
+      },
+      {
+        "titre": "Arrêté n° 770 CM du 13 août 1985 relatif à l'organisation, au fonctionnement et aux règles financières, budgétaires et comptables de l'institut territorial de la statistique (version consolidée au 25/11/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=157117",
+        "precision": "art. 2"
+      },
+      {
+        "titre": "Arrêté n° 634 CM du 9 mai 2025 portant nomination de M. Hugues HORATIUS-CLOVIS en qualité de directeur de l'ISPF (JOPF n° 106 du 13/05/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1020046",
+        "precision": "nomination"
+      },
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "départements"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'APF - Année 2025, fiche 3.6.1.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6.1.10_EPA_ISPF_Institut_statistique.pdf",
+        "precision": "bilan social et finances 2025"
+      },
+      {
+        "titre": "ISPF - Recensement de la population 2027 (page enquête RP2027)",
+        "url": "https://ispf.pf/ispf/enquete/RP2027",
+        "precision": "RP 2027"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigee : ajout de la nuance 45/55 agents (DIVERGENCES ispf n° 2))"
+  },
+  {
+    "id": "ispf-q065",
+    "theme": "ispf",
+    "sous_theme": "motivation",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Pourquoi voulez-vous être ingénieur développeur à l'ISPF plutôt que dans une DSI ou dans le privé ?",
+    "explication": "Réponse personnelle, étayée : le sens (la donnée publique au service des décisions du Pays) ; la diversité technique (collecte sur tablette, bases de données, SIG, web Astro/Strapi, sécurité) ; une petite structure où l'on a de l'impact ; l'actualité (RP 2027, exploitation du budget des familles 2025-2026, exigence de compatibilité Sirene) ; l'éthique du secret statistique.",
+    "points_cles": [
+      "Sens du service public de la donnée",
+      "Diversité technique concrète",
+      "Taille de la structure",
+      "Projets d'actualité sourcés",
+      "Éthique du secret"
+    ],
+    "relances": [
+      "Qu'est-ce qui pourrait vous décevoir ?"
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 2"
+      },
+      {
+        "titre": "ISPF - Recensement de la population 2027 (page enquête RP2027)",
+        "url": "https://ispf.pf/ispf/enquete/RP2027",
+        "precision": "RP 2027"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'APF - Année 2025, fiche 3.6.1.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6.1.10_EPA_ISPF_Institut_statistique.pdf",
+        "precision": "budget des familles 2025"
+      },
+      {
+        "titre": "ISPF - Fiche de poste « Technicien d'administration et d'exploitation des systèmes et réseaux » (poste 161 201, mise à jour 29/08/2024)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/06/FP_03_ISPF_161201_B_TECH_Technicien-dadministration-et-dexploitation-des-systemes-et-reseaux_29-08-2024-BAC.pdf",
+        "precision": "compétences"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q066",
+    "theme": "ispf",
+    "sous_theme": "priorites",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Quelles seraient vos trois priorités pour vos six premiers mois à l'ISPF ?",
+    "explication": "Proposition personnelle, à justifier : 1) diagnostic du SI et des dettes techniques, avec documentation (petite équipe, risque de dépendance aux personnes) ; 2) contribution aux outils de collecte pour les grandes opérations (RP 2027, enquête emploi 2027) en lien avec l'INSEE et le département Enquêtes ; 3) un premier livrable visible, par exemple automatiser une publication open data vers data.gouv.fr ou prototyper une API, avec contrôle du secret.",
+    "points_cles": [
+      "Diagnostic et documentation",
+      "Grandes opérations 2027",
+      "Livrable visible et utile",
+      "Respect du secret et des priorités de la direction"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Recensement de la population 2027 (page enquête RP2027)",
+        "url": "https://ispf.pf/ispf/enquete/RP2027",
+        "precision": "RP 2027"
+      },
+      {
+        "titre": "ISPF - Liste des enquêtes (rubrique Enquêtes) et FAQ",
+        "url": "https://ispf.pf/ispf/enquete",
+        "precision": "enquête emploi 2027"
+      },
+      {
+        "titre": "data.gouv.fr - Organisation Institut de la statistique de la Polynésie française",
+        "url": "https://www.data.gouv.fr/fr/organizations/institut-de-la-statistique-de-la-polynesie-francaise/",
+        "precision": "data.gouv.fr"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q067",
+    "theme": "ispf",
+    "sous_theme": "fuite-donnees",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "situation",
+    "enonce": "Vous découvrez qu'un fichier contenant des réponses individuelles d'enquête est accessible publiquement sur un serveur de l'ISPF. Que faites-vous ?",
+    "explication": "Procédure générique : confiner immédiatement (retirer l'accès), préserver les traces (journaux), prévenir la hiérarchie et le DPO (dpo@ispf.pf), évaluer l'ampleur et le risque pour les personnes ; notifier l'autorité de contrôle (la CNIL, à laquelle l'ISPF renvoie) et informer les personnes si le risque l'exige ; analyser la cause, corriger, documenter. Rappeler l'enjeu : le secret statistique et la confiance des répondants. Nuance : le régime exact de protection des données applicable en PF (RGPD via la loi 78-17) n'est pas vérifié dans le corpus.",
+    "points_cles": [
+      "Confinement immédiat",
+      "Préservation des preuves",
+      "Alerte hiérarchie et DPO",
+      "Évaluation du risque",
+      "Notification CNIL / information des personnes selon le risque",
+      "Analyse de cause et correction",
+      "Confiance des répondants"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Protection des données (RGPD)",
+        "url": "https://ispf.pf/ispf/rgpd",
+        "precision": "DPO, CNIL"
+      },
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 7"
+      },
+      {
+        "titre": "ISPF - Fiche de poste « Technicien d'administration et d'exploitation des systèmes et réseaux » (poste 161 201, mise à jour 29/08/2024)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/06/FP_03_ISPF_161201_B_TECH_Technicien-dadministration-et-dexploitation-des-systemes-et-reseaux_29-08-2024-BAC.pdf",
+        "precision": "sauvegardes, sécurité"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q068",
+    "theme": "ispf",
+    "sous_theme": "sas-r-python",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Les statisticiens de l'ISPF utilisent SAS et R. Faut-il migrer vers des outils open source comme R ou Python ?",
+    "explication": "Partir du fait : SAS et R sont demandés aux chargés d'études (fiche de poste 2021) ; aucune source ne fait état d'une migration ou d'un usage de Python. Position équilibrée : accompagner sans imposer ; avantages de l'open source (coûts de licence, reproductibilité, écosystème) ; conditions : inventaire des programmes, double run pour vérifier les résultats, formation, outillage fourni par l'équipe informatique (dépôts Git, environnements, paquets internes). Décision à prendre avec les métiers et la direction.",
+    "points_cles": [
+      "Fait sourcé : SAS et R",
+      "Ne pas affirmer de migration non sourcée",
+      "Avantages et coûts d'une migration",
+      "Double run et formation",
+      "Rôle d'outillage de l'informatique",
+      "Décision partagée avec les métiers"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Fiche de poste « Chargé d'études statistiques Tourisme » (mise à jour 26/01/2021)",
+        "url": "https://ispf.pf/content//uploads/Fiche_de_poste_Charge_d_etudes_statistiques_Tourisme_d449be2660.pdf",
+        "precision": "compétences demandées"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ispf-q069",
+    "theme": "ispf",
+    "sous_theme": "rgpd",
+    "difficulte": "expert",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Quelles sont les spécificités de la protection des données personnelles pour un institut statistique comme l'ISPF, et quelle incertitude juridique existe en Polynésie ?",
+    "explication": "Spécificités, selon la page RGPD de l'ISPF : pas de droit à l'effacement ni d'opposition pour les traitements statistiques d'intérêt public (art. 17-3-b et 21-6 du RGPD cités par l'ISPF) ; finalité statistique, minimisation (pas de noms dans le fichier informatisé du RP), durée de conservation, DPO, recours auprès de la CNIL. Incertitude : la PF est un PTOM, le RGPD n'y est pas directement applicable en tant que droit de l'Union ; l'applicabilité passe vraisemblablement par la loi 78-17 modifiée, point non vérifié. Le dire au jury plutôt que de trancher.",
+    "points_cles": [
+      "Limites des droits d'effacement et d'opposition pour la statistique",
+      "Finalité, minimisation, conservation",
+      "DPO et CNIL",
+      "Incertitude : RGPD en PTOM, loi 78-17 (non vérifié)",
+      "Savoir exposer une incertitude"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Protection des données (RGPD)",
+        "url": "https://ispf.pf/ispf/rgpd",
+        "precision": "page RGPD"
+      },
+      {
+        "titre": "ISPF - Recensement de la population 2027 (page enquête RP2027)",
+        "url": "https://ispf.pf/ispf/enquete/RP2027",
+        "precision": "absence des noms"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  }
+]

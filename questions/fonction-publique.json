@@ -1,0 +1,2453 @@
+[
+  {
+    "id": "fp-q001",
+    "theme": "fonction-publique",
+    "sous_theme": "statut-general",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel texte constitue le statut général des fonctionnaires de l'administration de la Polynésie française et de ses établissements publics administratifs ?",
+    "propositions": [
+      "La délibération n° 95-215 AT du 14 décembre 1995 modifiée",
+      "La délibération n° 2004-15 APF du 22 janvier 2004",
+      "La loi n° 83-634 du 13 juillet 1983 (loi Le Pors)",
+      "Le code général de la fonction publique (CGFP)"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Le statut général de la FPPF est la délibération n° 95-215 AT du 14 décembre 1995 modifiée (Assemblée territoriale), modifiée depuis 2004 par délibérations APF et lois du pays. La loi n° 83-634 et le CGFP sont des textes métropolitains non applicables à la FPPF ; la délibération n° 2004-15 APF régit les agents non titulaires, pas les fonctionnaires.",
+    "erreurs_frequentes": [
+      "Citer la loi Le Pors ou le CGFP comme droit applicable aux agents du Pays."
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 1er"
+      }
+    ],
+    "fiche": "adm-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q002",
+    "theme": "fonction-publique",
+    "sous_theme": "categories",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Combien de catégories hiérarchiques compte la fonction publique de la Polynésie française ?",
+    "propositions": [
+      "Trois : A, B et C",
+      "Quatre : A, B, C et D",
+      "Cinq : A+, A, B, C et D",
+      "Deux : cadres et non-cadres"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Le statut distingue 4 catégories, A, B, C et D, par ordre hiérarchique décroissant (art. 18). La catégorie D a disparu en métropole, qui n'en compte que trois : c'est un piège classique. Il n'existe pas de catégorie « A+ » statutaire.",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 18"
+      }
+    ],
+    "fiche": "adm-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q003",
+    "theme": "fonction-publique",
+    "sous_theme": "conditions-acces",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Les ressortissants d'un État membre de l'Union européenne peuvent accéder aux emplois de la fonction publique de la Polynésie française dans les mêmes conditions qu'en métropole.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. L'article 4 du statut exige la nationalité française (avec droits civiques, casier compatible, situation régulière au regard du service national, aptitude physique). L'ouverture aux ressortissants UE existe en métropole mais pas en FPPF.",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 4"
+      }
+    ],
+    "fiche": "adm-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q004",
+    "theme": "fonction-publique",
+    "sous_theme": "temps-de-travail",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle est la durée hebdomadaire de travail fixée par le statut général de la FPPF ?",
+    "propositions": [
+      "37 heures 30",
+      "40 heures",
+      "39 heures",
+      "35 heures"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "L'article 64 bis du statut fixe la durée hebdomadaire à 39 heures. Les 35 heures sont la référence métropolitaine ; 37 h 30 et 40 h ne correspondent à aucune règle du statut.",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 64 bis"
+      }
+    ],
+    "fiche": "adm-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q005",
+    "theme": "fonction-publique",
+    "sous_theme": "organismes-consultatifs",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Le déploiement d'un nouvel outil métier modifie l'organisation du travail d'un service. Quel organisme consultatif connaît des programmes de modernisation des méthodes et techniques de travail ?",
+    "propositions": [
+      "Le Conseil supérieur de la fonction publique (CSFP)",
+      "Le conseil de discipline",
+      "La commission administrative paritaire (CAP)",
+      "Le comité technique paritaire (CTP)"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Le comité technique paritaire (CTP), institué par service, AAI et EP, est compétent pour l'organisation et le fonctionnement des services, les programmes de modernisation des méthodes et techniques de travail, l'hygiène et la sécurité (art. 50). La CAP traite des situations individuelles (carrière, mutations, discipline) ; le CSFP est saisi des projets de délibération relatifs à la FPPF et sert d'instance de recours ; le conseil de discipline est la CAP siégeant en matière disciplinaire.",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 37, 45 et 50"
+      }
+    ],
+    "fiche": "adm-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q006",
+    "theme": "fonction-publique",
+    "sous_theme": "champ-application",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Le statut général de la FPPF (délib. n° 95-215 AT) régit les personnels des établissements publics industriels et commerciaux du Pays, comme l'OPT.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. L'article 1er limite le statut aux fonctionnaires titularisés de l'administration de la PF et de ses établissements publics administratifs (EPA). L'OPT est un EPIC (rapport 2025, 3.6) : son personnel relève en principe du droit privé, sauf fonctionnaires détachés.",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 1er"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 3.6 Établissements publics (introduction)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6_Etablissements_publics_introduction.pdf",
+        "precision": "liste des EPIC"
+      }
+    ],
+    "fiche": "adm-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q007",
+    "theme": "fonction-publique",
+    "sous_theme": "double-qualite",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Un agent peut être simultanément fonctionnaire de la Polynésie française et fonctionnaire de l'État.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. L'article 4 bis interdit la double qualité de fonctionnaire : l'agent doit opter au moment de sa titularisation entre la FPPF et l'autre fonction publique.",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 4 bis"
+      }
+    ],
+    "fiche": "adm-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q008",
+    "theme": "fonction-publique",
+    "sous_theme": "statut-general",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "D'un point de vue juridique, qu'est-ce qui distingue les fonctionnaires des autres catégories de salariés ?",
+    "explication": "Le fonctionnaire du Pays est dans une situation statutaire et réglementaire, et non contractuelle : il est nommé dans un emploi permanent et titularisé dans un grade (art. 1er), le grade étant distinct de l'emploi (art. 21). Il est recruté en principe par concours (art. 53), soumis à des obligations propres (exclusivité, discrétion et secret, obéissance : art. 11 à 14) et à un régime disciplinaire statutaire (art. 15, 85). Les agents non titulaires sont des agents de droit public régis par la délib. n° 2004-15 APF, sauf les enquêteurs ponctuels de l'ISPF, de droit privé (art. 35). Les salariés relèvent du code du travail et d'un contrat. Nuance PF : les fonctionnaires sont affiliés à la CPS comme les salariés (art. 26, 71).",
+    "points_cles": [
+      "Situation statutaire et réglementaire (art. 1er) vs contrat",
+      "Titularisation dans un grade ; grade distinct de l'emploi (art. 21)",
+      "Concours (art. 53)",
+      "Obligations et discipline statutaires (art. 11-15, 85)",
+      "ANT de droit public (délib. 2004-15) ; enquêteurs ISPF de droit privé (art. 35)",
+      "Particularité PF : affiliation à la CPS"
+    ],
+    "relances": [
+      "Le fonctionnaire peut-il négocier son traitement ?",
+      "Que change la titularisation ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 1er, 21, 26, 35, 53, 71"
+      }
+    ],
+    "fiche": "adm-01",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2018 (épreuve du 25/04/2019)",
+      "epreuve": "Série de questions relatives à l'organisation administrative, la fonction publique et les règles budgétaires et comptables de la Polynésie française",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q009",
+    "theme": "fonction-publique",
+    "sous_theme": "concours",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Comment le statut répartit-il les postes offerts entre concours externe et concours interne ?",
+    "propositions": [
+      "Au moins 50 % pour le concours externe, au plus 50 % pour le concours interne",
+      "Au moins 2/3 pour le concours interne",
+      "Libre répartition par le jury",
+      "Un tiers externe, un tiers interne, un tiers troisième concours"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "L'article 53 prévoit au moins 50 % des postes au concours externe et au plus 50 % au concours interne. Les autres répartitions ne figurent pas dans le statut.",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 53"
+      }
+    ],
+    "fiche": "adm-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q010",
+    "theme": "fonction-publique",
+    "sous_theme": "concours-interne",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Qui peut se présenter au concours interne de la FPPF ?",
+    "propositions": [
+      "Toute personne justifiant de 3 ans d'expérience dans le secteur privé",
+      "Les fonctionnaires et les agents non fonctionnaires justifiant de 3 ans de services effectifs au Pays",
+      "Les fonctionnaires et ANT justifiant de 2 ans de services",
+      "Les seuls fonctionnaires justifiant de 5 ans de services"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Depuis la LP n° 2020-3, le concours interne est ouvert aux fonctionnaires de la FPPF et aux agents non fonctionnaires de l'administration justifiant de 3 ans de services effectifs dans un service, une AAI ou un EPA du Pays (art. 53-2°). L'expérience privée relève du concours externe (art. 53-1°).",
+    "erreurs_frequentes": [
+      "Oublier que les ANT et ANFA ont accès au concours interne."
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 53-2° (LP n° 2020-3)"
+      }
+    ],
+    "fiche": "adm-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q011",
+    "theme": "fonction-publique",
+    "sous_theme": "stage",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Le stage du fonctionnaire stagiaire dure au plus un an et ne peut en aucun cas être renouvelé.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La durée initiale du stage est d'un an au maximum (hors certains congés), elle peut être plus longue si le statut particulier le prévoit, et le stage est renouvelable. Le stagiaire peut aussi être licencié en cours de stage pour insuffisance professionnelle ou faute disciplinaire, après avis de la CAP (art. 60).",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 60"
+      }
+    ],
+    "fiche": "adm-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q012",
+    "theme": "fonction-publique",
+    "sous_theme": "stage",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Lauréat du concours d'ingénieur, vous êtes ingénieur stagiaire depuis neuf mois. Votre chef de service vous indique que votre travail est jugé insuffisant. Qu'est-ce que vous risquez, de quelles garanties disposez-vous et comment réagissez-vous ?",
+    "explication": "La nomination comme stagiaire est conditionnelle (art. 60). À l'issue du stage, l'agent est titularisé, ou le stage est renouvelé, ou il est licencié. Le licenciement est même possible en cours de stage pour insuffisance professionnelle, après avis de la CAP. Le refus de titularisation relève aussi de la CAP (art. 48). Réaction attendue : demander un entretien pour objectiver les attentes, proposer un plan d'action (formation, points d'étape), tracer ses réalisations, se rappeler que la CAP est consultée.",
+    "points_cles": [
+      "Stage = nomination conditionnelle (art. 60)",
+      "Issues : titularisation, renouvellement, licenciement",
+      "Licenciement en cours de stage possible pour insuffisance ou faute, après avis CAP",
+      "Refus de titularisation soumis à la CAP (art. 48)",
+      "Attitude : dialogue, plan d'amélioration, formation, traçabilité"
+    ],
+    "relances": [
+      "Le stagiaire peut-il être détaché ?",
+      "Quelle différence avec la situation d'un titulaire insuffisant ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 48 et 60"
+      }
+    ],
+    "fiche": "adm-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q013",
+    "theme": "fonction-publique",
+    "sous_theme": "ingenieurs",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel texte fixe le statut particulier du cadre d'emplois des ingénieurs de la Polynésie française ?",
+    "propositions": [
+      "Délibération n° 95-221 AT",
+      "Délibération n° 2004-15 APF",
+      "Délibération n° 95-230 AT",
+      "Délibération n° 95-215 AT"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Le statut particulier des ingénieurs est la délibération n° 95-230 AT du 14 décembre 1995 (page DTI « ingénieurs »). La 95-215 AT est le statut général, la 95-221 AT porte sur la notation, la 2004-15 APF sur les agents non titulaires.",
+    "sources": [
+      {
+        "titre": "Cadre d'emplois des ingénieurs – page DTI",
+        "url": "https://www.service-public.pf/dti/je-souhaite-rejoindre-la-fonction-publique/cadres-emplois/ingenieurs/",
+        "precision": "statut particulier"
+      },
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "liste des textes du Tome I"
+      }
+    ],
+    "fiche": "adm-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q014",
+    "theme": "fonction-publique",
+    "sous_theme": "dsi-recrutement",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "La DSI est seule habilitée à recruter des professionnels des métiers de l'informatique pour l'administration du Pays.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. Selon le rapport 2025 du Président (fiche DSI), la DSI est seule habilitée à recruter des professionnels des métiers de l'informatique pour l'administration de la Polynésie française.",
+    "sources": [
+      {
+        "titre": "Rapport du Président 2025 – 3.4.35 Direction du système d'information (DSI)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.4.35_DSI.pdf",
+        "precision": "missions de la DSI"
+      }
+    ],
+    "fiche": "adm-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q015",
+    "theme": "fonction-publique",
+    "sous_theme": "egal-acces",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Le principe d'égal accès aux emplois publics de la Polynésie française",
+    "explication": "Le principe découle de l'art. 6 de la DDHC et s'applique aux emplois du Pays. Le statut le met en œuvre par le recrutement par concours, externe et interne (art. 53), un jury qui peut se répartir en groupes d'examinateurs avec péréquation des notes (art. 54), et des listes classées par ordre de mérite avec nominations dans cet ordre (art. 54). La non-discrimination est posée à l'art. 5. Les recrutements distincts hommes/femmes sont exceptionnels (art. 5-1, 55). La publicité des vacances est obligatoire (art. 80). Les dérogations sont limitées : recrutements sans concours de l'art. 56, travailleurs handicapés (art. 59 s.), ANT par dérogation (art. 33-34). Condition propre à la PF : la nationalité française (art. 4).",
+    "points_cles": [
+      "Fondement : art. 6 DDHC",
+      "Concours externe/interne (art. 53), jury, péréquation (art. 54)",
+      "Non-discrimination (art. 5)",
+      "Publicité des vacances (art. 80)",
+      "Exceptions encadrées : art. 56, travailleurs handicapés, ANT",
+      "Nationalité française exigée (art. 4)"
+    ],
+    "relances": [
+      "Le recours croissant aux ANT porte-t-il atteinte à ce principe ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 4, 5, 53 à 56, 80"
+      }
+    ],
+    "fiche": "adm-02",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2011 (épreuve du 28/03/2013)",
+      "epreuve": "Série de questions relatives à l'organisation administrative, la fonction publique et les règles budgétaires et comptables de la Polynésie française",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q016",
+    "theme": "fonction-publique",
+    "sous_theme": "positions",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Dans quelle position le fonctionnaire est-il placé hors de son cadre d'emplois et cesse-t-il de bénéficier de ses droits à l'avancement et à la retraite ?",
+    "propositions": [
+      "Le détachement",
+      "La mise à disposition",
+      "Le congé parental",
+      "La disponibilité"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "En disponibilité, le fonctionnaire est hors de son cadre d'emplois et perd ses droits à l'avancement et à la retraite (art. 72). En détachement, il est aussi hors de son cadre d'origine mais conserve avancement et retraite (art. 69-71). En mise à disposition, il reste dans son cadre et est payé par son administration (art. 68). Le congé parental conserve un avancement d'échelon réduit de moitié (art. 75).",
+    "erreurs_frequentes": [
+      "Confondre détachement et disponibilité."
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 68 à 75"
+      }
+    ],
+    "fiche": "adm-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q017",
+    "theme": "fonction-publique",
+    "sous_theme": "notation",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Comment la valeur professionnelle d'un fonctionnaire du Pays est-elle évaluée chaque année ?",
+    "propositions": [
+      "Une note chiffrée de 0 à 100 attribuée par le chef de service, assortie d'appréciations",
+      "Un entretien professionnel annuel sans note chiffrée",
+      "Une note sur 20 attribuée par la CAP",
+      "Une note de 0 à 100 attribuée par le ministre pour tous les agents"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "La FPPF a conservé la notation chiffrée : une note annuelle sur une grille de 0 à 100, une appréciation sur 5 niveaux et une appréciation générale, établies par le chef de service (ou le directeur de l'EP), avec un recours en révision dans les 2 mois auprès du président de la CAP (délib. n° 95-221 AT ; art. 76 du statut). L'entretien professionnel sans note est le système métropolitain. Le ministre ne note que les chefs de service.",
+    "erreurs_frequentes": [
+      "Transposer l'entretien professionnel métropolitain."
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 76 ; délib. n° 95-221 AT, art. 2 à 7"
+      }
+    ],
+    "fiche": "adm-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q018",
+    "theme": "fonction-publique",
+    "sous_theme": "positions",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Les positions des fonctionnaires",
+    "explication": "Le fonctionnaire du Pays est toujours dans l'une des 5 positions (art. 62). 1) Activité : exercice effectif des fonctions d'un emploi du grade, y compris temps partiel (art. 65-67) et mise à disposition (art. 68 : il reste dans son cadre, payé par son administration, auprès d'organismes d'intérêt public, avec son accord). 2) Détachement : hors du cadre d'origine, avec conservation de l'avancement et de la retraite ; à la demande ou d'office, révocable, réintégration (art. 69-71). 3) Disponibilité : hors cadre, perte de l'avancement et de la retraite ; licenciement possible après refus de 3 postes, après avis CAP (art. 72). 4) Accomplissement du service national. 5) Congé parental : de droit, 2 ans au plus, avancement d'échelon réduit de moitié (art. 75). Le statut PF ne prévoit pas de position « hors cadres ». Les changements de position sont soumis à la CAP (art. 48).",
+    "points_cles": [
+      "5 positions (art. 62)",
+      "MAD = activité, l'agent reste dans son cadre (art. 68)",
+      "Détachement : garde avancement/retraite (art. 69-71)",
+      "Disponibilité : les perd ; 3 refus → licenciement (art. 72)",
+      "Congé parental 2 ans max. (art. 75)",
+      "Pas de hors cadres en PF ; avis CAP"
+    ],
+    "relances": [
+      "Comment passer de la DSI à l'ISPF ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 62 à 75"
+      }
+    ],
+    "fiche": "adm-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2009 (épreuve du 15/05/2012)",
+      "epreuve": "Série de questions relatives à l'organisation administrative, la fonction publique et les règles budgétaires et comptables de la Polynésie française",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q019",
+    "theme": "fonction-publique",
+    "sous_theme": "notation-avancement",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Peut-on considérer la notation et l'avancement comme des outils de management ? (5 points)",
+    "explication": "Réponse argumentée attendue. Oui : la note chiffrée (0-100), fixée par le chef de service au 1er trimestre, conditionne les réductions d'ancienneté pour l'avancement d'échelon (enveloppe de 3/4 de l'effectif noté en mois, 50 % des agents au plus) et alimente le tableau d'avancement de grade au choix après avis de la CAP. Le chef de service dispose donc d'un levier de reconnaissance (délib. 95-221 AT ; art. 76-79). Limites : l'avancement d'échelon à l'ancienneté maximale est de plein droit, une notation peu différenciée en réduirait la portée, le paritarisme (CAP, recours en révision dans les 2 mois, recours au CSFP) encadre la décision, et les quotas restreignent la marge. Ouverture : la métropole a remplacé la notation par l'entretien professionnel ; le projet PEPERU de refonte du statut est en cours.",
+    "points_cles": [
+      "Notation chiffrée et appréciations par le chef de service",
+      "Lien note → réductions d'ancienneté → avancement d'échelon",
+      "Tableau d'avancement de grade après avis CAP (au plus tard 15 décembre)",
+      "Limites : plein droit à l'ancienneté max., garanties paritaires, quotas",
+      "Comparaison avec l'entretien professionnel métropolitain ; PEPERU"
+    ],
+    "relances": [
+      "Comment noteriez-vous un agent brillant mais peu coopératif ?",
+      "Quels autres leviers de management avez-vous comme chef de projet ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 76 à 79 ; délib. n° 95-221 AT, art. 2 à 18"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 1.1.3 Bilan du ministère de la fonction publique, de l'emploi, du travail, de la modernisation… (MFT)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.1.3_Bilan_MFT.pdf",
+        "precision": "projet PEPERU"
+      }
+    ],
+    "fiche": "adm-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2019 (épreuve du 14/12/2021)",
+      "epreuve": "Série de questions relatives à l'organisation administrative, la fonction publique et les règles budgétaires et comptables de la Polynésie française",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigée : affirmation factuelle hors corpus (« les notes tendent à se resserrer ») reformulée en risque)"
+  },
+  {
+    "id": "fp-q020",
+    "theme": "fonction-publique",
+    "sous_theme": "demission",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "La démission d'un fonctionnaire du Pays produit effet dès la réception de sa lettre par l'administration.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La démission résulte d'une demande écrite marquant une volonté non équivoque. Elle ne prend effet qu'après acceptation par l'autorité (art. 92).",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 92"
+      }
+    ],
+    "fiche": "adm-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q021",
+    "theme": "fonction-publique",
+    "sous_theme": "ant",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Lequel de ces motifs ne permet PAS de recruter un agent non titulaire sur un emploi permanent au titre de l'article 33 du statut ?",
+    "propositions": [
+      "L'absence de cadre d'emplois correspondant",
+      "Un besoin saisonnier",
+      "Le remplacement d'un agent en disponibilité",
+      "Des connaissances techniques spécialisées"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Le besoin saisonnier relève de l'article 34, qui vise les emplois non permanents (saisonnier, surcroît exceptionnel d'activité, projet défini et non durable…). L'article 33 permet le recrutement sur emploi permanent notamment pour des connaissances techniques spécialisées (2°), en l'absence de cadre d'emplois (3°) ou pour remplacer des agents absents (6°).",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 33 et 34"
+      }
+    ],
+    "fiche": "adm-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q022",
+    "theme": "fonction-publique",
+    "sous_theme": "ant-ispf",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Les enquêteurs recrutés en CDD par l'ISPF pour des tâches ponctuelles de collecte statistique sont des agents non titulaires de droit public régis par la délibération n° 2004-15 APF.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. L'article 35 (LP n° 2018-4) prévoit une exception expresse : ces enquêteurs relèvent du droit du travail (code du travail de la PF), dans la limite de la durée maximale qu'il fixe. Les autres ANT des art. 33-34 relèvent bien d'un statut de droit public.",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 35 (LP n° 2018-4)"
+      }
+    ],
+    "fiche": "adm-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q023",
+    "theme": "fonction-publique",
+    "sous_theme": "agents-contractuels",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Les agents contractuels.",
+    "explication": "Principe : les emplois permanents sont occupés par des fonctionnaires (art. 3). Par dérogation, des agents non titulaires (ANT) de droit public, régis par la délib. n° 2004-15 APF, peuvent être recrutés sur emploi permanent dans les cas de l'art. 33 (emploi fonctionnel, connaissances techniques spécialisées, absence de cadre d'emplois, vacance entre deux concours, recrutement hors PF faute de candidat, remplacement) ou sur emploi non permanent (art. 34 : saisonnier, surcroît, projet défini et non durable, chantiers dans les îles, financements externes, apprentissage). Ils sont recrutés par acte d'engagement unilatéral (terminologie « recrutement » depuis la LP 2023-25), avec des durées maximales (par ex. 4 + 4 ans pour les connaissances techniques spécialisées, 3 ans portés à 6 pour un projet d'investissement). Ils sont soumis à la discrétion, au secret et à la réserve et ont leur propre échelle de sanctions (délib. 2004-15, art. 2, 12). Les garanties anti-discrimination et la protection fonctionnelle leur sont applicables. Les collaborateurs de cabinet n'ont aucun droit à titularisation (art. 36). À distinguer des ANFA (convention collective, statut en extinction) et des enquêteurs ISPF de droit privé (art. 35).",
+    "points_cles": [
+      "Principe art. 3, dérogations art. 33 (permanent) et 34 (non permanent)",
+      "Droit public, délib. 2004-15 APF ; acte de recrutement unilatéral",
+      "Durées maximales plafonnées",
+      "Obligations : discrétion, secret, réserve ; sanctions propres",
+      "ANT ≠ ANFA ≠ enquêteurs ISPF (droit privé) ≠ cabinets"
+    ],
+    "relances": [
+      "Que pensez-vous de la hausse des ANT relevée par le bilan social 2025 ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 3, 33 à 36 ; délib. n° 2004-15 APF, art. 2, 8, 9, 12"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 4.1 Ressources humaines : bilan social de l'administration",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/04.1_Ressources_humaines_bilan_social.pdf",
+        "precision": "évolution des effectifs d'ANT 2025"
+      }
+    ],
+    "fiche": "adm-04",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2013 (épreuve du 26/05/2014)",
+      "epreuve": "Série de questions relatives à l'organisation administrative, la fonction publique et les règles budgétaires et comptables de la Polynésie française",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q024",
+    "theme": "fonction-publique",
+    "sous_theme": "detachement",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "À quelle condition un fonctionnaire de l'État peut-il être détaché sur un emploi permanent de l'administration du Pays (art. 3 bis) ?",
+    "propositions": [
+      "Après dix ans de résidence en Polynésie française",
+      "Après avis conforme du haut-commissaire de la République",
+      "Après publication de la vacance pendant un mois sans candidat correspondant au profil",
+      "Sur simple accord de l'Assemblée de la PF"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "L'article 3 bis (LP 2016-33) subordonne le détachement à la publication de la vacance pendant un mois et à l'absence de candidat correspondant au profil, au nom de la continuité du service. Aucun avis du haut-commissaire, accord de l'APF ou durée de résidence n'est requis par ce texte.",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 3 bis (LP n° 2016-33)"
+      }
+    ],
+    "fiche": "adm-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q025",
+    "theme": "fonction-publique",
+    "sous_theme": "integration",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Le statut général permet l'intégration sans concours, dans la FPPF, de fonctionnaires de l'État, territoriaux ou hospitaliers détachés auprès du Pays.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. Depuis la LP n° 2022-37, l'article 56 range parmi les recrutements sans concours l'intégration de fonctionnaires d'État, territoriaux ou hospitaliers détachés. L'agent doit ensuite opter, car la double qualité est interdite (art. 4 bis).",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 56 c) et 4 bis"
+      }
+    ],
+    "fiche": "adm-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q026",
+    "theme": "fonction-publique",
+    "sous_theme": "trois-fonctions-publiques",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "Quelles fonctions publiques coexistent en Polynésie française, et laquelle sera la vôtre ?",
+    "explication": "Trois ensembles relevant de normateurs différents : 1) la fonction publique de l'État (haut-commissariat, justice, enseignants mis à disposition…), régie par le droit national ; 2) la fonction publique communale des communes de PF, dont le statut est fixé par l'État, les communes relevant de sa compétence (ordonnance n° 2005-10 et textes ultérieurs, connus par des sources parlementaires non consolidées, à citer avec prudence) ; 3) la fonction publique de la PF (FPPF), statut local de la délib. n° 95-215 AT, avec nomination par le Président de la PF (art. 1er, 17). Le lauréat du concours d'ingénieur relève de la FPPF. Passerelles : détachement (art. 3 bis), intégration (art. 56), interdiction de la double qualité (art. 4 bis). Le bilan social recense des fonctionnaires détachés de l'État et des communes ainsi que le CEAPF. Piège : ne pas réciter les trois fonctions publiques métropolitaines (État, territoriale, hospitalière).",
+    "points_cles": [
+      "FPE (droit national), fonction publique communale (statut fixé par l'État), FPPF (délib. 95-215 AT)",
+      "Le candidat relève de la FPPF ; nomination par le Président",
+      "Passerelles : détachement (art. 3 bis), intégration (art. 56), option (art. 4 bis)",
+      "Ne pas confondre avec FPE/FPT/FPH métropolitaines",
+      "Prudence sur les textes communaux non consolidés"
+    ],
+    "relances": [
+      "Un ingénieur de la commune de Papeete peut-il rejoindre la DSI ?",
+      "Pourquoi l'État fixe-t-il le statut des agents communaux ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 1er, 3 bis, 4 bis, 17, 56"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 4.1 Ressources humaines : bilan social de l'administration",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/04.1_Ressources_humaines_bilan_social.pdf",
+        "precision": "répartition par statut (détachés État, communes-APF, CEAPF)"
+      },
+      {
+        "titre": "Ordonnance n° 2005-10 du 4 janvier 2005 (statut des fonctionnaires des communes de PF), loi n° 2011-664 du 15 juin 2011, ordonnance n° 2021-1605 du 8 décembre 2021 – rapports et dossiers parlementaires",
+        "url": "https://www.assemblee-nationale.fr/13/pdf/rapports/r3247.pdf",
+        "precision": "ordonnance n° 2005-10 – non vérifié"
+      }
+    ],
+    "fiche": "adm-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q027",
+    "theme": "fonction-publique",
+    "sous_theme": "discretion-secret",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Quelle obligation peut être levée par une décision expresse de l'autorité dont dépend l'agent ?",
+    "propositions": [
+      "L'obligation d'exclusivité",
+      "Le secret professionnel",
+      "L'obligation d'obéissance hiérarchique",
+      "La discrétion professionnelle"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "L'obligation de discrétion professionnelle (art. 12 al. 2), qui protège l'administration, ne cède que devant la réglementation (accès aux documents administratifs) ou une décision expresse de l'autorité. Le secret professionnel (art. 12 al. 1) protège les personnes et relève du code pénal : l'autorité hiérarchique ne peut pas en délier. L'obéissance et l'exclusivité ne se « lèvent » pas par décision.",
+    "erreurs_frequentes": [
+      "Confondre secret professionnel (pénal, intérêts des personnes) et discrétion (disciplinaire, intérêt du service)."
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 11, 12 et 14"
+      }
+    ],
+    "fiche": "adm-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q028",
+    "theme": "fonction-publique",
+    "sous_theme": "obeissance",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon l'article 14 du statut, dans quel cas un fonctionnaire peut-il refuser d'exécuter un ordre de son supérieur ?",
+    "propositions": [
+      "Lorsque l'ordre est manifestement illégal et de nature à compromettre gravement un intérêt public",
+      "Lorsque l'ordre lui paraît inopportun",
+      "Lorsque l'ordre est manifestement illégal ou compromet un intérêt public",
+      "Lorsque l'ordre heurte ses convictions personnelles"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "L'agent doit se conformer aux instructions, sauf si l'ordre est à la fois manifestement illégal ET de nature à compromettre gravement un intérêt public : les deux conditions sont cumulatives. Un ordre seulement illégal, ou seulement contraire aux convictions de l'agent, doit être exécuté, l'agent pouvant faire valoir ses observations.",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 14"
+      }
+    ],
+    "fiche": "adm-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q029",
+    "theme": "fonction-publique",
+    "sous_theme": "deontologie",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Le statut général de la FPPF (Tome I à jour au 2 décembre 2025) prévoit un référent déontologue et un dispositif de prévention des conflits d'intérêts comparables à la loi métropolitaine du 20 avril 2016.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Le Tome I (à jour au 2/12/2025) ne prévoit ni référent déontologue ni dispositif de prévention des conflits d'intérêts, et aucun dispositif statutaire de lanceur d'alerte n'y a été identifié. La base statutaire est l'art. 11 al. 2 (interdiction de prendre des intérêts compromettant l'indépendance), complété par le code pénal (prise illégale d'intérêts, favoritisme). La loi de 2016 est métropolitaine.",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "Tome I, art. 11 (recherche plein texte)"
+      }
+    ],
+    "fiche": "adm-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigée : portée de la recherche plein texte alignée sur la fiche adm-06)"
+  },
+  {
+    "id": "fp-q030",
+    "theme": "fonction-publique",
+    "sous_theme": "cumul",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Un ingénieur du Pays est sollicité pour donner des cours à l'université. Qui peut autoriser cette activité accessoire selon la délibération n° 95-224 AT sur les cumuls ?",
+    "propositions": [
+      "Le chef de service seul",
+      "Le ministre chargé de la fonction publique",
+      "La CAP des ingénieurs",
+      "Le Conseil supérieur de la fonction publique"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "L'art. 3 de la délib. n° 95-224 AT admet les expertises, consultations et enseignements sur demande d'une autorité ou avec autorisation du ministre de la fonction publique. La CAP et le CSFP n'ont pas ce rôle. Le chef de service n'est pas l'autorité désignée par le texte, ce qui n'empêche pas de l'informer.",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-224 AT, art. 3"
+      }
+    ],
+    "fiche": "adm-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q031",
+    "theme": "fonction-publique",
+    "sous_theme": "protection-fonctionnelle",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "La protection fonctionnelle des fonctionnaires de la Polynésie française",
+    "explication": "L'art. 10 du statut oblige le Pays : 1) à couvrir les condamnations civiles prononcées contre l'agent pour faute de service, en l'absence de faute personnelle détachable ; 2) à protéger l'agent contre les menaces, violences, injures et diffamations subies à l'occasion de ses fonctions ; 3) à le protéger en cas de poursuites pénales pour des faits qui ne constituent pas une faute personnelle. Le Pays est subrogé dans les droits de la victime. La protection s'applique aussi aux agents non titulaires. Exemple pour un développeur : harcèlement en ligne d'un agent après la mise en service d'une plateforme.",
+    "points_cles": [
+      "Fondement : art. 10",
+      "Couverture des condamnations civiles (faute de service)",
+      "Protection contre attaques (menaces, injures, diffamation)",
+      "Poursuites pénales sans faute personnelle",
+      "Subrogation du Pays ; applicable aux ANT",
+      "Exclusion en cas de faute personnelle détachable"
+    ],
+    "relances": [
+      "Comment la demander concrètement ?",
+      "Que se passe-t-il si l'agent a commis une faute personnelle ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 10"
+      }
+    ],
+    "fiche": "adm-06",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2010 (épreuve du 07/11/2012)",
+      "epreuve": "Série de questions relatives à l'organisation administrative, la fonction publique et les règles budgétaires et comptables de la Polynésie française",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigée : énumération de l'art. 10 ramenée à ce que dit la fiche adm-06)"
+  },
+  {
+    "id": "fp-q032",
+    "theme": "fonction-publique",
+    "sous_theme": "greve",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Le droit de grève des fonctionnaires de la Polynésie française",
+    "explication": "L'art. 9 du statut reconnaît le droit de grève, qui s'exerce dans les conditions des art. 70 et 71 de la loi n° 86-845 du 17 juillet 1986 (loi d'État propre à la PF). Un service minimum peut être organisé en vertu du principe de continuité du service public. Le jury attend une conciliation entre principe constitutionnel du droit de grève et continuité, avec des exemples : astreintes sur les systèmes critiques, supervision du SI.",
+    "points_cles": [
+      "Droit reconnu (art. 9)",
+      "Encadrement par la loi n° 86-845 du 17/07/1986, art. 70-71",
+      "Service minimum au nom de la continuité",
+      "Conciliation grève / continuité",
+      "Exemple concret (SI critiques)"
+    ],
+    "relances": [
+      "Un service informatique peut-il être soumis à un service minimum ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 9"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 5.2.1 Présentation de la stratégie de modernisation de l'Administration",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/05.2.1_Presentation_strategie_modernisation.pdf",
+        "precision": "principes du service public"
+      }
+    ],
+    "fiche": "adm-06",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2011 (épreuve du 28/03/2013)",
+      "epreuve": "Série de questions relatives à l'organisation administrative, la fonction publique et les règles budgétaires et comptables de la Polynésie française",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q033",
+    "theme": "fonction-publique",
+    "sous_theme": "neutralite",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "L'obligation de neutralité des fonctionnaires.",
+    "explication": "La neutralité, corollaire de l'égalité devant le service public, impose à l'agent de ne manifester ni opinion politique ni conviction religieuse dans le service et de traiter également les usagers. Point délicat en PF : le statut général ne l'écrit pas (aucune occurrence de « neutralité » ou « laïcité » dans le Tome I à jour au 2/12/2025). Elle s'impose comme principe général, l'art. 1er de la Constitution consacrant la laïcité. La loi de 1905 n'est pas applicable en PF (décrets Mandel de 1939), ce que le Conseil d'État aurait confirmé (CE, 16 mars 2005, n° 265560 : décision non ouverte dans le corpus, à citer avec prudence) ; cela n'écarte pas le principe constitutionnel. Le rapport 2025 du Président rappelle les principes de continuité, d'égalité et de mutabilité. La liberté d'opinion de l'agent reste garantie (art. 5) : la neutralité porte sur l'expression dans le service.",
+    "points_cles": [
+      "Définition : neutralité politique et religieuse dans le service, égalité de traitement",
+      "Non écrite dans le statut PF : principe général / constitutionnel",
+      "Loi de 1905 non applicable en PF (décrets Mandel), à citer avec prudence",
+      "Distinguer liberté d'opinion (art. 5) et expression dans le service",
+      "Exemple concret (affichage, réseaux, outils de l'administration)"
+    ],
+    "relances": [
+      "Un agent peut-il porter un signe religieux au bureau ?",
+      "Neutralité et devoir de réserve : quelle différence ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "Tome I : art. 5, absence de mention de la neutralité"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 5.2.1 Présentation de la stratégie de modernisation de l'Administration",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/05.2.1_Presentation_strategie_modernisation.pdf",
+        "precision": "principes du service public"
+      },
+      {
+        "titre": "Conseil d'État, 16 mars 2005, n° 265560 (Polynésie française) ; réponse ministérielle AN QE n° 3811 (régime des cultes outre-mer)",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2005-03-16/265560",
+        "precision": "CE 16/03/2005 n° 265560 – non vérifié"
+      }
+    ],
+    "fiche": "adm-06",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2014 (épreuve du 26/05/2015)",
+      "epreuve": "Série de questions relatives à l'organisation administrative, la fonction publique et les règles budgétaires et comptables de la Polynésie française",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q034",
+    "theme": "fonction-publique",
+    "sous_theme": "cumul-activites",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Ingénieur à la DSI, un ami chef d'entreprise vous propose de développer le site web de sa société le week-end, contre rémunération. Sa société répond régulièrement aux consultations de l'administration. Que répondez-vous ?",
+    "explication": "Refus. L'art. 11 impose de consacrer l'intégralité de son activité professionnelle au service et interdit toute activité privée lucrative, sauf dérogations prévues par délibération. La délib. n° 95-224 AT n'admet que les œuvres scientifiques, littéraires ou artistiques et les expertises, consultations ou enseignements autorisés (art. 3). En cas de cumul irrégulier : sanction disciplinaire et reversement des sommes (art. 6). Comme la société est en relation avec l'administration, l'art. 11 al. 2 (interdiction de prendre des intérêts compromettant l'indépendance) s'applique aussi, avec un risque pénal (prise illégale d'intérêts, favoritisme). Il faut en informer sa hiérarchie si l'entreprise candidate à un marché suivi par l'agent.",
+    "points_cles": [
+      "Exclusivité et interdiction d'activité privée lucrative (art. 11 al. 1)",
+      "Exceptions limitées (délib. 95-224, art. 3)",
+      "Sanction + reversement (art. 6)",
+      "Intérêts compromettants : entreprise en relation avec l'administration (art. 11 al. 2)",
+      "Risque pénal ; information de la hiérarchie"
+    ],
+    "relances": [
+      "Et s'il s'agissait d'un site bénévole pour une association ?",
+      "Et un logiciel libre publié sur votre temps libre ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 11 ; délib. n° 95-224 AT, art. 3 et 6"
+      }
+    ],
+    "fiche": "adm-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q035",
+    "theme": "fonction-publique",
+    "sous_theme": "reserve",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Sur votre compte personnel de réseau social, où vous apparaissez comme agent de la DSI, vous souhaitez publier une critique virulente d'une décision du ministre sur un projet numérique que vous suivez. Que faites-vous ?",
+    "explication": "Il faut s'abstenir ou rester mesuré. Le devoir de réserve impose la modération dans l'expression publique, proportionnée au rang et à la notoriété de l'agent. Il n'est pas écrit dans le statut des titulaires (la délib. 2004-15 l'écrit pour les ANT, art. 2) mais s'impose par la jurisprudence. S'y ajoute la discrétion professionnelle (art. 12 al. 2) si la publication révèle des informations du projet. La liberté d'opinion reste garantie (art. 5) et la carrière n'est pas affectée par les opinions émises dans un mandat électif (art. 6). Le désaccord se porte en interne, par la voie hiérarchique ou syndicale. Un manquement peut être sanctionné (art. 15).",
+    "points_cles": [
+      "Réserve : modération de l'expression publique, non écrite pour les titulaires mais jurisprudentielle",
+      "Écrite pour les ANT (délib. 2004-15, art. 2)",
+      "Discrétion si informations internes (art. 12)",
+      "Liberté d'opinion (art. 5) : pas d'interdiction de penser",
+      "Canal interne et syndical ; risque disciplinaire (art. 15)"
+    ],
+    "erreurs_frequentes": [
+      "Confondre réserve (expression) et discrétion (informations)."
+    ],
+    "relances": [
+      "Et si vous étiez délégué syndical ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 5, 6, 12, 15 ; délib. n° 2004-15 APF, art. 2"
+      }
+    ],
+    "fiche": "adm-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q036",
+    "theme": "fonction-publique",
+    "sous_theme": "discipline",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelles sanctions disciplinaires peuvent être prononcées contre un fonctionnaire du Pays sans consultation préalable du conseil de discipline ?",
+    "propositions": [
+      "Aucune sanction",
+      "L'avertissement seulement",
+      "L'avertissement et le blâme",
+      "Toutes les sanctions des 1er et 2e groupes"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Seules l'avertissement et le blâme (1er groupe) se prononcent sans avis de la CAP siégeant en conseil de discipline (art. 86). L'agent conserve le droit à la communication de son dossier (art. 25). Toutes les autres sanctions exigent l'avis du conseil de discipline.",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 25, 85 et 86"
+      }
+    ],
+    "fiche": "adm-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q037",
+    "theme": "fonction-publique",
+    "sous_theme": "discipline",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Le blâme est inscrit au dossier du fonctionnaire et effacé automatiquement après trois ans si aucune autre sanction n'est intervenue.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. Au 1er groupe, seul le blâme est inscrit au dossier ; il est effacé automatiquement au bout de 3 ans sans nouvelle sanction (art. 85).",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 85"
+      }
+    ],
+    "fiche": "adm-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q038",
+    "theme": "fonction-publique",
+    "sous_theme": "suspension",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "La suspension d'un fonctionnaire auteur d'une faute grave est une sanction disciplinaire.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La suspension est une mesure conservatoire, pas une sanction. Le traitement est maintenu et la situation doit être réglée dans les 4 mois, sinon l'agent est rétabli (sauf poursuites pénales : retenue limitée à la moitié du traitement) (art. 16).",
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 16"
+      }
+    ],
+    "fiche": "adm-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q039",
+    "theme": "fonction-publique",
+    "sous_theme": "faute-personnelle",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Fonction publique : distinction entre faute personnelle et faute de service",
+    "explication": "La faute de service est commise dans l'exercice des fonctions, sans intention de nuire ni gravité exceptionnelle : elle engage la responsabilité de l'administration devant le juge administratif, et le Pays couvre les condamnations civiles de l'agent (art. 10 al. 2). La faute personnelle est détachable du service (intention de nuire, intérêt personnel, gravité inexcusable) : l'agent en répond sur ses deniers devant le juge judiciaire et perd la protection en cas de poursuites pénales (art. 10 al. 4). Repères jurisprudentiels nationaux : TC 1873 Pelletier, et cumul possible des responsabilités. Le disciplinaire reste indépendant : toute faute expose à sanction (art. 15).",
+    "points_cles": [
+      "Faute de service : responsabilité de l'administration, couverture des condamnations (art. 10)",
+      "Faute personnelle détachable : responsabilité de l'agent",
+      "Critères : intention, intérêt personnel, gravité",
+      "Jurisprudence Pelletier (1873), cumul possible",
+      "Indépendance du disciplinaire (art. 15)"
+    ],
+    "relances": [
+      "Un développeur qui supprime par erreur une base de production commet-il une faute personnelle ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 10 et 15"
+      }
+    ],
+    "fiche": "adm-07",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2012 (épreuve du 05/09/2013)",
+      "epreuve": "Série de questions relatives à l'organisation administrative, la fonction publique et les règles budgétaires et comptables de la Polynésie française",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q040",
+    "theme": "fonction-publique",
+    "sous_theme": "pouvoir-disciplinaire",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Comment s'exerce le pouvoir disciplinaire dans la fonction publique ?",
+    "explication": "Dans la FPPF : toute faute commise dans ou à l'occasion des fonctions expose à une sanction, sans préjudice des peines pénales (art. 15). Le pouvoir disciplinaire appartient à l'autorité de nomination, le Président de la PF, saisi sur rapport de l'autorité d'emploi. Sanctions réparties en 4 groupes (art. 85). L'avertissement et le blâme se prononcent sans conseil de discipline ; les autres sanctions exigent l'avis de la CAP siégeant en conseil de discipline (art. 86 ; délib. n° 95-222 AT : convocation 15 jours avant, dossier, défenseur, témoins, avis motivé sous 1 mois). Garanties : communication intégrale du dossier, défenseur de son choix, motivation (art. 25). Une révocation prononcée sans proposition des 2/3 du conseil ouvre un recours devant la commission de recours du CSFP. La suspension est une mesure conservatoire (art. 16). Contrôle du juge administratif (TA de PF). Une réforme de la discipline est annoncée (bilan MFT 2025).",
+    "points_cles": [
+      "Faute → sanction, indépendance du pénal (art. 15)",
+      "Autorité : Président de la PF, sur rapport de l'autorité d'emploi",
+      "4 groupes ; avertissement/blâme sans conseil de discipline",
+      "Conseil de discipline = CAP, procédure délib. 95-222 AT",
+      "Garanties art. 25 ; recours CSFP pour la révocation",
+      "Suspension conservatoire ; contrôle du juge"
+    ],
+    "relances": [
+      "Le Président est-il lié par l'avis du conseil de discipline ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 15, 16, 25, 85, 86 ; délib. n° 95-222 AT"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 1.1.3 Bilan du ministère de la fonction publique, de l'emploi, du travail, de la modernisation… (MFT)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.1.3_Bilan_MFT.pdf",
+        "precision": "réforme de la discipline"
+      }
+    ],
+    "fiche": "adm-07",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2015 (épreuve du 11/05/2016)",
+      "epreuve": "Série de questions relatives à l'organisation administrative, la fonction publique et les règles budgétaires et comptables de la Polynésie française",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q041",
+    "theme": "fonction-publique",
+    "sous_theme": "divulgation",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Chef de projet, vous apprenez qu'un développeur de votre équipe a transmis à un journaliste un extrait d'un fichier contenant des données individuelles d'usagers. Comment qualifiez-vous les faits et que faites-vous ?",
+    "explication": "Qualification : manquement à la discrétion professionnelle (art. 12 al. 2) et, s'agissant d'informations secrètes sur des personnes, atteinte au secret professionnel (art. 12 al. 1, renvoi au code pénal) ; pour un ANT, délib. 2004-15 art. 2. C'est aussi une violation de données personnelles au sens de la loi Informatique et Libertés / RGPD. Actions : 1) mesures conservatoires techniques (révocation des accès, conservation des journaux) ; 2) information immédiate de la hiérarchie et de la déléguée à la protection des données, qui qualifie l'incident et décide de la notification à la CNIL et aux personnes ; 3) rapport circonstancié à l'autorité d'emploi ; 4) procédure disciplinaire possible (art. 15, 25), suspension si faute grave (art. 16) ; 5) signalement au procureur (art. 40 CPP) si délit ; 6) prévention : rappel des règles, cloisonnement des accès.",
+    "points_cles": [
+      "Discrétion (art. 12 al. 2) et secret professionnel (art. 12 al. 1)",
+      "Violation de données : DPO, notification CNIL/personnes",
+      "Mesures conservatoires techniques et traçabilité",
+      "Rapport hiérarchique, disciplinaire (art. 15-16, 25)",
+      "Signalement pénal (art. 40 CPP)",
+      "Prévention"
+    ],
+    "relances": [
+      "Le développeur invoque l'intérêt du public : qu'en pensez-vous ?",
+      "Qui prononce la sanction ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 12, 15, 16, 25"
+      },
+      {
+        "titre": "Le règlement général sur la protection des données personnelles (RGPD) – DSI",
+        "url": "https://www.service-public.pf/dsi/protection-des-donnees-rgpd/",
+        "precision": "obligations des services, DPO"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 4.2 Système d'information",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/04.2_Systeme_information.pdf",
+        "precision": "incidents de données 2025"
+      }
+    ],
+    "fiche": "adm-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q042",
+    "theme": "fonction-publique",
+    "sous_theme": "dti",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "La Direction des talents et de l'innovation (DTI), opérationnelle depuis le 1er janvier 2025, est issue de la fusion de quelles structures ?",
+    "propositions": [
+      "La DMRA et la DCO",
+      "La DGRH et le CGF",
+      "La DGRH et la DSI",
+      "La DGRH, la DMRA et la section rémunération de la DBF"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "La DTI (arrêté n° 1421 CM du 22 août 2024) fusionne la DGRH, la DMRA (Direction de la modernisation et des réformes de l'administration) et la section rémunération de la DBF. La DSI reste une direction distincte rattachée à la Présidence ; la DCO est la direction de la commande publique.",
+    "erreurs_frequentes": [
+      "Continuer à parler de « DGRH » après le 1er janvier 2025."
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la PF à l'APF – Année 2025 – 3.4.23 Direction des talents et de l'innovation (DTI)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.4.23_DTI.pdf",
+        "precision": "création et missions de la DTI"
+      }
+    ],
+    "fiche": "adm-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q043",
+    "theme": "fonction-publique",
+    "sous_theme": "chaine-hierarchique",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "Une fois lauréat, qui gérera votre carrière et qui sera votre autorité hiérarchique ?",
+    "explication": "Nomination par le Président de la PF ou, par délégation, le ministre chargé de la fonction publique (art. 17). Gestion RH par la DTI (ex-DGRH, depuis le 1er janvier 2025), sous la tutelle du ministère de la fonction publique (MFT au 31/12/2025). Autorité d'emploi et pouvoir de notation : le chef de service, ou le directeur si l'affectation est un EPA comme l'ISPF (délib. 95-221 AT, art. 2). Instances : CAP des ingénieurs, CSFP en recours. Pouvoir disciplinaire : Président de la PF (art. 86). Pour un informaticien, la DSI est seule habilitée à recruter les professionnels de l'informatique et porte le schéma directeur.",
+    "points_cles": [
+      "Nomination : Président / ministre délégué (art. 17)",
+      "Gestion : DTI (ex-DGRH)",
+      "Notation : chef de service ou directeur d'EP",
+      "CAP / CSFP",
+      "Discipline : Président (art. 86)",
+      "Rôle de la DSI pour les métiers informatiques"
+    ],
+    "relances": [
+      "Qui est la directrice de la DTI ?",
+      "La DSI et la DGEN, quelle différence ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 17, 86 ; délib. n° 95-221 AT, art. 2"
+      },
+      {
+        "titre": "Rapport du Président de la PF à l'APF – Année 2025 – 3.4.23 Direction des talents et de l'innovation (DTI)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.4.23_DTI.pdf",
+        "precision": "DTI"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 3.4.35 Direction du système d'information (DSI)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.4.35_DSI.pdf",
+        "precision": "DSI"
+      }
+    ],
+    "fiche": "adm-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q044",
+    "theme": "fonction-publique",
+    "sous_theme": "ep-gouvernance",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Qui nomme, en principe, le directeur d'un établissement public du Pays ?",
+    "propositions": [
+      "Le conseil des ministres",
+      "Le haut-commissaire de la République",
+      "Le conseil d'administration de l'établissement",
+      "L'Assemblée de la Polynésie française"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Le directeur ou directeur général, organe exécutif de l'EP, est nommé en conseil des ministres (sauf exception de la CAPL). Le conseil d'administration est l'organe délibérant (budget, orientations). L'APF crée les catégories d'EP ; le haut-commissaire exerce le contrôle de légalité, pas la nomination.",
+    "sources": [
+      {
+        "titre": "Rapport du Président 2025 – 3.6 Établissements publics (introduction)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6_Etablissements_publics_introduction.pdf",
+        "precision": "gouvernance des EP"
+      },
+      {
+        "titre": "Rapport du Président (année 2024) – 9.2 Gouvernance des établissements publics",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/02/9.2-GOUVERNANCE-DES-ETABLISSEMENTS-PUBLICS.pdf",
+        "precision": "organes exécutifs"
+      }
+    ],
+    "fiche": "adm-09",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q045",
+    "theme": "fonction-publique",
+    "sous_theme": "tutelle",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Le ministre de tutelle d'un établissement public du Pays exerce sur son directeur un pouvoir hiérarchique lui permettant de lui donner des instructions sur toute décision.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La tutelle n'est pas une hiérarchie : l'EP a la personnalité morale et l'autonomie administrative et financière. Le ministre ou le conseil des ministres ne contrôle que dans les cas prévus par les textes (approbation, autorisation ou annulation de certaines décisions, nomination du directeur).",
+    "sources": [
+      {
+        "titre": "Rapport du Président 2025 – 3.6 Établissements publics (introduction)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6_Etablissements_publics_introduction.pdf",
+        "precision": "cadre juridique et tutelle"
+      },
+      {
+        "titre": "Rapport du Président (année 2024) – 9.2 Gouvernance des établissements publics",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/02/9.2-GOUVERNANCE-DES-ETABLISSEMENTS-PUBLICS.pdf",
+        "precision": "tutelle ministérielle"
+      }
+    ],
+    "fiche": "adm-09",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q046",
+    "theme": "fonction-publique",
+    "sous_theme": "ispf",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle est la nature juridique de l'Institut de la statistique de la Polynésie française (ISPF) ?",
+    "propositions": [
+      "Un service administratif du Pays",
+      "Un établissement public administratif (EPA)",
+      "Un établissement public industriel et commercial (EPIC)",
+      "Une autorité administrative indépendante (AAI)"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "L'ISPF est un établissement public administratif (EPA) du Pays, créé par la délib. n° 76-50 du 9 juillet 1976. Ses fonctionnaires relèvent donc du statut général (art. 1er). Il n'est ni un service sans personnalité morale, ni un EPIC (comme l'OPT), ni l'AAI de l'administration.",
+    "sources": [
+      {
+        "titre": "Rapport du Président 2025 – 3.6 Établissements publics (introduction)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6_Etablissements_publics_introduction.pdf",
+        "precision": "liste des EPA"
+      },
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 1er"
+      }
+    ],
+    "fiche": "adm-09",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q047",
+    "theme": "fonction-publique",
+    "sous_theme": "principes-sp",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quels principes fondateurs de tout service public le rapport 2025 du Président de la PF sur la modernisation de l'administration cite-t-il ?",
+    "propositions": [
+      "Spécialité, tutelle et autonomie",
+      "Gratuité, neutralité et rentabilité",
+      "Continuité, égalité et mutabilité",
+      "Subsidiarité, proportionnalité et concurrence"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Le rapport cite la continuité, l'égalité et la mutabilité : ce sont les « lois de Rolland », construction doctrinale. Rentabilité, gratuité et concurrence ne sont pas des principes classiques du service public.",
+    "sources": [
+      {
+        "titre": "Rapport du Président 2025 – 5.2.1 Présentation de la stratégie de modernisation de l'Administration",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/05.2.1_Presentation_strategie_modernisation.pdf",
+        "precision": "principes fondateurs"
+      }
+    ],
+    "fiche": "adm-10",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q048",
+    "theme": "fonction-publique",
+    "sous_theme": "continuite",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Une alerte cyclonique est déclenchée sur Tahiti. Vous êtes responsable d'une application de téléservices utilisée par les usagers. Comment conciliez-vous sécurité des agents et continuité du service ?",
+    "explication": "Le principe de continuité impose le fonctionnement régulier du service. Côté agents : le statut prévoit des autorisations exceptionnelles d'absence en cas de cyclone, tsunami ou crise sanitaire lorsque le travail à distance est impossible (art. 29-2 à 29-4) ; le télétravail est encadré par la LP n° 2022-38. Côté SI : activation du plan de continuité / de reprise (PRA), supervision, sauvegardes, redondance, astreintes définies à l'avance, communication aux usagers (canaux alternatifs). Égalité : prévoir un mode dégradé pour les usagers des archipels. Puis retour d'expérience.",
+    "points_cles": [
+      "Continuité du service public",
+      "Autorisations exceptionnelles d'absence (art. 29-2 s.) ; télétravail (LP 2022-38)",
+      "PCA/PRA, astreintes, supervision, sauvegardes",
+      "Communication et mode dégradé (égalité)",
+      "Retour d'expérience"
+    ],
+    "relances": [
+      "Pouvez-vous imposer à un agent de venir travailler ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 29-2 à 29-4 ; LP n° 2022-38"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 4.2 Système d'information",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/04.2_Systeme_information.pdf",
+        "precision": "cybersécurité, supervision"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 5.2.1 Présentation de la stratégie de modernisation de l'Administration",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/05.2.1_Presentation_strategie_modernisation.pdf",
+        "precision": "principes du service public"
+      }
+    ],
+    "fiche": "adm-10",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q049",
+    "theme": "fonction-publique",
+    "sous_theme": "numerisation",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Quelles sont les limites de la numérisation de la fonction publique ? (5 points)",
+    "explication": "Réponse attendue : la numérisation sert la mutabilité (Mes-démarches, Rūmia, NET.PF) mais rencontre des limites. 1) Égalité d'accès : fracture numérique et territoriale dans les archipels (connectivité, coût du haut débit, d'où le SDAN) ; d'où le maintien d'accueils physiques et de guichets de proximité Fare Ora (11 ouverts en 2025). 2) Compétences des agents et conduite du changement (CTP consulté sur la modernisation des méthodes de travail, art. 50 du statut ; formation). 3) Sécurité et données personnelles : cyber-risques, RGPD, homologations. 4) Dépendance technologique et coût. 5) Déshumanisation de la relation usager. Propositions : conception centrée usager, accessibilité, mode dégradé, accompagnement.",
+    "points_cles": [
+      "Mutabilité vs égalité",
+      "Fracture numérique et territoriale (archipels, SDAN)",
+      "Fare Ora / accueil physique",
+      "Compétences, conduite du changement, CTP",
+      "Sécurité, données personnelles",
+      "Propositions concrètes"
+    ],
+    "relances": [
+      "Comment rendre une démarche en ligne accessible à un usager des Tuamotu sans réseau fiable ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président 2025 – 5.2.1 Présentation de la stratégie de modernisation de l'Administration",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/05.2.1_Presentation_strategie_modernisation.pdf",
+        "precision": "Fare Ora, coopération, principes"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 1.2.2 Schéma directeur d'aménagement du numérique (SDAN) – bilan",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.2_SDAN_Numerique.pdf",
+        "precision": "SDAN, connectivité des archipels"
+      },
+      {
+        "titre": "Rapport du Président de la PF à l'APF – Année 2025 – 3.4.23 Direction des talents et de l'innovation (DTI)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.4.23_DTI.pdf",
+        "precision": "Mes-démarches, Fare Ora"
+      },
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 50"
+      }
+    ],
+    "fiche": "adm-10",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2019 (épreuve du 14/12/2021)",
+      "epreuve": "Série de questions relatives à l'organisation administrative, la fonction publique et les règles budgétaires et comptables de la Polynésie française",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q050",
+    "theme": "fonction-publique",
+    "sous_theme": "cde",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "À quel moment intervient le contrôle des dépenses engagées (CDE) du Pays ?",
+    "propositions": [
+      "Uniquement lors du vote du compte administratif",
+      "Après le paiement, lors du jugement des comptes",
+      "Au moment du paiement par le payeur",
+      "Avant l'engagement juridique de la dépense"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Le CDE, institué par l'art. 182 de la loi organique et existant depuis 1989, est un contrôle a priori, préalable à l'engagement juridique : disponibilité des crédits, imputation, régularité, commande publique, absence de liens étroits entre bénéficiaire et décideur. Le paiement relève du comptable (payeur). Le contrôle a posteriori et le jugement des comptes relèvent de la CTC. Un passer outre est possible en cas de refus de visa.",
+    "sources": [
+      {
+        "titre": "Rapport du Président 2025 – 5.1.1 État des contrôles (contrôle des dépenses engagées)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/05.1.1_Etat_des_controles.pdf",
+        "precision": "CDE : fondement, objet, passer outre"
+      }
+    ],
+    "fiche": "adm-11",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q051",
+    "theme": "fonction-publique",
+    "sous_theme": "chaine-depense",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Votre projet au sein d'un service du Pays nécessite l'achat de serveurs pour environ 15 millions F CFP HT. Décrivez les étapes juridiques et financières jusqu'au paiement du fournisseur.",
+    "explication": "1) Vérifier que les crédits sont inscrits au budget voté par l'APF (pour un EPA, le budget est voté par son CA). 2) Définir le besoin et estimer le montant global (durée, maintenance), sans fractionnement. 3) Choisir la procédure du code polynésien des marchés publics : sous le seuil des procédures formalisées de 35 M F CFP HT pour le Pays et ses EP, procédure adaptée avec publicité proportionnée (le seuil bas exact du MAPA est à vérifier dans le texte consolidé) ; CCAG-TIC. 4) Engagement soumis au visa préalable du contrôleur des dépenses engagées (art. 182 LO). 5) Service fait, liquidation, mandatement par l'ordonnateur. 6) Paiement par le comptable public (payeur), selon la séparation ordonnateur / comptable. Le cadre est le code des finances publiques de la PF (LP 2025-2, en vigueur au 1er juin 2025).",
+    "points_cles": [
+      "Crédits budgétaires disponibles",
+      "Estimation globale, pas de fractionnement",
+      "Procédure CPMP selon seuil (35 M Pays/EP), CCAG-TIC",
+      "Visa CDE avant engagement",
+      "Service fait, liquidation, mandatement, paiement par le comptable",
+      "Cadre : CFPPF"
+    ],
+    "relances": [
+      "Que se passe-t-il si le CDE refuse son visa ?",
+      "Pourquoi séparer ordonnateur et comptable ?"
+    ],
+    "sources": [
+      {
+        "titre": "Code polynésien des marchés publics commenté – Livre III Procédures de passation (et page d'accueil marchés publics)",
+        "url": "https://www.service-public.pf/marchespublics/cpmp_livre-iii-procedures-de-passation/",
+        "precision": "seuils et MAPA"
+      },
+      {
+        "titre": "CCAG-TIC (annexe 13) – visas de la LP n° 2017-14 du 13/07/2017 et de l'arrêté n° 1455 CM du 24/08/2017",
+        "url": "https://www.service-public.pf/dpam/wp-content/uploads/sites/20/2026/10/CCAG-TIC.pdf",
+        "precision": "CCAG-TIC"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 5.1.1 État des contrôles (contrôle des dépenses engagées)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/05.1.1_Etat_des_controles.pdf",
+        "precision": "CDE"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 5.2.2 Modernisation du code des finances publiques",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/05.2.2_Modernisation_code_finances_publiques.pdf",
+        "precision": "CFPPF"
+      }
+    ],
+    "fiche": "adm-11",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q052",
+    "theme": "fonction-publique",
+    "sous_theme": "cfppf",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Depuis le 1er juin 2025, le droit des finances publiques du Pays est rassemblé dans un code des finances publiques de la Polynésie française, dont la partie législative a été créée par la loi du pays n° 2025-2 du 31 janvier 2025.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. La LP n° 2025-2 du 31 janvier 2025 a créé la partie législative du CFPPF, entrée en vigueur le 1er juin 2025. Elle est modifiée par la LP n° 2025-16, et ses mesures d'application sont regroupées dans l'arrêté n° 2563 CM du 19 décembre 2025, qui remplace les arrêtés de la délib. n° 95-205. Les instructions M52/M57 et la LOLF ne s'appliquent pas au Pays.",
+    "sources": [
+      {
+        "titre": "Rapport du Président 2025 – 5.2.2 Modernisation du code des finances publiques",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/05.2.2_Modernisation_code_finances_publiques.pdf",
+        "precision": "LP n° 2025-2, entrée en vigueur"
+      }
+    ],
+    "fiche": "adm-11",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q053",
+    "theme": "fonction-publique",
+    "sous_theme": "seuils",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel est le seuil des procédures formalisées prévu par le code polynésien des marchés publics pour le Pays et ses établissements publics ?",
+    "propositions": [
+      "35 millions F CFP HT",
+      "90 millions F CFP HT",
+      "20 millions F CFP HT",
+      "Le seuil européen applicable aux collectivités métropolitaines"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Le CPMP fixe le seuil des procédures formalisées à 35 millions F CFP HT pour le Pays et ses EP, et à 20 millions F CFP HT pour les communes. Les seuils européens en euros du code de la commande publique métropolitain ne s'appliquent pas (PTOM).",
+    "erreurs_frequentes": [
+      "Donner le seuil des communes (20 M) pour le Pays."
+    ],
+    "sources": [
+      {
+        "titre": "Code polynésien des marchés publics commenté – Livre III Procédures de passation (et page d'accueil marchés publics)",
+        "url": "https://www.service-public.pf/marchespublics/cpmp_livre-iii-procedures-de-passation/",
+        "precision": "Livre III, seuils"
+      }
+    ],
+    "fiche": "adm-12",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q054",
+    "theme": "fonction-publique",
+    "sous_theme": "cpmp",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Les achats des services du Pays sont soumis au code de la commande publique métropolitain de 2019.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Les acheteurs du Pays, de ses EP et des communes de PF appliquent le code polynésien des marchés publics, créé par la LP n° 2017-14 du 13 juillet 2017 et complété par l'arrêté n° 1455 CM du 24 août 2017 (montants en F CFP). Il a été modifié par la LP n° 2025-22 (dématérialisation).",
+    "sources": [
+      {
+        "titre": "CCAG-TIC (annexe 13) – visas de la LP n° 2017-14 du 13/07/2017 et de l'arrêté n° 1455 CM du 24/08/2017",
+        "url": "https://www.service-public.pf/dpam/wp-content/uploads/sites/20/2026/10/CCAG-TIC.pdf",
+        "precision": "visas : LP n° 2017-14 et arrêté n° 1455 CM"
+      },
+      {
+        "titre": "Code polynésien des marchés publics commenté – Livre III Procédures de passation (et page d'accueil marchés publics)",
+        "url": "https://www.service-public.pf/marchespublics/cpmp_livre-iii-procedures-de-passation/",
+        "precision": "présentation du CPMP"
+      }
+    ],
+    "fiche": "adm-12",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q055",
+    "theme": "fonction-publique",
+    "sous_theme": "cadeaux",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Vous participez à l'analyse des offres d'une consultation pour un logiciel. Le commercial d'un candidat vous invite à dîner « pour mieux présenter sa solution ». Que faites-vous ?",
+    "explication": "Refus poli. Accepter romprait l'égalité de traitement des candidats et la transparence de la procédure et exposerait à des soupçons de favoritisme ou de corruption (code pénal, applicable en PF). Statut : interdiction de prendre des intérêts compromettant l'indépendance (art. 11 al. 2). Les échanges avec les candidats passent par les canaux prévus par la consultation et sont tracés (questions-réponses communiquées à tous). Il faut informer sa hiérarchie, voire l'acheteur ou la DCO.",
+    "points_cles": [
+      "Refus",
+      "Égalité de traitement / transparence",
+      "Indépendance (art. 11 al. 2) ; favoritisme, corruption (pénal)",
+      "Canaux officiels et traçabilité des échanges",
+      "Information de la hiérarchie"
+    ],
+    "relances": [
+      "Et un simple stylo publicitaire lors d'un salon ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 11 al. 2"
+      },
+      {
+        "titre": "Code polynésien des marchés publics commenté – Livre III Procédures de passation (et page d'accueil marchés publics)",
+        "url": "https://www.service-public.pf/marchespublics/cpmp_livre-iii-procedures-de-passation/",
+        "precision": "procédures de passation"
+      }
+    ],
+    "fiche": "adm-12",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q056",
+    "theme": "fonction-publique",
+    "sous_theme": "conflit-interets",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Vous devez rédiger le cahier des charges d'un marché de développement. Vous apprenez que votre conjoint est associé d'une des entreprises susceptibles de candidater. Que faites-vous ?",
+    "explication": "C'est une situation de conflit d'intérêts. Base PF : l'art. 11 al. 2 interdit de prendre des intérêts de nature à compromettre l'indépendance. Code pénal : prise illégale d'intérêts, favoritisme. Le statut PF ne prévoit ni référent déontologue ni déclaration d'intérêts (dispositifs métropolitains de 2016) : l'interlocuteur est la hiérarchie. Action : informer par écrit son supérieur et se déporter de toutes les étapes (définition du besoin, cahier des charges, analyse des offres, avis), en traçant le déport. Le contrôleur des dépenses engagées vérifie d'ailleurs l'absence de liens étroits entre bénéficiaire et décideur.",
+    "points_cles": [
+      "Qualifier : conflit d'intérêts",
+      "Art. 11 al. 2 + délits pénaux",
+      "Pas de référent déontologue en FPPF → hiérarchie",
+      "Déport écrit et tracé sur toutes les étapes",
+      "Contrôle du CDE"
+    ],
+    "relances": [
+      "Votre chef vous demande de rester car vous êtes le seul expert : que répondez-vous ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 11 al. 2"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 5.1.1 État des contrôles (contrôle des dépenses engagées)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/05.1.1_Etat_des_controles.pdf",
+        "precision": "prévention des conflits d'intérêts par le CDE"
+      }
+    ],
+    "fiche": "adm-12",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q057",
+    "theme": "fonction-publique",
+    "sous_theme": "fractionnement",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "situation",
+    "enonce": "Votre directeur vous demande de découper un besoin de prestations informatiques estimé à 50 millions F CFP HT en plusieurs commandes successives, pour « éviter la lourdeur d'une procédure formalisée ». Il ajoute qu'il ne faut « pas trop documenter » ce choix. Comment réagissez-vous ?",
+    "explication": "Le découpage artificiel d'un besoin homogène pour passer sous le seuil des procédures formalisées (35 M F CFP HT pour le Pays) est un fractionnement irrégulier. Le contrôleur des dépenses engagées le recherche, et il peut caractériser le délit de favoritisme. La demande de ne pas documenter contrevient à l'exigence de traçabilité (contrôles du CDE et de la CTC). Réaction graduée : exposer par écrit les risques juridiques et proposer une alternative légale (procédure formalisée, accord-cadre, allotissement justifié, centrale d'achat) ; en cas d'insistance, en référer à l'autorité supérieure. Le refus d'exécuter n'est fondé que si l'ordre est manifestement illégal ET compromet gravement un intérêt public (art. 14), ce qui peut être le cas d'une infraction pénale. On ne refuse pas pour simple désaccord.",
+    "points_cles": [
+      "Qualifier : fractionnement irrégulier, risque de favoritisme",
+      "Seuil formalisé 35 M F CFP HT (Pays)",
+      "Contrôles : CDE, CTC ; traçabilité",
+      "Alternatives légales (accord-cadre, centrale d'achat)",
+      "Obéissance et ses limites (art. 14) : écrit, recours hiérarchique"
+    ],
+    "relances": [
+      "Si le directeur maintient sa demande par écrit ?"
+    ],
+    "sources": [
+      {
+        "titre": "Code polynésien des marchés publics commenté – Livre III Procédures de passation (et page d'accueil marchés publics)",
+        "url": "https://www.service-public.pf/marchespublics/cpmp_livre-iii-procedures-de-passation/",
+        "precision": "seuils, accords-cadres"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 5.1.1 État des contrôles (contrôle des dépenses engagées)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/05.1.1_Etat_des_controles.pdf",
+        "precision": "contrôle du fractionnement"
+      },
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 14"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 4.2 Système d'information",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/04.2_Systeme_information.pdf",
+        "precision": "centrales d'achat"
+      }
+    ],
+    "fiche": "adm-12",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q058",
+    "theme": "fonction-publique",
+    "sous_theme": "principes-commande-publique",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "L'application des principes de la commande publique en Polynésie française.",
+    "explication": "Les principes de liberté d'accès à la commande publique, d'égalité de traitement des candidats et de transparence des procédures sont des principes généraux de valeur constitutionnelle dégagés par la jurisprudence nationale. Leur mention exacte dans l'article liminaire du CPMP n'a pas été vérifiée dans le corpus. En PF, ils sont mis en œuvre par le code polynésien des marchés publics (LP n° 2017-14 du 13 juillet 2017 et arrêté n° 1455 CM) : seuils des procédures formalisées (35 M F CFP HT Pays/EP, 20 M communes), MAPA avec publicité proportionnée, accords-cadres, CCAG dont le CCAG-TIC, dématérialisation (LP 2025-22, plateforme Te Ariari). Contrôles : CDE (fractionnement, base légale), juge du contrat, juge pénal (favoritisme). Le code de la commande publique métropolitain et les directives UE ne s'appliquent pas.",
+    "points_cles": [
+      "Liberté d'accès, égalité de traitement, transparence",
+      "CPMP (LP 2017-14 + arrêté 1455 CM), propre au Pays",
+      "Seuils 35 M / 20 M, MAPA, accords-cadres, CCAG-TIC",
+      "Dématérialisation (LP 2025-22, Te Ariari)",
+      "Contrôles CDE / juge / pénal",
+      "Non-application du CCP et des directives UE"
+    ],
+    "relances": [
+      "Comment rédiger un CCTP neutre sans citer de marque ?"
+    ],
+    "sources": [
+      {
+        "titre": "Code polynésien des marchés publics commenté – Livre III Procédures de passation (et page d'accueil marchés publics)",
+        "url": "https://www.service-public.pf/marchespublics/cpmp_livre-iii-procedures-de-passation/",
+        "precision": "Livre III"
+      },
+      {
+        "titre": "CCAG-TIC (annexe 13) – visas de la LP n° 2017-14 du 13/07/2017 et de l'arrêté n° 1455 CM du 24/08/2017",
+        "url": "https://www.service-public.pf/dpam/wp-content/uploads/sites/20/2026/10/CCAG-TIC.pdf",
+        "precision": "références du CPMP"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 1.2.6 Plan de réforme de la gestion des finances publiques (RGFP)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.6_Plan_RGFP.pdf",
+        "precision": "Te Ariari, LP 2025-22, DCO"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 5.1.1 État des contrôles (contrôle des dépenses engagées)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/05.1.1_Etat_des_controles.pdf",
+        "precision": "contrôles"
+      }
+    ],
+    "fiche": "adm-12",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2014 (épreuve du 26/05/2015)",
+      "epreuve": "Série de questions relatives à l'organisation administrative, la fonction publique et les règles budgétaires et comptables de la Polynésie française",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q059",
+    "theme": "fonction-publique",
+    "sous_theme": "rgpd-pf",
+    "difficulte": "difficile",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Comment le RGPD s'applique-t-il en Polynésie française ?",
+    "propositions": [
+      "Il ne s'applique pas : seule une loi du pays régit les données personnelles",
+      "Il s'applique par renvoi de la loi Informatique et Libertés modifiée, depuis le 1er juin 2019",
+      "Il s'applique seulement aux établissements publics industriels et commerciaux",
+      "Il s'applique directement, comme dans tout l'Union européenne"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "La loi Informatique et Libertés, dans sa rédaction issue de l'ordonnance n° 2018-1125 du 12 décembre 2018 (complétée par le décret n° 2019-536), est applicable en PF depuis le 1er juin 2019 et renvoie au RGPD. Le RGPD n'est pas directement applicable dans ce PTOM, selon la formulation de la CNIL. La protection des données (libertés publiques) relève de l'État : c'est la loi nationale étendue qui s'applique, et la CNIL est compétente.",
+    "sources": [
+      {
+        "titre": "Le règlement général sur la protection des données personnelles (RGPD) – DSI",
+        "url": "https://www.service-public.pf/dsi/protection-des-donnees-rgpd/",
+        "precision": "applicabilité en PF"
+      },
+      {
+        "titre": "Loi « Informatique et Libertés » et RGPD : ce qui change pour l'outre-mer",
+        "url": "https://www.cnil.fr/fr/comment-la-loi-informatique-et-libertes-sapplique-t-elle-loutre-mer",
+        "precision": "outre-mer"
+      }
+    ],
+    "fiche": "adm-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigée : « pas de loi du pays » (hors corpus) reformulé selon adm-13)"
+  },
+  {
+    "id": "fp-q060",
+    "theme": "fonction-publique",
+    "sous_theme": "schema-directeur",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Lequel de ces objectifs constitue l'un des 5 axes du schéma directeur stratégique du système d'information et des services numériques de la PF 2024-2029 ?",
+    "propositions": [
+      "Imposer un logiciel unique de messagerie à toutes les communes",
+      "Externaliser l'ensemble du SI à un prestataire unique",
+      "Développer l'usage et l'exploitation de la donnée",
+      "Supprimer tout accueil physique d'ici 2029"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "L'axe 5 porte sur l'usage et l'exploitation de la donnée (partage, SIG, décisionnel, Chief Data Officer, IA). Les autres axes : faciliter l'accès aux services publics, accompagner les agents, le numérique au service des politiques publiques, stimuler l'économie numérique locale et la cybersécurité. Les trois autres propositions ne figurent pas dans le schéma.",
+    "sources": [
+      {
+        "titre": "2.2.10 Schéma directeur stratégique du système d'information et des services numériques de la PF 2024-2029",
+        "url": "https://www.service-public.pf/wp-content/uploads/2024/08/2.2.10.-Schema-directeur-strategique-du-systeme-dinformation.pdf",
+        "precision": "5 axes"
+      }
+    ],
+    "fiche": "adm-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q061",
+    "theme": "fonction-publique",
+    "sous_theme": "rgpd-projet",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "On vous confie le développement d'une application de collecte de données d'enquête auprès des ménages. Quelles démarches de protection des données menez-vous avant la mise en production ?",
+    "explication": "Démarche : 1) définir la finalité et la base légale ; 2) minimiser les données collectées ; 3) inscrire le traitement au registre (930 traitements recensés en 2025) ; 4) réaliser une analyse d'impact (AIPD) si le risque est élevé (25 AIPD en 2025) ; 5) protection dès la conception et par défaut : chiffrement, contrôle d'accès, journalisation, pseudonymisation ; 6) informer les personnes et organiser l'exercice de leurs droits ; 7) fixer les durées de conservation ; 8) consulter le référent Informatique et Libertés et la DPO (arrêté n° 182/PR du 19/03/2019), conformément à la circulaire n° 4748 PR ; 9) obtenir l'homologation de sécurité avant l'ouverture. Cadre : loi I&L modifiée, applicable en PF depuis le 1er juin 2019.",
+    "points_cles": [
+      "Finalité, base légale, minimisation",
+      "Registre des traitements",
+      "AIPD si risque élevé",
+      "Privacy by design / by default, sécurité",
+      "Information et droits des personnes ; conservation",
+      "DPO / référent ; homologation"
+    ],
+    "relances": [
+      "Les données sont-elles aussi couvertes par le secret statistique ?",
+      "Pouvez-vous héberger les données sur un cloud étranger ?"
+    ],
+    "sources": [
+      {
+        "titre": "Le règlement général sur la protection des données personnelles (RGPD) – DSI",
+        "url": "https://www.service-public.pf/dsi/protection-des-donnees-rgpd/",
+        "precision": "obligations des services, DPO"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 4.2 Système d'information",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/04.2_Systeme_information.pdf",
+        "precision": "registre, AIPD, circulaire 4748 PR, homologations"
+      },
+      {
+        "titre": "Loi « Informatique et Libertés » et RGPD : ce qui change pour l'outre-mer",
+        "url": "https://www.cnil.fr/fr/comment-la-loi-informatique-et-libertes-sapplique-t-elle-loutre-mer",
+        "precision": "applicabilité"
+      }
+    ],
+    "fiche": "adm-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q062",
+    "theme": "fonction-publique",
+    "sous_theme": "ordre-illegal",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "situation",
+    "enonce": "Votre chef de service vous demande d'extraire la liste nominative des usagers d'un téléservice, avec leurs coordonnées, pour la transmettre à une entreprise privée partenaire d'un événement. Aucune base légale ni information des personnes n'est prévue. Que faites-vous ?",
+    "explication": "Qualifier : traitement illicite de données personnelles (loi I&L / RGPD : finalité détournée, absence de base légale) et possible atteinte au secret professionnel (art. 12). L'art. 14 n'autorise le refus qu'en présence d'un ordre manifestement illégal ET de nature à compromettre gravement un intérêt public. Démarche graduée : exposer les motifs d'illégalité, demander un ordre écrit, saisir la DPO et l'autorité supérieure. Si les deux conditions sont réunies, refuser : l'ordre hiérarchique n'exonère pas l'agent de sa responsabilité pénale pour un acte manifestement illégal. Si l'ordre était seulement contestable, il faudrait obéir en faisant valoir ses observations ; un refus hors des conditions de l'art. 14 est une faute disciplinaire.",
+    "points_cles": [
+      "Qualifier l'illégalité (données personnelles, secret)",
+      "Art. 14 : deux conditions cumulatives",
+      "Ordre écrit, alerte DPO et hiérarchie supérieure",
+      "Refus si conditions réunies ; responsabilité pénale personnelle",
+      "Simple désaccord → obéir et faire valoir ses observations"
+    ],
+    "relances": [
+      "Et si on vous demandait de « corriger » des résultats publiés ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 12 et 14"
+      },
+      {
+        "titre": "Le règlement général sur la protection des données personnelles (RGPD) – DSI",
+        "url": "https://www.service-public.pf/dsi/protection-des-donnees-rgpd/",
+        "precision": "obligations RGPD des services, DPO"
+      }
+    ],
+    "fiche": "adm-14",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q063",
+    "theme": "fonction-publique",
+    "sous_theme": "acces-documents",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Une entreprise demande à un établissement public du Pays communication des annexes financières d'un contrat de délégation de service public. Votre directeur hésite. Quel cadre s'applique et que conseillez-vous ?",
+    "explication": "Le Conseil d'État a appliqué le code des relations entre le public et l'administration (art. L. 311-1 et L. 311-6) à une demande adressée à l'OPT, EPIC du Pays, après saisine de la CADA : les montants et annexes d'une DSP ne relevaient pas du secret des affaires et étaient communicables (CE, 25 juin 2025, n° 478373, pourvoi rejeté). Conseil : examiner le document (achevé ou non), communiquer en occultant les mentions réellement protégées (secret des affaires, vie privée), motiver un éventuel refus. Le silence vaut refus, et le demandeur doit saisir la CADA avant le tribunal administratif. La discrétion professionnelle cède devant les règles d'accès aux documents (art. 12 al. 2) et le devoir d'information du public (art. 13).",
+    "points_cles": [
+      "CRPA L. 311-1 / L. 311-6 appliqué à un EP du Pays (CE 2025, OPT)",
+      "Secret des affaires interprété strictement",
+      "Occultation partielle plutôt que refus global",
+      "CADA préalable obligatoire au recours",
+      "Discrétion < accès aux documents (art. 12-13)"
+    ],
+    "relances": [
+      "Quelle différence avec une demande d'un agent sur son propre dossier ?"
+    ],
+    "sources": [
+      {
+        "titre": "Conseil d'État, 25 juin 2025, n° 478373, Office des postes et télécommunications de la PF",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-06-25/478373",
+        "precision": "CE 25/06/2025 n° 478373"
+      },
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 12 et 13"
+      }
+    ],
+    "fiche": "adm-14",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q064",
+    "theme": "fonction-publique",
+    "sous_theme": "journaliste",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Un journaliste vous appelle directement pour obtenir des chiffres issus d'un tableau de bord interne que vous avez développé, non encore publiés. Que faites-vous ?",
+    "explication": "Ne pas communiquer les chiffres. Ils relèvent de la discrétion professionnelle (art. 12 al. 2), que seule l'autorité ou la réglementation peut lever. Le devoir d'information du public (art. 13) s'exerce dans le respect de l'art. 12 et par les canaux prévus. Renvoyer poliment le journaliste vers le service communication ou la direction, prévenir sa hiérarchie, respecter le calendrier de publication. Si les données concernent des personnes ou relèvent du secret statistique, le secret professionnel s'applique aussi.",
+    "points_cles": [
+      "Discrétion professionnelle (art. 12 al. 2)",
+      "Information du public via les canaux habilités (art. 13)",
+      "Renvoi vers la communication / direction",
+      "Information de la hiérarchie",
+      "Secret si données individuelles"
+    ],
+    "relances": [
+      "Et si les chiffres étaient déjà publics ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 12 et 13"
+      }
+    ],
+    "fiche": "adm-14",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "fp-q065",
+    "theme": "fonction-publique",
+    "sous_theme": "desaccord-technique",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "situation",
+    "enonce": "Votre chef de service impose une solution technique que vous jugez moins performante et plus coûteuse que celle que vous proposez. Le choix est légal. Comment vous comportez-vous ?",
+    "explication": "Il s'agit d'un désaccord d'opportunité, pas d'un ordre manifestement illégal : l'obligation d'obéissance hiérarchique s'applique (art. 14). Il faut exprimer son désaccord de manière argumentée et écrite (comparatif coûts/risques, impacts sur la sécurité et la maintenabilité), proposer éventuellement un arbitrage par une instance de priorisation (la commission stratégique informatique a été réactivée), puis exécuter loyalement la décision et documenter les choix. Refuser d'exécuter hors des conditions de l'art. 14 serait une faute disciplinaire (art. 15).",
+    "points_cles": [
+      "Désaccord d'opportunité ≠ ordre illégal",
+      "Obéissance (art. 14) avec observations argumentées",
+      "Écrit, comparatif objectif, voies d'arbitrage",
+      "Exécution loyale, traçabilité",
+      "Refus injustifié = faute (art. 15)"
+    ],
+    "relances": [
+      "Et si la solution imposée présentait une faille de sécurité grave ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. n° 95-215 AT, art. 14 et 15"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 4.2 Système d'information",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/04.2_Systeme_information.pdf",
+        "precision": "commission stratégique informatique"
+      }
+    ],
+    "fiche": "adm-14",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  }
+]

@@ -1,0 +1,2495 @@
+[
+  {
+    "id": "inst-q001",
+    "theme": "institutions",
+    "sous_theme": "statut-constitutionnel",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Sur quel fondement constitutionnel repose le statut de la Polynésie française ?",
+    "propositions": [
+      "L'article 73 (départements et régions d'outre-mer)",
+      "L'article 74 (collectivités d'outre-mer), avec un statut d'autonomie",
+      "Le titre XIII (dispositions transitoires relatives à la Nouvelle-Calédonie)",
+      "L'article 72 seul, comme collectivité à statut particulier"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "La PF est nommément citée à l'art. 72-3 al. 2 C parmi les collectivités régies par l'article 74 ; l'art. 1er de la LO 2004-192 la définit comme une COM « dont l'autonomie est régie par l'article 74 ». L'art. 73 vise les DROM (identité législative). Le titre XIII est réservé à la Nouvelle-Calédonie. La PF n'est pas une collectivité à statut particulier de l'art. 72.",
+    "erreurs_frequentes": [
+      "Confondre régime de l'art. 73 (DROM) et de l'art. 74 (COM).",
+      "Rattacher la PF au titre XIII comme la Nouvelle-Calédonie."
+    ],
+    "sources": [
+      {
+        "titre": "Constitution du 4 octobre 1958 – texte intégral en vigueur (art. 72 à 75-1)",
+        "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+        "precision": "art. 72-3 al. 2 et art. 74"
+      },
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 1er"
+      }
+    ],
+    "fiche": "inst-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q002",
+    "theme": "institutions",
+    "sous_theme": "pays-outre-mer",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : la qualification de « Pays d'outre-mer », introduite à l'art. 1er de la loi organique par la LO n° 2019-706, crée une catégorie constitutionnelle distincte des collectivités d'outre-mer.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. L'art. 1er dit : « Pays d'outre-mer au sein de la République, la Polynésie française constitue une collectivité d'outre-mer dont l'autonomie est régie par l'article 74 ». C'est une dénomination symbolique et politique ; juridiquement, la PF reste une COM de l'art. 74, sans souveraineté et sans pouvoir législatif au sens de l'art. 34 C.",
+    "erreurs_frequentes": [
+      "Croire que « Pays d'outre-mer » emporte une souveraineté ou un pouvoir législatif propre.",
+      "Confondre avec les PTOM du droit de l'Union européenne."
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 1er (rédaction LO 2019-706)"
+      },
+      {
+        "titre": "Constitution du 4 octobre 1958 – texte intégral en vigueur (art. 72 à 75-1)",
+        "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+        "precision": "art. 74"
+      }
+    ],
+    "fiche": "inst-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q003",
+    "theme": "institutions",
+    "sous_theme": "institutions",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon l'article 5 de la loi organique n° 2004-192, quelles sont les institutions de la Polynésie française ?",
+    "propositions": [
+      "Le Président, l'assemblée, le haut-commissaire et le CESEC",
+      "Le Président, le gouvernement, l'assemblée et les communes",
+      "Le Président, le gouvernement, l'assemblée et le CESEC",
+      "Le Président, le gouvernement, l'assemblée et la chambre territoriale des comptes"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "L'art. 5 énumère quatre institutions : le Président de la PF, le gouvernement, l'assemblée de la PF et le CESEC. Le haut-commissaire représente l'État (art. 3), les communes sont des collectivités territoriales distinctes (art. 6) et la CTC est une juridiction financière.",
+    "erreurs_frequentes": [
+      "Oublier le CESEC au motif qu'il est consultatif.",
+      "Classer le haut-commissaire parmi les institutions du Pays."
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 5 ; art. 3 ; art. 6"
+      }
+    ],
+    "fiche": "inst-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q004",
+    "theme": "institutions",
+    "sous_theme": "article-74",
+    "difficulte": "difficile",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "L'art. 74 al. 3 de la Constitution ouvre aux COM dotées de l'autonomie plusieurs facultés. Laquelle n'en fait PAS partie ?",
+    "propositions": [
+      "Un contrôle juridictionnel spécifique du Conseil d'État sur certains actes de l'assemblée",
+      "Des mesures en faveur de la population locale en matière d'emploi",
+      "La participation, sous le contrôle de l'État, aux compétences conservées par celui-ci",
+      "Le transfert de la compétence en matière de justice et de procédure pénale"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "L'art. 74 al. 3 prévoit : le contrôle juridictionnel spécifique du Conseil d'État sur certains actes de l'assemblée (lois du pays), la modification d'une loi postérieure empiétant sur les compétences après constat du Conseil constitutionnel, des mesures en faveur de la population locale (emploi, établissement, foncier) et la participation aux compétences conservées par l'État. La justice et le droit pénal font partie des matières régaliennes (art. 73 al. 4) qui ne peuvent pas être transférées.",
+    "erreurs_frequentes": [
+      "Penser que l'autonomie permet de transférer des compétences régaliennes."
+    ],
+    "sources": [
+      {
+        "titre": "Constitution du 4 octobre 1958 – texte intégral en vigueur (art. 72 à 75-1)",
+        "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+        "precision": "art. 74 al. 2 et 3 ; art. 73 al. 4"
+      }
+    ],
+    "fiche": "inst-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q005",
+    "theme": "institutions",
+    "sous_theme": "statut-autonomie",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "ouverte",
+    "enonce": "Quelles sont, selon vous, les spécificités qui fondent et justifient le régime d'autonomie en Polynésie française ?",
+    "explication": "Réponse attendue : rappeler le fondement juridique (art. 74 C, LO 2004-192 « Pays d'outre-mer » qui « se gouverne librement et démocratiquement », art. 1er), puis les spécificités qui le justifient : éloignement et dispersion des archipels (îles du Vent, Sous-le-Vent, Tuamotu, Gambier, Marquises, Australes, art. 1er), identité culturelle et langues propres (art. 57), histoire particulière dont le fait nucléaire reconnu par la République (art. 6-1, 6-2), signes distinctifs (art. 1er). Conséquences juridiques : compétence de droit commun du Pays (art. 13), lois du pays (art. 140), mesures en faveur de l'emploi local (art. 18), spécialité législative (art. 7). Conclure sur les limites : l'autonomie s'exerce au sein de la République, l'État garde le régalien (art. 14).",
+    "points_cles": [
+      "Fondement : art. 74 C et LO 2004-192",
+      "Géographie : dispersion des archipels (art. 1er)",
+      "Identité : langues de la PF, signes distinctifs (art. 1er, 57)",
+      "Histoire : reconnaissance du fait nucléaire (art. 6-1, 6-2)",
+      "Traduction juridique : art. 13, 140, 18, 7",
+      "Limite : autonomie au sein de la République, régalien à l'État (art. 14)"
+    ],
+    "relances": [
+      "La PF est-elle souveraine ?",
+      "Que change la mention « Pays d'outre-mer » ?"
+    ],
+    "sources": [
+      {
+        "titre": "Constitution du 4 octobre 1958 – texte intégral en vigueur (art. 72 à 75-1)",
+        "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+        "precision": "art. 74"
+      },
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 1er, 6-1, 6-2, 7, 13, 14, 18, 57"
+      }
+    ],
+    "fiche": "inst-01",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours d'attaché d'administration FPPF, spécialité statisticien-économiste",
+      "annee": "2000",
+      "epreuve": "Épreuve d'entretien avec le jury – sujet n° 23 (p. 3)",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/entretien_avec_le_jury_specialite_statisticien_2000-2.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q006",
+    "theme": "institutions",
+    "sous_theme": "statut-constitutionnel",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "Le jury vous demande : « Qu'est-ce qui distingue la Polynésie française d'un département d'outre-mer comme La Réunion ? »",
+    "explication": "Réponse attendue : La Réunion relève de l'art. 73 C (identité législative, lois applicables de plein droit avec adaptations). La PF relève de l'art. 74 (COM dotée de l'autonomie). En PF : spécialité législative (art. 7 LO, mention expresse) ; compétence de droit commun du Pays, l'État n'ayant qu'une compétence d'attribution (art. 13-14) ; lois du pays contrôlées par le Conseil d'État (art. 140, 176) ; gouvernement responsable devant l'assemblée (art. 63, 156). Le passage d'un régime à l'autre exige le consentement des électeurs (art. 72-4 C).",
+    "points_cles": [
+      "Art. 73 (DROM) vs art. 74 (COM autonome)",
+      "Spécialité législative (art. 7 LO)",
+      "Compétence de droit commun du Pays (art. 13), compétence d'attribution de l'État (art. 14)",
+      "Lois du pays et contrôle du CE",
+      "Exécutif responsable devant l'assemblée (art. 63)",
+      "Changement de régime : consentement des électeurs (art. 72-4 C)"
+    ],
+    "relances": [
+      "La PF est-elle souveraine ?",
+      "Qui représente l'État en PF et avec quels pouvoirs ?",
+      "Quelles matières ne peuvent jamais être transférées ?"
+    ],
+    "sources": [
+      {
+        "titre": "Constitution du 4 octobre 1958 – texte intégral en vigueur (art. 72 à 75-1)",
+        "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+        "precision": "art. 72-4, 73, 74"
+      },
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 7, 13, 14, 63, 140"
+      }
+    ],
+    "fiche": "inst-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q007",
+    "theme": "institutions",
+    "sous_theme": "repartition-competences",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Dans la répartition des compétences fixée par la loi organique de 2004, qui détient la compétence de droit commun ?",
+    "propositions": [
+      "L'État, les matières de la PF étant énumérées limitativement",
+      "Les communes, au titre de la subsidiarité",
+      "La Polynésie française, dans toutes les matières non dévolues à l'État ni aux communes",
+      "Personne : chaque niveau dispose d'une liste limitative"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Art. 13 : les autorités de la PF sont compétentes « dans toutes les matières qui ne sont pas dévolues à l'État par l'article 14 » ni aux communes. L'État n'a qu'une compétence d'attribution : il est compétent « dans les seules matières » de l'art. 14. Les communes ont des compétences énumérées (art. 43). Il n'y a donc pas de double liste limitative.",
+    "erreurs_frequentes": [
+      "Inverser la logique : c'est l'État qui a la liste limitative (art. 14)."
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 13, 14, 43"
+      }
+    ],
+    "fiche": "inst-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q008",
+    "theme": "institutions",
+    "sous_theme": "competences-etat",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Parmi les matières suivantes, lesquelles relèvent de la compétence de l'État en Polynésie française (art. 14 LO) ? (plusieurs réponses)",
+    "propositions": [
+      "L'enseignement universitaire et la recherche",
+      "Le droit du travail",
+      "Le dénombrement de la population",
+      "L'accès au travail des étrangers"
+    ],
+    "reponses": [
+      0,
+      2
+    ],
+    "explication": "Relèvent de l'État : l'enseignement universitaire et la recherche (art. 14-13°) et les règles relatives aux communes, dont le dénombrement de la population (art. 14-10°). Le droit du travail relève de la PF (compétence de droit commun, art. 13). L'accès au travail des étrangers est expressément exclu de la compétence de l'État (art. 14-5°) ; les permis de travail sont délivrés par le conseil des ministres (art. 91-27°).",
+    "erreurs_frequentes": [
+      "Croire que tout l'enseignement relève du Pays.",
+      "Assimiler accès au travail des étrangers et entrée/séjour."
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 13 ; art. 14-5°, 10° et 13° ; art. 91-27°"
+      }
+    ],
+    "fiche": "inst-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q009",
+    "theme": "institutions",
+    "sous_theme": "competences-etat",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : en Polynésie française, l'accès au travail des étrangers relève de l'État, au même titre que leur entrée et leur séjour.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. L'art. 14-5° attribue à l'État l'entrée et le séjour des étrangers, « à l'exception de l'accès au travail des étrangers », qui relève donc de la PF. Le conseil des ministres délivre les permis de travail des étrangers (art. 91-27°). La PF participe en outre à la compétence de l'État sur l'entrée et le séjour (art. 31-3°).",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 14-5°, 31-3°, 91-27°"
+      }
+    ],
+    "fiche": "inst-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q010",
+    "theme": "institutions",
+    "sous_theme": "communes",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Qu'a modifié la loi organique n° 2026-6 du 7 janvier 2026 ?",
+    "propositions": [
+      "Elle supprime l'exigence d'une loi du pays préalable pour l'intervention des communes et EPCI dans les matières du II de l'art. 43",
+      "Elle transfère aux communes, à titre obligatoire, la compétence d'urbanisme",
+      "Elle institue une tutelle de la Polynésie française sur les communes",
+      "Elle porte le nombre maximal de ministres à quinze"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "La LO 2026-6 (article unique) réécrit le II de l'art. 43 : les communes et EPCI peuvent intervenir dans huit matières (développement économique, aide sociale, urbanisme, culture, jeunesse et sport, environnement et énergie, logement, politique de la ville) par une délibération prise au moins six mois à l'avance, sans qu'une loi du pays doive d'abord fixer les conditions de cette intervention. Elle ne crée aucune tutelle (exclue par l'art. 13) et ne touche pas au nombre de ministres (art. 73).",
+    "erreurs_frequentes": [
+      "Confondre compétences obligatoires (43-I) et compétences d'intervention facultatives (43-II)."
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 43-II (rédaction LO 2026-6)"
+      },
+      {
+        "titre": "Sénat – tableau historique de la proposition de loi organique tendant à modifier le II de l'article 43 de la LO 2004-192 (devenue LO n° 2026-6 du 7 janvier 2026)",
+        "url": "https://www.senat.fr/tableau-historique/ppl24-223.html",
+        "precision": "rapport AN n° 2119"
+      }
+    ],
+    "fiche": "inst-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q011",
+    "theme": "institutions",
+    "sous_theme": "repartition-competences",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Comment s'organise la répartition des compétences entre les institutions de la Polynésie française ?",
+    "explication": "Réponse attendue en deux niveaux. 1) Entre collectivités : l'État a une compétence d'attribution (art. 14, 13 rubriques), la PF la compétence de droit commun (art. 13), les communes des compétences propres (art. 43-I) et d'intervention (art. 43-II) ; la PF participe à certaines compétences de l'État (art. 31-36). 2) Au sein du Pays : l'assemblée a la compétence de principe et exerce les compétences du domaine de la loi par lois du pays (art. 102, 140) ; le conseil des ministres dispose de matières réglementaires propres et prend les règlements d'application (art. 89-91) ; le Président dirige l'action du gouvernement, promulgue, est ordonnateur (art. 64) ; le CESEC est consultatif (art. 151). Contentieux : renvoi pour avis au CE sur la répartition des compétences (art. 174-175).",
+    "points_cles": [
+      "État : compétence d'attribution (art. 14)",
+      "PF : compétence de droit commun (art. 13)",
+      "Communes : art. 43-I et II",
+      "Participation aux compétences de l'État (art. 31-36)",
+      "APF compétente par principe, lois du pays (art. 102, 140)",
+      "Conseil des ministres : art. 89-91 ; Président : art. 64",
+      "Arbitrage : avis du CE (art. 174-175)"
+    ],
+    "relances": [
+      "Un acte du conseil des ministres pris dans une matière de l'assemblée est-il légal ?",
+      "Citez trois compétences de l'État et trois du Pays."
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 13, 14, 31-36, 43, 64, 89-91, 102, 140, 151, 174-175"
+      }
+    ],
+    "fiche": "inst-02",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2016",
+      "epreuve": "Série de questions au titre de 2015 (épreuve du 11 mai 2016, p. 18) – question 1",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q012",
+    "theme": "institutions",
+    "sous_theme": "participation-competences-etat",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Le gouvernement de la PF souhaite faciliter la venue de travailleurs étrangers très qualifiés en adaptant les règles d'entrée et de séjour. Peut-il le faire, et selon quelle procédure ?",
+    "explication": "L'entrée et le séjour des étrangers relèvent de l'État (art. 14-5°), mais la PF peut participer à cette compétence (art. 31-3°), hors droit d'asile, éloignement et citoyens de l'Union. Procédure (art. 32) : l'assemblée adopte une loi du pays ; elle est transmise au ministre chargé de l'outre-mer ; un décret approuve ou refuse dans les 2 mois ; si la loi du pays relève du domaine de la loi, une ratification par le Parlement est nécessaire. La délivrance des permis de travail relève déjà du conseil des ministres (art. 91-27°), car l'accès au travail est une compétence du Pays.",
+    "points_cles": [
+      "Compétence de l'État (art. 14-5°)",
+      "Participation de la PF (art. 31-3°) et ses exclusions (asile, éloignement, UE)",
+      "Loi du pays transmise au ministre de l'outre-mer",
+      "Décret d'approbation ou de refus sous 2 mois (art. 32)",
+      "Ratification législative si domaine de la loi",
+      "Accès au travail = compétence PF (art. 91-27°)"
+    ],
+    "relances": [
+      "Quelles autres matières peuvent faire l'objet d'une participation ?",
+      "Quel fondement constitutionnel ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 14-5°, 31-3°, 32, 91-27°"
+      }
+    ],
+    "fiche": "inst-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q013",
+    "theme": "institutions",
+    "sous_theme": "statistique-publique",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Pour un ingénieur affecté à l'ISPF : « Qui est compétent en matière de statistique publique en Polynésie française ? »",
+    "explication": "Réponse attendue : la statistique n'étant pas dans la liste de l'art. 14, elle relève de la PF au titre de sa compétence de droit commun (art. 13) ; le conseil des ministres « arrête les programmes d'études et de traitement de données statistiques » (art. 91-8°). Limites : le dénombrement de la population relève de l'État (art. 14-10°) ; l'ISPF tient le répertoire électoral unique pour le compte de l'État, sous l'autorité du haut-commissaire (art. 189). L'ISPF est un établissement public de la PF : son directeur est nommé en conseil des ministres (art. 93) et ses actes relèvent du contrôle de légalité (art. 173-1).",
+    "points_cles": [
+      "Compétence de droit commun de la PF (art. 13)",
+      "Programme statistique arrêté en conseil des ministres (art. 91-8°)",
+      "Recensement : compétence de l'État (art. 14-10°)",
+      "Répertoire électoral unique tenu par l'ISPF pour l'État (art. 189)",
+      "Directeur nommé en conseil des ministres (art. 93)"
+    ],
+    "relances": [
+      "Comment l'ISPF articule-t-il son action avec l'État pour le recensement ?",
+      "Les actes du directeur de l'ISPF sont-ils transmis au haut-commissaire ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 13, 14-10°, 91-8°, 93, 173-1, 189"
+      }
+    ],
+    "fiche": "inst-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q014",
+    "theme": "institutions",
+    "sous_theme": "gouvernement",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Combien de ministres le gouvernement de la Polynésie française comprend-il, selon l'art. 73 de la loi organique ?",
+    "propositions": [
+      "De dix à quinze",
+      "De cinq à huit",
+      "Aucun nombre n'est fixé par la loi organique",
+      "De sept à dix"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Art. 73 : « Le gouvernement comprend sept à dix ministres ». Le Président notifie dans les 5 jours de son élection l'arrêté nommant le vice-président et les ministres, sous peine d'être réputé démissionnaire.",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 73"
+      }
+    ],
+    "fiche": "inst-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q015",
+    "theme": "institutions",
+    "sous_theme": "president",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Comment le Président de la Polynésie française est-il désigné ?",
+    "propositions": [
+      "Au suffrage universel direct, pour cinq ans",
+      "Par l'assemblée de la PF, parmi ses membres, au scrutin secret",
+      "Par décret du Président de la République sur proposition de l'assemblée",
+      "Par l'assemblée et le CESEC réunis en congrès"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Art. 69 : il est élu par l'assemblée de la PF parmi ses membres, au scrutin secret (majorité absolue des membres aux deux premiers tours, puis majorité absolue des suffrages exprimés au 3e tour). Il n'est ni élu au suffrage universel direct ni nommé par l'État, et le CESEC ne participe pas au vote.",
+    "erreurs_frequentes": [
+      "Penser à une élection au suffrage universel direct."
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 69"
+      }
+    ],
+    "fiche": "inst-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q016",
+    "theme": "institutions",
+    "sous_theme": "motion-de-defiance",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelles sont les conditions d'une motion de défiance contre le gouvernement de la PF (art. 156) ?",
+    "propositions": [
+      "Signature par 1/3 des représentants, adoption à la majorité absolue des membres",
+      "Signature par 1/5 des représentants, adoption aux 3/5 des suffrages exprimés",
+      "Signature par 1/3 des représentants, nom d'un successeur, adoption aux 3/5 des représentants",
+      "Signature par 6 représentants, adoption aux 2/3 des membres"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Art. 156 : la motion est signée par au moins 1/3 des représentants (19), elle est motivée et indique le nom du successeur (motion constructive). Elle est adoptée à la majorité des 3/5 des représentants (35 sur 57), seuls les votes pour étant recensés. Chaque représentant ne peut signer qu'une motion par année civile.",
+    "erreurs_frequentes": [
+      "Confondre 1/3 (signatures) et 3/5 (adoption).",
+      "Oublier le caractère constructif (nom du successeur)."
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 156"
+      }
+    ],
+    "fiche": "inst-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q017",
+    "theme": "institutions",
+    "sous_theme": "nominations",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Qui nomme le directeur d'un établissement public de la PF, comme l'ISPF ?",
+    "propositions": [
+      "Le conseil des ministres, après transmission du projet de nomination à l'assemblée",
+      "Le Président de la PF seul, par arrêté simple",
+      "Le haut-commissaire, après avis du conseil des ministres",
+      "L'assemblée de la PF, par délibération"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Art. 93 : les directeurs d'établissements publics sont nommés en conseil des ministres ; ces emplois sont laissés à la décision du gouvernement. Depuis la LO 2019-706, le projet de nomination est d'abord transmis à l'assemblée (avis de commission, débat possible à la demande d'1/5 des membres) dans un délai d'un mois (art. 157-3). Le haut-commissaire et l'assemblée ne nomment pas ; le Président seul n'est pas compétent pour ces emplois.",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 93, 157-3"
+      }
+    ],
+    "fiche": "inst-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q018",
+    "theme": "institutions",
+    "sous_theme": "motion-de-renvoi",
+    "difficulte": "difficile",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Lorsque le Président de la PF engage sa responsabilité sur un projet de budget (art. 156-1), comment l'assemblée peut-elle s'y opposer ?",
+    "propositions": [
+      "En votant une motion de censure simple à la majorité absolue des membres",
+      "En saisissant la chambre territoriale des comptes",
+      "En demandant au Conseil d'État de suspendre la procédure",
+      "Par une motion de renvoi comportant un budget alternatif et le nom d'un successeur, adoptée aux 3/5"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Art. 156-1 : le budget est réputé adopté sauf si une motion de renvoi, déposée par au moins 1/3 des représentants dans les 5 jours, comportant un projet de budget alternatif et le nom d'un successeur, est adoptée à la majorité des 3/5. Il ne s'agit pas d'une motion de censure simple ; la CTC intervient dans d'autres hypothèses (budget non voté au 31 mars, art. 185-1) et le Conseil d'État juge le contentieux, il n'est pas saisi pour bloquer le texte.",
+    "erreurs_frequentes": [
+      "Confondre motion de défiance (art. 156) et motion de renvoi (art. 156-1)."
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 156-1, 185-1"
+      }
+    ],
+    "fiche": "inst-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q019",
+    "theme": "institutions",
+    "sous_theme": "president",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Les attributions et les missions du Président de la Polynésie française depuis la Loi organique n° 2004-192 du 27 février 2004 modifiée, portant statut d'autonomie et ses délégations aux ministres",
+    "explication": "Réponse attendue : le Président représente la PF, dirige l'action du gouvernement, promulgue les lois du pays, signe les actes délibérés en conseil des ministres, assure l'exécution des lois du pays et délibérations, dirige l'administration, nomme aux emplois publics (sous réserve de l'art. 93), signe les contrats et est ordonnateur du budget (art. 64) ; il assure la publication des actes (art. 65) ; il convoque et préside le conseil des ministres (art. 83). Il nomme le vice-président et 7 à 10 ministres (art. 73). Les ministres agissent par délégation (art. 95) et contresignent les actes qu'ils exécutent (art. 66). Intérim : vice-président puis ministres dans l'ordre de nomination (art. 72-1). Il est élu par l'assemblée et responsable devant elle (art. 69, 156).",
+    "points_cles": [
+      "Représentation, direction du gouvernement et de l'administration (art. 64)",
+      "Promulgation des lois du pays, publication des actes (art. 64-65)",
+      "Ordonnateur du budget (art. 64)",
+      "Nomination du gouvernement (art. 73) ; présidence du conseil des ministres (art. 83)",
+      "Délégations aux ministres (art. 95), contreseing (art. 66)",
+      "Intérim (art. 72-1)"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 64, 65, 66, 72-1, 73, 83, 93, 95"
+      }
+    ],
+    "fiche": "inst-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2012",
+      "epreuve": "Série de questions au titre de 2009 (épreuve du 15 mai 2012, p. 9-10) – question 1",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q020",
+    "theme": "institutions",
+    "sous_theme": "conseil-des-ministres",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Quelle est l'étendue du pouvoir réglementaire du conseil des ministres ?",
+    "explication": "Réponse attendue : le conseil des ministres est chargé collégialement et solidairement des affaires du gouvernement ; il prend les règlements d'application des lois du pays et des délibérations (pouvoir dérivé, art. 89). Il dispose aussi de matières réglementaires propres (art. 90 : organisation des services et établissements publics, concours d'accès aux emplois publics, prix et tarifs, circulation routière, taux de cotisations sociales…) et de 32 attributions (art. 91 : programme statistique, emprunts, permis de travail…). Il peut prévoir des peines contraventionnelles (art. 94). Limites : la compétence de principe de l'assemblée (art. 102) et le domaine de la loi du pays (art. 140) ; les arrêtés en conseil des ministres sont transmis au haut-commissaire et contrôlés par le TA (art. 171-172).",
+    "points_cles": [
+      "Pouvoir dérivé : règlements d'application (art. 89)",
+      "Pouvoir propre : matières de l'art. 90",
+      "Attributions de l'art. 91",
+      "Peines contraventionnelles (art. 94)",
+      "Limite : compétence de principe de l'APF (art. 102) et domaine de la loi du pays (art. 140)",
+      "Contrôle de légalité et TA (art. 171-172)"
+    ],
+    "relances": [
+      "Quel est le vice d'un arrêté pris dans une matière relevant de l'assemblée ?",
+      "Quel acte arrête le programme statistique annuel ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 89, 90, 91, 94, 102, 140, 171, 172"
+      }
+    ],
+    "fiche": "inst-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2017",
+      "epreuve": "Série de questions au titre de 2016 (épreuve du 20 avril 2017, p. 19) – question 1",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q021",
+    "theme": "institutions",
+    "sous_theme": "stabilite-institutions",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "« Comment le statut cherche-t-il à garantir la stabilité de l'exécutif polynésien ? Ces mécanismes vous semblent-ils suffisants ? »",
+    "explication": "Réponse attendue : motion de défiance constructive (nom du successeur), signée par 1/3 et adoptée aux 3/5 des représentants, une seule signature par élu et par année civile (art. 156) ; motion de renvoi budgétaire avec budget alternatif (art. 156-1) ; prime majoritaire de 19 sièges (art. 105) ; limitation à deux mandats successifs du Président (art. 74). Discussion : ces règles rendent le renversement difficile même pour un exécutif devenu minoritaire ; elles déplacent l'instabilité vers le blocage budgétaire. Issues : renouvellement anticipé à la demande du gouvernement (art. 157-1), dissolution par le Président de la République si le fonctionnement est impossible (art. 157).",
+    "points_cles": [
+      "Motion constructive aux 3/5, une par an et par élu (art. 156)",
+      "Motion de renvoi budgétaire (art. 156-1)",
+      "Prime majoritaire de 19 sièges (art. 105)",
+      "Limitation des mandats (art. 74)",
+      "Soupapes : art. 157-1 et 157",
+      "Analyse nuancée, sans prise de position partisane"
+    ],
+    "relances": [
+      "Qui peut dissoudre l'assemblée ?",
+      "Le « 49.3 polynésien » est-il démocratique ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 74, 105, 156, 156-1, 157, 157-1"
+      }
+    ],
+    "fiche": "inst-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q022",
+    "theme": "institutions",
+    "sous_theme": "composition",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Combien de représentants compte l'assemblée de la Polynésie française, et pour quelle durée sont-ils élus ?",
+    "propositions": [
+      "51 représentants élus pour 4 ans",
+      "57 représentants élus pour 6 ans",
+      "57 représentants élus pour 5 ans",
+      "48 représentants élus pour 5 ans"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Art. 104 : 57 membres élus pour 5 ans, rééligibles, renouvelés intégralement. 48 est le nombre de communes ; 51 est le nombre maximal de membres du CESEC, dont le mandat est de 4 ans.",
+    "erreurs_frequentes": [
+      "Confondre avec les 48 communes ou les 51 membres du CESEC."
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 104, 148, 149"
+      }
+    ],
+    "fiche": "inst-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q023",
+    "theme": "institutions",
+    "sous_theme": "mode-de-scrutin",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle est la prime majoritaire attribuée à la liste arrivée en tête aux élections territoriales ?",
+    "propositions": [
+      "14 sièges",
+      "19 sièges",
+      "Un quart des sièges de chaque section",
+      "29 sièges"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Art. 105 : la liste qui obtient la majorité absolue au 1er tour, ou qui arrive en tête au 2nd tour, reçoit 19 sièges, répartis entre les sections ; les autres sièges sont répartis à la proportionnelle entre les listes ayant au moins 5 %. 19 correspond aussi au 1/3 des signatures requis pour une motion ; 29 est la majorité absolue ; 35 les 3/5.",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 105"
+      }
+    ],
+    "fiche": "inst-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q024",
+    "theme": "institutions",
+    "sous_theme": "commission-permanente",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : entre deux sessions, la commission permanente peut adopter le budget annuel lorsque le gouvernement déclare l'urgence.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Art. 127 : la commission permanente règle les affaires renvoyées par l'assemblée ou déclarées urgentes par le gouvernement, mais elle ne peut adopter ni les lois du pays, ni le budget annuel, ni le compte administratif ; elle ne peut pas non plus se prononcer sur une motion de défiance ou de renvoi ni décider d'un référendum local.",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 127"
+      }
+    ],
+    "fiche": "inst-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q025",
+    "theme": "institutions",
+    "sous_theme": "contentieux-electoral",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : les élections des représentants à l'assemblée de la PF sont contestées en premier ressort devant le tribunal administratif de la Polynésie française.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Art. 116 : le contentieux des élections territoriales relève du Conseil d'État, saisi dans les 15 jours suivant la proclamation des résultats, en premier et dernier ressort.",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 116"
+      }
+    ],
+    "fiche": "inst-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q026",
+    "theme": "institutions",
+    "sous_theme": "fonctionnement",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Pour lesquels de ces votes la procuration est-elle interdite à l'assemblée de la PF ? (plusieurs réponses)",
+    "propositions": [
+      "L'élection du Président de la PF",
+      "Le vote d'une loi du pays",
+      "Le vote d'une motion de défiance",
+      "Le vote du budget primitif"
+    ],
+    "reponses": [
+      0,
+      2
+    ],
+    "explication": "Art. 122 : la procuration (une seule par élu) est interdite pour l'élection du Président de la PF, du président et du bureau de l'assemblée, et pour le vote des motions de défiance ou de renvoi. Elle reste possible pour le vote d'une loi du pays ou du budget.",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 122"
+      }
+    ],
+    "fiche": "inst-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q027",
+    "theme": "institutions",
+    "sous_theme": "incompatibilites",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Vous êtes ingénieur titulaire de la fonction publique de la PF et l'on vous propose de figurer sur une liste aux élections territoriales. Pouvez-vous être candidat et, si vous êtes élu, conserver votre emploi ?",
+    "explication": "Éligibilité : 18 ans et inscription sur une liste électorale en PF (art. 108). Les inéligibilités de l'art. 109 visent notamment le haut-commissaire, les magistrats, le SG du gouvernement et les directeurs de la PF ou de ses établissements publics (en fonction ou l'ayant été depuis moins de 6 mois) : un ingénieur sans fonction de direction est donc éligible. En revanche, le mandat est incompatible avec les « fonctions publiques non électives » (art. 111-I-4°) : élu, l'agent doit choisir entre son mandat et son emploi.",
+    "points_cles": [
+      "Conditions d'éligibilité (art. 108)",
+      "Inéligibilités limitées aux fonctions d'autorité et de direction (art. 109)",
+      "Incompatibilité avec les fonctions publiques non électives (art. 111-I-4°)",
+      "Distinguer inéligibilité (empêche la candidature) et incompatibilité (impose un choix après l'élection)"
+    ],
+    "relances": [
+      "Et si vous étiez directeur de l'ISPF ?",
+      "Un représentant élu Président de la PF garde-t-il son siège ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 108, 109, 111-I-4°"
+      }
+    ],
+    "fiche": "inst-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q028",
+    "theme": "institutions",
+    "sous_theme": "ccbf",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Composition et attributions de la commission de contrôle budgétaire et financier de l'assemblée de Polynésie française",
+    "explication": "Réponse attendue : la CCBF est instituée par le règlement intérieur de l'assemblée et composée à la proportionnelle des groupes (art. 129-1). Elle rend un avis dans les 20 jours sur les projets du gouvernement d'aides financières au-delà d'un seuil, de garanties d'emprunt, de prises de participation et d'opérations immobilières. Elle peut proposer la saisine de la chambre territoriale des comptes (art. 157-2) et remet un rapport annuel avant le 31 mai (art. 144-2). Elle illustre le contrôle de l'assemblée sur le gouvernement (art. 102), avec les questions (art. 131) et les commissions d'enquête (art. 132).",
+    "points_cles": [
+      "Instituée par le règlement intérieur, proportionnelle des groupes (art. 129-1)",
+      "Avis sous 20 jours : aides, garanties d'emprunt, participations, opérations immobilières",
+      "Proposition de saisine de la CTC (art. 157-2)",
+      "Rapport annuel avant le 31 mai (art. 144-2)",
+      "Place dans le contrôle de l'exécutif par l'assemblée"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 102, 129-1, 131, 132, 144-2, 157-2"
+      }
+    ],
+    "fiche": "inst-04",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2012",
+      "epreuve": "Série de questions au titre de 2010 (épreuve du 7 novembre 2012, p. 11-12) – question 3",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q029",
+    "theme": "institutions",
+    "sous_theme": "democratie-participative",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "ouverte",
+    "enonce": "Le droit de pétition dans la loi organique n° 2004-192 du 27 février 2004 modifiée portant statut d'autonomie de la Polynésie française",
+    "explication": "Réponse attendue : l'art. 158 permet à 1/10 des électeurs de la PF de saisir l'assemblée par une pétition. Ce droit s'inscrit dans les outils de démocratie participative du statut : référendum local (art. 159) et consultation des électeurs, qu'1/10 des électeurs peut demander (art. 159-1). Les modalités précises (objet, inscription à l'ordre du jour, délais) sont à lire dans l'art. 158 lui-même : la fiche de révision ne les détaille pas.",
+    "points_cles": [
+      "Seuil : 1/10 des électeurs (art. 158)",
+      "Destinataire : l'assemblée de la PF",
+      "Lien avec le référendum local (art. 159) et la consultation (art. 159-1)",
+      "Outil de démocratie participative, sans pouvoir de décision propre"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 158, 159, 159-1"
+      }
+    ],
+    "fiche": "inst-04",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2012",
+      "epreuve": "Série de questions au titre de 2010 (épreuve du 7 novembre 2012, p. 11-12) – question 4",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q030",
+    "theme": "institutions",
+    "sous_theme": "dissolution",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "La dissolution de l'assemblée de la Polynésie française",
+    "explication": "Réponse attendue : la dissolution est prononcée par décret motivé du Président de la République en conseil des ministres, lorsque le fonctionnement des institutions de la PF « se révèle impossible » (art. 157). Le Président de la PF ne peut pas dissoudre : le gouvernement de la PF peut seulement demander un renouvellement anticipé (art. 157-1). Après dissolution, les élections ont lieu dans les 3 mois (art. 107). Le procédé est le pendant, pour l'État, de la responsabilité du gouvernement devant l'assemblée (art. 156).",
+    "points_cles": [
+      "Décret motivé du Président de la République en conseil des ministres (art. 157)",
+      "Condition : fonctionnement des institutions impossible",
+      "Renouvellement anticipé à la demande du gouvernement de la PF (art. 157-1)",
+      "Élections dans les 3 mois (art. 107)",
+      "Le Président de la PF ne dissout pas"
+    ],
+    "erreurs_frequentes": [
+      "Attribuer le pouvoir de dissolution au Président de la PF ou au haut-commissaire."
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 107, 156, 157, 157-1"
+      }
+    ],
+    "fiche": "inst-04",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2013",
+      "epreuve": "Série de questions au titre de 2012 (épreuve du 5 septembre 2013, p. 15-16) – question 2",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q031",
+    "theme": "institutions",
+    "sous_theme": "lois-du-pays",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "À quelle majorité une loi du pays est-elle adoptée par l'assemblée ?",
+    "propositions": [
+      "À la majorité des suffrages exprimés",
+      "À la majorité des 3/5 des représentants",
+      "À la majorité des membres qui composent l'assemblée",
+      "À la majorité des 2/3 des membres"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Art. 142 : au scrutin public, « à la majorité des membres qui la composent », soit 29 voix sur 57. Ce n'est ni la majorité des suffrages exprimés, ni les 3/5 (exigés pour les motions, art. 156), ni les 2/3 (exigés pour l'auto-saisine du CESEC, art. 151).",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 142"
+      }
+    ],
+    "fiche": "inst-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q032",
+    "theme": "institutions",
+    "sous_theme": "controle-conseil-etat",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Avant promulgation, dans quels délais le Conseil d'État peut-il être saisi d'une loi du pays (cas général) ?",
+    "propositions": [
+      "8 jours pour les autorités, 15 jours pour les particuliers",
+      "15 jours pour les autorités, un mois pour les particuliers",
+      "Un mois pour les autorités, deux mois pour les particuliers",
+      "Deux mois pour tous les requérants"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Art. 176 : les autorités (haut-commissaire, Président de la PF, président de l'APF, 6 représentants) disposent de 15 jours après le délai de nouvelle lecture ; toute personne justifiant d'un intérêt à agir dispose d'un mois à compter de la publication pour information au JOPF. 8 jours est le délai pour demander une nouvelle lecture (art. 143) ; 2 mois est celui du déféré au TA (art. 172).",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 143, 172, 176"
+      }
+    ],
+    "fiche": "inst-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q033",
+    "theme": "institutions",
+    "sous_theme": "controle-conseil-etat",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : le Conseil d'État contrôle la conformité des lois du pays aux lois ordinaires de l'État.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Art. 176 : le contrôle porte sur la conformité « à la Constitution, aux lois organiques, aux engagements internationaux et aux principes généraux du droit ». La loi du pays intervient dans un domaine où l'État n'est pas compétent : il n'y a pas de rapport hiérarchique avec la loi ordinaire, mais une répartition de compétences.",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 176"
+      }
+    ],
+    "fiche": "inst-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q034",
+    "theme": "institutions",
+    "sous_theme": "lois-du-pays-fiscales",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : une loi du pays fiscale est promulguée au plus tard le lendemain de son adoption, le recours devant le Conseil d'État n'étant ouvert qu'après promulgation.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. Les art. 180-1 à 180-5 (LO 2011-918) inversent la procédure pour les lois du pays fiscales : publication et promulgation au plus tard le lendemain de l'adoption, puis recours devant le CE (15 jours pour les autorités, un mois pour les particuliers) ; le CE annule les dispositions illégales dans les 3 mois.",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 180-1 à 180-5"
+      }
+    ],
+    "fiche": "inst-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q035",
+    "theme": "institutions",
+    "sous_theme": "lois-du-pays",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Une loi du pays (non fiscale) a été promulguée. Quelle voie de droit reste ouverte pour contester sa légalité ?",
+    "propositions": [
+      "Un recours pour excès de pouvoir devant le tribunal administratif",
+      "Une question prioritaire de constitutionnalité devant le Conseil constitutionnel",
+      "Un déféré du haut-commissaire dans les deux mois",
+      "L'exception d'illégalité, renvoyée par le juge saisi au Conseil d'État"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Art. 180 : après promulgation, aucun recours par voie d'action n'est possible. Art. 179 : une juridiction saisie d'un moyen sérieux d'illégalité (exception) renvoie la question au Conseil d'État, qui statue dans les 3 mois. Le TA n'est pas compétent pour annuler une loi du pays ; le Conseil constitutionnel ne contrôle pas les lois du pays ; le déféré de deux mois de l'art. 172 vise les autres actes.",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 172, 179, 180"
+      }
+    ],
+    "fiche": "inst-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q036",
+    "theme": "institutions",
+    "sous_theme": "controle-conseil-etat",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Les modalités du contrôle juridictionnel spécifique des « lois du pays »",
+    "explication": "Réponse attendue : fondement (art. 74 al. 3 C ; art. 140 LO). Chaîne : adoption à la majorité des membres (art. 142) ; demande de nouvelle lecture possible sous 8 jours par le haut-commissaire ou le conseil des ministres (art. 143) ; saisine du CE par le haut-commissaire, le Président de la PF, le président de l'APF ou 6 représentants sous 15 jours, ou par toute personne justifiant d'un intérêt à agir sous un mois après publication pour information (art. 176) ; contrôle au regard de la Constitution, des lois organiques, des engagements internationaux et des PGD, selon la procédure du REP ; décision dans les 3 mois, avec effet selon le caractère séparable ou non de la disposition (art. 177) ; promulgation sous 10 jours (art. 178). Après promulgation : plus de recours par voie d'action, seulement l'exception d'illégalité renvoyée au CE (art. 179-180). Cas particulier : lois du pays fiscales, contrôle après promulgation (art. 180-1 s.).",
+    "points_cles": [
+      "Fondement art. 74 C / art. 140 LO",
+      "Nouvelle lecture (art. 143)",
+      "Requérants et délais (art. 176)",
+      "Normes de référence, dont PGD",
+      "Délai de 3 mois, disposition séparable ou non (art. 177)",
+      "Promulgation (art. 178) ; exception d'illégalité (art. 179)",
+      "Lois du pays fiscales (art. 180-1 s.)"
+    ],
+    "relances": [
+      "Pourquoi le Conseil d'État et non le Conseil constitutionnel ?",
+      "Que se passe-t-il si le CE ne statue pas dans les 3 mois ?"
+    ],
+    "sources": [
+      {
+        "titre": "Constitution du 4 octobre 1958 – texte intégral en vigueur (art. 72 à 75-1)",
+        "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+        "precision": "art. 74 al. 3"
+      },
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 140, 142, 143, 176-180-5"
+      }
+    ],
+    "fiche": "inst-05",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2013",
+      "epreuve": "Série de questions au titre de 2011 (épreuve du 28 mars 2013, p. 13-14) – question 2",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q037",
+    "theme": "institutions",
+    "sous_theme": "lois-du-pays",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Principaux domaines d'intervention de la \"loi du pays\" dans la loi organique n° 2004-192 du 27 février 2004 modifiée portant statut d'autonomie de la Polynésie française.",
+    "explication": "Réponse attendue : la loi du pays intervient dans le domaine de la loi (art. 34 C transposé), soit dans les compétences de la PF (art. 13), soit au titre de la participation aux compétences de l'État (art. 31-36) (art. 140). Exemples tirés du statut : mesures favorisant l'emploi local (art. 18), peines d'amende et d'emprisonnement, ces dernières soumises à homologation législative (art. 20-21), concours financier de la PF aux communes (art. 54), fiscalité (lois du pays fiscales, art. 180-1 s.), composition du CESEC (délibération ou loi du pays, art. 149). Hors domaine de la loi : délibérations et arrêtés en conseil des ministres ; une disposition qui n'en relève pas peut être « déclassée » (art. 180).",
+    "points_cles": [
+      "Domaine de la loi (art. 140)",
+      "Compétences de la PF (art. 13) et participation (art. 31-36)",
+      "Emploi local (art. 18)",
+      "Sanctions pénales (art. 20-21)",
+      "Communes (art. 54) et fiscalité (art. 180-1)",
+      "Déclassement (art. 180)"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 13, 18, 20, 21, 31-36, 54, 140, 149, 180, 180-1"
+      }
+    ],
+    "fiche": "inst-05",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2014",
+      "epreuve": "Série de questions au titre de 2013 (épreuve du 26 mai 2014, p. 17) – question 1",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q038",
+    "theme": "institutions",
+    "sous_theme": "actes-du-pays",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "L'ISPF souhaite rendre obligatoire, sous peine d'amende, la réponse des entreprises à une enquête statistique, et faire arrêter le programme annuel d'enquêtes. Quels actes du Pays faut-il prendre ?",
+    "explication": "Une obligation assortie d'une sanction touche au domaine de la loi : elle relève d'une loi du pays (art. 140), qui peut prévoir des amendes (art. 20). Le projet est arrêté en conseil des ministres (art. 89) ; s'il présente un caractère économique ou social, l'avis du CESEC est obligatoire (art. 151) ; il est adopté à la majorité des membres de l'APF (art. 142) et soumis au contrôle du CE avant promulgation (art. 176-178). Le programme annuel d'études et de traitement de données statistiques est arrêté en conseil des ministres (art. 91-8°), par un arrêté soumis au contrôle de légalité (art. 171).",
+    "points_cles": [
+      "Obligation + sanction : loi du pays (art. 140, 20)",
+      "Projet arrêté en conseil des ministres (art. 89)",
+      "Avis du CESEC si caractère économique ou social (art. 151)",
+      "Vote à la majorité des membres (art. 142) et contrôle du CE (art. 176)",
+      "Programme statistique : arrêté en conseil des ministres (art. 91-8°)"
+    ],
+    "relances": [
+      "Une peine d'emprisonnement serait-elle possible ?",
+      "Où l'acte sera-t-il publié ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 20, 89, 91-8°, 140, 142, 151, 171, 176-178"
+      }
+    ],
+    "fiche": "inst-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q039",
+    "theme": "institutions",
+    "sous_theme": "nature-loi-du-pays",
+    "difficulte": "expert",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "« Une loi du pays est-elle une loi ? »",
+    "explication": "Réponse attendue : non. Seul le Parlement vote la loi (art. 24 C). La loi du pays est un acte de l'assemblée d'une collectivité territoriale ; elle reste donc de nature administrative, avec un régime contentieux spécifique que prévoit l'art. 74 al. 3 C (contrôle juridictionnel spécifique du Conseil d'État sur certains actes de l'assemblée intervenant dans le domaine de la loi). La LO la définit d'ailleurs par ce contrôle : ce sont les actes de l'assemblée « sur lesquels le Conseil d'État exerce un contrôle juridictionnel spécifique » (art. 140). Son nom tient seulement à son domaine matériel (domaine de la loi). Indices de cette nature : contrôle par le CE selon la procédure du recours pour excès de pouvoir, au regard de la Constitution, des lois organiques, des engagements internationaux et des principes généraux du droit (art. 176), alors que les PGD ne s'imposent pas à une loi de l'État ; impossibilité de prévoir une peine d'emprisonnement sans homologation par une loi (art. 21). Précaution : ne pas citer la décision CC n° 2004-490 DC comme source de cette qualification, son texte n'ayant pas été vérifié sur ce point.",
+    "points_cles": [
+      "Parlement seul détenteur du pouvoir législatif (art. 24 C)",
+      "Acte d'une collectivité territoriale, donc administratif, avec contrôle spécifique du CE prévu par l'art. 74 al. 3 C",
+      "Définition par le régime contentieux (art. 140)",
+      "Contrôle du CE selon la procédure du REP, PGD compris (art. 176)",
+      "Homologation législative des peines d'emprisonnement (art. 21)",
+      "Ne pas invoquer une décision du CC non vérifiée"
+    ],
+    "relances": [
+      "Pourquoi le Constituant a-t-il choisi le Conseil d'État ?",
+      "Une loi du pays peut-elle s'appliquer aux contrats en cours ?"
+    ],
+    "sources": [
+      {
+        "titre": "Constitution du 4 octobre 1958 – texte intégral en vigueur (art. 72 à 75-1)",
+        "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+        "precision": "art. 74 al. 3"
+      },
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 21, 140, 176"
+      }
+    ],
+    "fiche": "inst-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigée : nature d'acte administratif fondée sur l'art. 74 al. 3 C et les art. 140/176 LO (fiche inst-05), au lieu d'une simple « position doctrinale »)"
+  },
+  {
+    "id": "inst-q040",
+    "theme": "institutions",
+    "sous_theme": "cesec",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Sur quels textes la consultation du CESEC est-elle obligatoire ?",
+    "propositions": [
+      "Sur toutes les délibérations de l'assemblée",
+      "Sur les projets de loi de l'État applicables en PF",
+      "Sur les arrêtés pris en conseil des ministres",
+      "Sur les projets et propositions de lois du pays à caractère économique ou social"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Art. 151 : saisine obligatoire sur les projets de plan économique et social et sur les projets et propositions de lois du pays à caractère économique ou social. Il peut être consulté facultativement sur toute autre question ; il n'est pas consulté systématiquement sur les délibérations, les arrêtés ou les projets de loi de l'État (ce dernier rôle revient à l'assemblée, art. 9).",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 9, 151"
+      }
+    ],
+    "fiche": "inst-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q041",
+    "theme": "institutions",
+    "sous_theme": "cesec",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : les membres du CESEC sont désignés pour 5 ans, comme les représentants à l'assemblée.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Art. 148 : le mandat des membres du CESEC est de 4 ans, avec renouvellement intégral. Les représentants à l'assemblée sont élus pour 5 ans (art. 104). Le nombre de membres du CESEC est d'au plus 51 (art. 149).",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 104, 148, 149"
+      }
+    ],
+    "fiche": "inst-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q042",
+    "theme": "institutions",
+    "sous_theme": "cesec",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Quels textes le Conseil économique social et culturel contrôle-t'il ?",
+    "explication": "Réponse attendue : la question contient un piège : le CESEC (devenu « économique, social, environnemental et culturel » avec la LO 2019-706) ne contrôle aucun texte, il est consultatif. Il rend des avis : obligatoires sur les projets de plan et sur les lois du pays à caractère économique ou social (art. 151), facultatifs sur toute autre question ; délai d'un mois (15 jours en urgence), au-delà l'avis est réputé rendu ; auto-saisine pour des études à la majorité des 2/3. Ses avis ne lient pas les autorités, mais l'absence de consultation obligatoire peut vicier la procédure d'une loi du pays devant le CE (déduction, non vérifiée sur une jurisprudence). Le contrôle juridique revient au CE, au TA et à la CTC.",
+    "points_cles": [
+      "Le CESEC est consultatif, il ne contrôle pas",
+      "Saisines obligatoires (plan, lois du pays économiques ou sociales)",
+      "Saisines facultatives, auto-saisine aux 2/3",
+      "Délai d'un mois / 15 jours, avis réputé rendu",
+      "Conséquence d'une absence de consultation obligatoire",
+      "Institution du Pays (art. 5)"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 5, 147, 151, 176"
+      }
+    ],
+    "fiche": "inst-06",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2018",
+      "epreuve": "Série de questions au titre de 2017 (épreuve du 18 avril 2018, p. 20) – question 3",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q043",
+    "theme": "institutions",
+    "sous_theme": "controle-legalite",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Dans quel délai le haut-commissaire peut-il déférer au tribunal administratif un acte du Pays qu'il estime illégal ?",
+    "propositions": [
+      "15 jours après sa transmission",
+      "Deux mois après sa transmission",
+      "Un mois après sa publication",
+      "Deux mois après sa publication au JORF"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Art. 172 : dans les 2 mois suivant sa transmission. Le délai court de la transmission et non de la publication. 15 jours et 1 mois sont les délais de saisine du CE contre une loi du pays (art. 176).",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 172, 176"
+      }
+    ],
+    "fiche": "inst-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q044",
+    "theme": "institutions",
+    "sous_theme": "controle-legalite",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : le haut-commissaire peut annuler lui-même une délibération de l'assemblée qu'il estime illégale.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Le contrôle de légalité est juridictionnel et a posteriori : le haut-commissaire défère l'acte au tribunal administratif (art. 172), ou au Conseil d'État pour une loi du pays (art. 176), et peut demander une suspension. Seul le juge annule. Il n'existe pas de tutelle.",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 172, 176"
+      }
+    ],
+    "fiche": "inst-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q045",
+    "theme": "institutions",
+    "sous_theme": "deferes",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Qu'est-ce que le déféré provoqué (art. 173) ?",
+    "propositions": [
+      "La demande d'une personne lésée au haut-commissaire pour qu'il défère un acte au juge",
+      "La substitution du haut-commissaire aux autorités du Pays défaillantes",
+      "La demande d'avis du Président de la PF au Conseil d'État",
+      "La demande de nouvelle lecture d'une loi du pays par le haut-commissaire"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Art. 173 : toute personne lésée par un acte peut demander au haut-commissaire, dans les 2 mois, de le déférer au juge, sans préjudice de son propre recours direct. Le pouvoir de substitution relève de l'art. 166 ; la demande d'avis au CE est celle de l'art. 175 ; la nouvelle lecture d'une loi du pays relève de l'art. 143.",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 143, 166, 173, 175"
+      }
+    ],
+    "fiche": "inst-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q046",
+    "theme": "institutions",
+    "sous_theme": "controle-budgetaire",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "situation",
+    "enonce": "Dans le cadre du vote du budget, que se passe-t-il si : • Le budget n'a pas été voté par l'assemblée de la Polynésie française le 31 mars ; • Si une dépense obligatoire a été omise ou si le crédit correspondant à cette dépense a été insuffisamment doté au budget de la Polynésie française",
+    "explication": "Réponse attendue : 1) Si aucun budget n'est exécutoire au 1er janvier, le Président peut engager les dépenses de fonctionnement dans la limite du budget de l'année précédente. Si le budget n'est ni adopté ni rejeté au 31 mars, le haut-commissaire saisit la CTC, qui formule des propositions dans le mois ; il règle ensuite lui-même le budget (art. 185-1). Le rejet du budget relève quant à lui de l'art. 156-1. 2) Pour une dépense obligatoire omise ou insuffisamment dotée, l'art. 185-4 organise l'intervention de la CTC ; le détail de la procédure est à lire dans l'article. Rappels : budget voté en équilibre réel (art. 144, contrôle art. 185-3), projet déposé au plus tard le 15 novembre.",
+    "points_cles": [
+      "Dépenses de fonctionnement dans la limite de l'année précédente",
+      "Budget non voté au 31 mars : saisine de la CTC par le HC, propositions sous un mois, règlement par le HC (art. 185-1)",
+      "Distinguer budget non voté (185-1) et budget rejeté (156-1)",
+      "Dépense obligatoire : intervention de la CTC (art. 185-4)",
+      "Équilibre réel (art. 144, 185-3)"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 144, 156-1, 185-1, 185-3, 185-4"
+      }
+    ],
+    "fiche": "inst-07",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2012",
+      "epreuve": "Série de questions au titre de 2009 (épreuve du 15 mai 2012, p. 9-10) – question 3",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q047",
+    "theme": "institutions",
+    "sous_theme": "controle-legalite",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Le directeur de l'ISPF signe un arrêté de licenciement d'un agent et un marché informatique dépassant les seuils des procédures formalisées. Ces actes sont-ils soumis au contrôle de légalité, et devant quel juge l'agent peut-il agir ?",
+    "explication": "Le contrôle de légalité s'étend aux établissements publics de la PF (art. 173-1) : les actes réglementaires, les délibérations du conseil d'administration, les nominations et licenciements et les marchés au-dessus des seuils sont transmis au haut-commissaire par le directeur ; ils ne sont exécutoires qu'après transmission (logique de l'art. 171). Le haut-commissaire peut les déférer au TA dans les 2 mois (art. 172) ; l'agent peut demander un déféré (art. 173) ou saisir directement le tribunal administratif de la Polynésie française.",
+    "points_cles": [
+      "Extension aux établissements publics (art. 173-1)",
+      "Transmission, caractère exécutoire (art. 171)",
+      "Déféré du HC sous 2 mois (art. 172)",
+      "Déféré provoqué (art. 173) et recours direct de l'agent",
+      "Juge : TA de la Polynésie française"
+    ],
+    "relances": [
+      "Que se passe-t-il si l'acte n'est pas transmis ?",
+      "Quelle différence entre REP et plein contentieux ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 171, 172, 173, 173-1"
+      },
+      {
+        "titre": "Loi n° 2004-193 du 27 février 2004 complétant le statut d'autonomie de la Polynésie française – version consolidée au 09/07/2019 (LexPol)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=183864",
+        "precision": "art. 16 (TA de la Polynésie française)"
+      }
+    ],
+    "fiche": "inst-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q048",
+    "theme": "institutions",
+    "sous_theme": "haut-commissaire",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "« Comment l'État contrôle-t-il les actes du Pays ? Peut-on parler de tutelle ? »",
+    "explication": "Réponse attendue : le haut-commissaire, dépositaire des pouvoirs de la République, est chargé du contrôle administratif (art. 3 LO ; art. 72 C). Outils : transmission obligatoire des actes de l'art. 171-II ; déféré au TA sous 2 mois avec suspension en cas de doute sérieux, sous 48 h en cas d'atteinte à une liberté (art. 172) ; déféré provoqué (art. 173) ; saisine du CE contre les lois du pays (art. 176) ; nouvelle lecture (art. 143) ; contrôle budgétaire avec la CTC (art. 185-1 s.) ; pouvoir de substitution exceptionnel, après mise en demeure, en cas d'urgence (art. 166). Ce n'est pas une tutelle : le HC ne peut ni annuler ni réformer, seul le juge le peut ; le modèle est celui des lois de décentralisation de 1982.",
+    "points_cles": [
+      "Rôle du haut-commissaire (art. 3)",
+      "Transmission et déféré (art. 171-172), suspension",
+      "Déféré provoqué (art. 173)",
+      "Lois du pays : saisine du CE (art. 176)",
+      "Contrôle budgétaire avec la CTC",
+      "Substitution exceptionnelle (art. 166)",
+      "Contrôle juridictionnel, pas de tutelle"
+    ],
+    "relances": [
+      "Le haut-commissaire peut-il promulguer une loi du pays ?",
+      "Qu'est-ce que la CTC et qui la saisit ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 3, 143, 166, 171, 172, 173, 176, 185-1"
+      },
+      {
+        "titre": "Constitution du 4 octobre 1958 – texte intégral en vigueur (art. 72 à 75-1)",
+        "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+        "precision": "art. 72"
+      }
+    ],
+    "fiche": "inst-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q049",
+    "theme": "institutions",
+    "sous_theme": "fip",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle part minimale des impôts, droits et taxes du budget général de la PF alimente le fonds intercommunal de péréquation (FIP) ?",
+    "propositions": [
+      "10 %",
+      "2/15",
+      "25 %",
+      "15 %"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Art. 52 : au moins 15 %, la quote-part étant fixée par décret après consultation de l'APF et du conseil des ministres. Les 2/15 correspondent à la contribution de l'État au FIP, calculée sur la quote-part versée par la PF en 1993 (loi 2004-193, art. 9).",
+    "erreurs_frequentes": [
+      "Confondre la quote-part du Pays (15 %) et la contribution de l'État (2/15)."
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 52"
+      },
+      {
+        "titre": "Loi n° 2004-193 du 27 février 2004 complétant le statut d'autonomie de la Polynésie française – version consolidée au 09/07/2019 (LexPol)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=183864",
+        "precision": "art. 9"
+      }
+    ],
+    "fiche": "inst-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q050",
+    "theme": "institutions",
+    "sous_theme": "finances-etat",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : la dotation globale d'autonomie (DGA) versée par l'État est affectée au cofinancement à parité de projets d'investissement.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La DGA (environ 90 M€ par an, 90,6 M€ en 2023) est libre d'emploi ; elle a été transformée en prélèvement sur recettes de l'État en 2019. C'est le contrat de développement et de transformation (CDT 2024-2027) qui finance des projets selon un principe de cofinancement à parité État/Pays.",
+    "sources": [
+      {
+        "titre": "Rapport d'information n° 17 (2024-2025) « 22 propositions pour conforter l'autonomie et la proximité de l'action publique en Polynésie française »",
+        "url": "https://www.senat.fr/rap/r24-017/r24-0175.html",
+        "precision": "partie finances (DGA, CDT)"
+      }
+    ],
+    "fiche": "inst-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q051",
+    "theme": "institutions",
+    "sous_theme": "action-exterieure",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Depuis quand la Polynésie française est-elle membre de plein droit du Forum des îles du Pacifique ?",
+    "propositions": [
+      "2004",
+      "2013",
+      "2016",
+      "2019"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Au sommet de Pohnpei, en septembre 2016, la PF et la Nouvelle-Calédonie ont été admises comme membres de plein droit, par décision unanime des 16 États membres. 2004 est l'année du statut, 2013 celle de la résolution de l'ONU sur l'autodétermination, 2019 celle de la LO « Pays d'outre-mer ».",
+    "sources": [
+      {
+        "titre": "French territories granted full Forum membership",
+        "url": "https://www.rnz.co.nz/international/pacific-news/313063/french-territories-granted-full-forum-membership",
+        "precision": "article du 11/09/2016"
+      }
+    ],
+    "fiche": "inst-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q052",
+    "theme": "institutions",
+    "sous_theme": "communes",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Comment s'organisent les rapports entre la Polynésie française et les communes ?",
+    "explication": "Réponse attendue : les communes sont des collectivités territoriales de la République qui s'administrent librement (art. 6). La PF ne peut exercer aucune tutelle sur elles ; la subsidiarité joue entre elles (art. 13). Les règles d'organisation des communes relèvent de l'État (art. 14-10°, CGCT applicable en PF, modernisé par l'ordonnance n° 2026-438), tandis que la PF fixe les règles matérielles dans ses domaines. Compétences communales : art. 43-I et 43-II (intervention sans loi du pays préalable depuis la LO 2026-6). Financement : FIP alimenté par au moins 15 % de la fiscalité du Pays, géré par un comité des finances locales coprésidé par le HC et le Président (art. 52) ; impôts communaux institués par la PF (art. 53) ; concours financier par loi du pays (art. 54). Coopération : conventions de maîtrise d'ouvrage (art. 55), syndicats mixtes (art. 55-1), délégation aux maires (art. 48), électricité (art. 45).",
+    "points_cles": [
+      "Libre administration, pas de tutelle (art. 6, 13)",
+      "Règles d'organisation : État (art. 14-10°)",
+      "Compétences art. 43-I et II, LO 2026-6",
+      "FIP et comité des finances locales (art. 52)",
+      "Fiscalité communale (art. 53) et concours (art. 54)",
+      "Outils de coopération (art. 48, 55, 55-1)"
+    ],
+    "relances": [
+      "Qui préside le comité des finances locales ?",
+      "Comment s'articule la compétence énergie entre PF et communes ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 6, 13, 14-10°, 43, 45, 48, 52-55-1"
+      },
+      {
+        "titre": "Sénat – tableau historique de la proposition de loi organique tendant à modifier le II de l'article 43 de la LO 2004-192 (devenue LO n° 2026-6 du 7 janvier 2026)",
+        "url": "https://www.senat.fr/tableau-historique/ppl24-223.html",
+        "precision": "LO 2026-6"
+      },
+      {
+        "titre": "Le droit local polynésien cesse enfin d'être aux antipodes du droit français… quoique (ordonnance n° 2026-438 du 3 juin 2026)",
+        "url": "https://blog.landot-avocats.net/2026/06/04/le-droit-local-polynesien-cesse-enfin-detre-aux-antipodes-du-droit-francais-quoique/amp/",
+        "precision": "ordonnance n° 2026-438"
+      }
+    ],
+    "fiche": "inst-08",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2016",
+      "epreuve": "Série de questions au titre de 2015 (épreuve du 11 mai 2016, p. 18) – question 4",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q053",
+    "theme": "institutions",
+    "sous_theme": "cdt",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "ouverte",
+    "enonce": "Qu'est-ce que le Contrat de Développement et de Transformation pour la Polynésie française ?",
+    "explication": "Réponse attendue : contrat pluriannuel État-Pays de financement de projets, selon un principe de cofinancement à parité. Le CDT 2021-2023 a donné lieu à 83 M€ versés par l'État (programme 123). Le CDT 2024-2027, signé le 10 juin 2024, engage l'État à hauteur de 89,35 M€ sur le programme 123 et de 99,46 M€ tous programmes. Cadre statutaire : concours de l'État par conventions (art. 169), conventions-cadres pluriannuelles soumises à l'approbation préalable de l'APF (art. 170-1), signature par le haut-commissaire et le Président de la PF (art. 168). À distinguer de la DGA, dotation libre d'emploi d'environ 90 M€ par an.",
+    "points_cles": [
+      "Contrat pluriannuel État-Pays, cofinancement à parité",
+      "CDT 2024-2027 signé le 10/06/2024 : 89,35 M€ (P123), 99,46 M€ tous programmes",
+      "Précédent : CDT 2021-2023, 83 M€",
+      "Base statutaire : art. 169, 170-1, 168",
+      "Distinction avec la DGA libre d'emploi"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport d'information n° 17 (2024-2025) « 22 propositions pour conforter l'autonomie et la proximité de l'action publique en Polynésie française »",
+        "url": "https://www.senat.fr/rap/r24-017/r24-0175.html",
+        "precision": "partie finances (CDT, DGA)"
+      },
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 168, 169, 170-1"
+      }
+    ],
+    "fiche": "inst-08",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2024",
+      "epreuve": "Série de questions au titre de 2023 (épreuve du 6 août 2024, p. 1-2) – question 5",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q054",
+    "theme": "institutions",
+    "sous_theme": "decolonisation",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "« Que signifie l'inscription de la Polynésie française sur la liste des territoires non autonomes de l'ONU ? Quelles conséquences en droit interne ? »",
+    "explication": "Réponse attendue : par la résolution A/RES/67/265 « Autodétermination de la Polynésie française » (67e session, 2013), l'Assemblée générale des Nations unies affirme le droit inaliénable du peuple de la PF à l'autodétermination, reconnaît la PF comme territoire non autonome, la France étant puissance administrante soumise à l'obligation d'information de l'art. 73 e de la Charte, et saisit le Comité spécial de la décolonisation. Elle émane de l'Assemblée générale, pas du Conseil de sécurité. En droit interne, le statut reste fixé par l'art. 74 C et la LO 2004-192 : la PF demeure une COM autonome au sein de la République. Enjeu politique entre indépendantistes et autonomistes : rester factuel et neutre. La date précise et les modalités d'adoption sont à vérifier (DIVERGENCES).",
+    "points_cles": [
+      "Résolution AGNU 67/265",
+      "Droit à l'autodétermination, territoire non autonome",
+      "France puissance administrante, art. 73 e de la Charte",
+      "Saisine du Comité spécial de la décolonisation",
+      "Pas d'effet direct sur le statut interne (art. 74 C, LO 2004-192)",
+      "Neutralité de l'agent public"
+    ],
+    "relances": [
+      "La PF est-elle membre de l'ONU ?",
+      "Quelles organisations régionales la PF a-t-elle rejointes ?"
+    ],
+    "sources": [
+      {
+        "titre": "Résolution A/RES/67/265 « Autodétermination de la Polynésie française »",
+        "url": "https://mandates.un.org/mandate/A/RES/67/265?subject=French+Polynesia",
+        "precision": "A/RES/67/265"
+      },
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 1er"
+      }
+    ],
+    "fiche": "inst-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q055",
+    "theme": "institutions",
+    "sous_theme": "executif-actuel",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Qui est Président de la Polynésie française au 30 novembre 2026, et comment a-t-il été désigné ?",
+    "propositions": [
+      "Moetai Brotherson, élu par l'assemblée le 12 mai 2023",
+      "Antony Géros, élu par l'assemblée en 2023",
+      "Édouard Fritch, réélu au suffrage universel direct en 2023",
+      "Moetai Brotherson, élu au suffrage universel direct en avril 2023"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Moetai Brotherson a été élu par l'assemblée de la PF le 12 mai 2023, avec 38 voix contre 16 à Édouard Fritch et 3 à Nicole Sanquer, lors d'une séance présidée par Antony Géros, président de l'assemblée. Le Président est élu par l'assemblée, non au suffrage universel direct (art. 69).",
+    "sources": [
+      {
+        "titre": "M. Moetai BROTHERSON élu Président de la Polynésie française (12 mai 2023)",
+        "url": "https://www.assemblee.pf/actualite/article/m--moetai-brotherson-elu-president-de-la-polynesie-francaise/9619",
+        "precision": "communiqué du 12/05/2023"
+      },
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 69"
+      }
+    ],
+    "fiche": "inst-09",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q056",
+    "theme": "institutions",
+    "sous_theme": "responsables-actuels",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelles associations entre une personne et sa fonction sont exactes au 30 novembre 2026 ? (plusieurs réponses)",
+    "propositions": [
+      "Antony Géros – président de l'assemblée de la PF",
+      "Maiana Bambridge – vice-présidente du gouvernement",
+      "Tematai Le Gayic – président de l'assemblée de la PF",
+      "Alexandre Rochatte – haut-commissaire de la République"
+    ],
+    "reponses": [
+      0,
+      3
+    ],
+    "explication": "Antony Géros préside l'assemblée de la PF (S6) ; Alexandre Rochatte est haut-commissaire depuis le 1er septembre 2025 (S8). Maiana Bambridge est présidente du CESEC (S10), non vice-présidente du gouvernement ; la vice-présidente est Minarii Chantal Galenon Taupua (S9). Tematai Le Gayic préside le groupe A fano tià, pas l'assemblée (S6).",
+    "sources": [
+      {
+        "titre": "Assemblée de la Polynésie française – Groupes politiques (répartition des sièges) ; page Le président de l'assemblée",
+        "url": "https://www.assemblee.pf/representants/groupes-politiques",
+        "precision": "pages groupes politiques et président"
+      },
+      {
+        "titre": "Le Haut-commissaire de la République en Polynésie française – Alexandre Rochatte (biographie, liste des hauts-commissaires)",
+        "url": "https://www.polynesie-francaise.pref.gouv.fr/Services-de-l-Etat/Le-Haut-Commissariat/L-equipe-prefectorale/Le-Haut-commissaire-de-la-Republique",
+        "precision": "biographie"
+      },
+      {
+        "titre": "Le gouvernement de la Polynésie française – Les ministres",
+        "url": "https://gouvernement.pf/fr/p/le-gouvernement",
+        "precision": "liste des ministres"
+      },
+      {
+        "titre": "CESEC de la Polynésie française – page d'accueil (actualités nov. 2026)",
+        "url": "https://www.cesec.pf/",
+        "precision": "actualité du 16/11/2026"
+      }
+    ],
+    "fiche": "inst-09",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q057",
+    "theme": "institutions",
+    "sous_theme": "situation-politique",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "« Comment un gouvernement devenu minoritaire à l'assemblée peut-il continuer à gouverner en Polynésie française ? Illustrez avec l'actualité de 2026. »",
+    "explication": "Réponse attendue : depuis la scission du groupe Tavini en avril 2026 (création du groupe A fano tià), aucun groupe ne dispose de la majorité absolue et l'exécutif de M. Brotherson est minoritaire. Il survit grâce aux règles du statut : un renversement suppose une motion de défiance constructive aux 3/5 (35 voix) avec un successeur (art. 156), qu'aucune coalition n'a constituée. En matière budgétaire, après les rejets du collectif n° 2 (26 juin et 10 juillet 2026), le Président a engagé sa responsabilité (art. 156-1) ; aucune motion de renvoi n'ayant été déposée, le texte a été réputé adopté. Le Conseil d'État a rejeté le 13 novembre 2026 les requêtes du président de l'assemblée contre cette procédure. Le budget primitif 2027 (183 Mds F CFP) est en discussion sans majorité assurée. Issues possibles : motion (art. 156, 156-1), renouvellement anticipé (art. 157-1), dissolution (art. 157), élections normales en 2028.",
+    "points_cles": [
+      "Exécutif minoritaire depuis la scission d'avril 2026",
+      "Motion constructive aux 3/5 (art. 156)",
+      "Art. 156-1 appliqué au collectif budgétaire de juillet 2026",
+      "Validation par le Conseil d'État le 13/11/2026",
+      "Budget 2027 en discussion",
+      "Issues : art. 157-1, 157, échéance 2028",
+      "Neutralité politique"
+    ],
+    "relances": [
+      "Le « 49.3 polynésien » est-il démocratique ?",
+      "Qui peut dissoudre l'assemblée ?",
+      "Quel a été le rôle du haut-commissaire dans ce conflit ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 156, 156-1, 157, 157-1"
+      },
+      {
+        "titre": "Responsabilité du gouvernement engagée : les élus ont « jusqu'au vendredi 17 juillet » pour déposer une motion de renvoi",
+        "url": "https://la1ere.franceinfo.fr/polynesie/responsabilite-du-gouvernement-engage-les-elus-ont-cinq-jours-pour-deposer-une-motion-de-renvoi-1719691.html",
+        "precision": "article du 14/07/2026"
+      },
+      {
+        "titre": "Collectif budgétaire n°2 : le Conseil d'État rejette les requêtes d'Antony Géros",
+        "url": "https://www.tntvnews.pf/polynesie/justice/collectif-budgetaire-n2-le-conseil-detat-rejette-les-requetes-dantony-geros/",
+        "precision": "article du 18/11/2026"
+      },
+      {
+        "titre": "Budget 2027 : 183 milliards à répartir, une majorité à trouver",
+        "url": "https://www.tntvnews.pf/polynesie/economie/budget-2027-183-milliards-a-repartir-une-majorite-a-trouver/",
+        "precision": "article du 16/11/2026"
+      },
+      {
+        "titre": "Assemblée de la Polynésie : séance administrative le 9 avril, nouveau paysage politique",
+        "url": "https://la1ere.franceinfo.fr/polynesie/assemblee-de-la-polynesie-seance-administrative-le-9-avril-nouveau-paysage-politique-1689878.html",
+        "precision": "article du 08/04/2026"
+      }
+    ],
+    "fiche": "inst-09",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q058",
+    "theme": "institutions",
+    "sous_theme": "hierarchie-normes",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Quel ordre décroissant de la hiérarchie des normes applicable en PF est exact ?",
+    "propositions": [
+      "Constitution > loi organique > lois du pays > engagements internationaux > délibérations > arrêtés en conseil des ministres",
+      "Constitution > engagements internationaux > loi organique > lois du pays > délibérations > arrêtés en conseil des ministres",
+      "Constitution > lois du pays > loi organique > engagements internationaux > arrêtés en conseil des ministres > délibérations",
+      "Constitution > loi organique > délibérations > lois du pays > arrêtés en conseil des ministres > engagements internationaux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Ordre retenu : Constitution, engagements internationaux (art. 55 C), loi organique statutaire, puis dans les matières du Pays les lois du pays (contrôlées par le CE au regard de la Constitution, des LO, des engagements internationaux et des PGD, art. 176), les délibérations de l'APF (qui doivent respecter les lois du pays), les arrêtés en conseil des ministres, puis les arrêtés du Président et des ministres.",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 89, 140, 172, 176"
+      },
+      {
+        "titre": "Constitution du 4 octobre 1958 – texte intégral en vigueur (art. 72 à 75-1)",
+        "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+        "precision": "art. 74"
+      }
+    ],
+    "fiche": "dp-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q059",
+    "theme": "institutions",
+    "sous_theme": "hierarchie-normes",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Situez la loi du pays dans la hiérarchie des normes et précisez ses rapports avec la loi de l'État.",
+    "explication": "Réponse attendue : la loi du pays est soumise à la Constitution, aux engagements internationaux, aux lois organiques et aux PGD (art. 176) ; elle s'impose aux délibérations et arrêtés. Avec la loi de l'État, le rapport n'est pas hiérarchique mais de répartition des compétences : la loi du pays n'est pas contrôlée au regard des lois ordinaires. Arbitrages : une loi de l'État postérieure à 2004 empiétant sur les compétences du Pays peut être modifiée par l'APF après constat du Conseil constitutionnel (art. 12, art. 74 al. 3 C) ; les textes de l'État antérieurs dans des matières devenues locales peuvent être modifiés par la PF (art. 11) ; le CE est consulté sur la répartition des compétences (art. 174-175) et constate un éventuel déclassement (art. 180). Soumission aux PGD : indice de sa nature administrative.",
+    "points_cles": [
+      "Normes supérieures : Constitution, engagements internationaux, LO, PGD (art. 176)",
+      "Supériorité sur délibérations et arrêtés",
+      "Rapport de compétence, non de hiérarchie, avec la loi de l'État",
+      "Art. 12 (constat du CC) et art. 11",
+      "Rôle du CE (art. 174-175, 180)"
+    ],
+    "relances": [
+      "Qui peut écarter une loi du pays déjà promulguée ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 11, 12, 174, 175, 176, 180"
+      },
+      {
+        "titre": "Constitution du 4 octobre 1958 – texte intégral en vigueur (art. 72 à 75-1)",
+        "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+        "precision": "art. 74 al. 3"
+      }
+    ],
+    "fiche": "dp-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q060",
+    "theme": "institutions",
+    "sous_theme": "specialite-legislative",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Parmi ces dispositions de l'État, lesquelles s'appliquent de plein droit en PF, sans mention expresse (art. 7 LO) ? (plusieurs réponses)",
+    "propositions": [
+      "Les dispositions relatives aux attributions de la CNIL",
+      "Les dispositions relatives à la procédure administrative contentieuse",
+      "Le code du travail national",
+      "Les dispositions fiscales de la loi de finances de l'État"
+    ],
+    "reponses": [
+      0,
+      1
+    ],
+    "explication": "L'art. 7 al. 2 rend applicables de plein droit, notamment, les dispositions relatives aux attributions de la CNIL (1°) et à la procédure administrative contentieuse (6°). Le droit du travail et la fiscalité relèvent de la compétence de la PF : un texte national dans ces matières est sans objet en PF.",
+    "erreurs_frequentes": [
+      "Croire que la spécialité législative rend le droit de l'État applicable dans les matières du Pays."
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 7 al. 2, art. 13"
+      }
+    ],
+    "fiche": "dp-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q061",
+    "theme": "institutions",
+    "sous_theme": "specialite-legislative",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Dans le cadre de l'organisation des institutions publiques de la Polynésie française, en quoi consiste le principe de spécialité législative ?",
+    "explication": "Réponse attendue : dans les matières de l'État, une loi ou un règlement ne s'applique en PF que s'il comporte une mention expresse (art. 7 al. 1 LO ; art. 74 C). Exceptions de plein droit (art. 7 al. 2) : pouvoirs publics constitutionnels et juridictions nationales, CNIL, défense, domaine de l'État, nationalité et état des personnes, agents de l'État, procédure administrative contentieuse, droits des citoyens face aux administrations de l'État et des communes, lutte anti-blanchiment ; ainsi que les lois de ratification et les textes destinés à régir l'ensemble du territoire (al. 3). Publication pour information au JOPF (art. 8). Consultation de l'APF sur les textes comportant des dispositions particulières à la PF (art. 9) et du gouvernement de la PF sur les décrets (art. 10). Extension par ordonnance (art. 74-1 C). Dans les matières du Pays, le droit de l'État est sans objet. Contraste avec l'identité législative des DROM (art. 73).",
+    "points_cles": [
+      "Mention expresse (art. 7 al. 1)",
+      "Exceptions de plein droit (art. 7 al. 2 et 3)",
+      "Publication pour information au JOPF (art. 8)",
+      "Consultations (art. 9-10)",
+      "Ordonnances de l'art. 74-1",
+      "Opposition avec l'identité législative (art. 73)"
+    ],
+    "relances": [
+      "Qu'est-ce que la « cristallisation » d'un texte étendu ?",
+      "Le code du travail national s'applique-t-il en PF ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 7, 8, 9, 10"
+      },
+      {
+        "titre": "Constitution du 4 octobre 1958 – texte intégral en vigueur (art. 72 à 75-1)",
+        "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+        "precision": "art. 73, 74, 74-1"
+      }
+    ],
+    "fiche": "dp-02",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) – FPPF",
+      "annee": "2019",
+      "epreuve": "Série de questions au titre de 2018 (épreuve du 25 avril 2019, p. 21) – question 1",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q062",
+    "theme": "institutions",
+    "sous_theme": "applicabilite-des-lois",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Votre chef de service vous transmet un article de loi nationale récente modifiant les règles d'un domaine qui touche votre application. Quelle méthode suivez-vous pour savoir s'il s'applique en Polynésie française ?",
+    "explication": "Méthode : 1) identifier la matière : relève-t-elle de l'État (art. 14) ? Si elle relève de la PF (art. 13), le texte national est inapplicable : chercher la loi du pays ou la délibération (LexPol). 2) Si elle relève de l'État : le texte comporte-t-il une mention expresse d'applicabilité en PF, ou entre-t-il dans une exception de plein droit (art. 7 al. 2-3) ? 3) Dans quelle rédaction ? La disposition étendue s'applique dans la version visée (« cristallisation ») ; les modifications ultérieures doivent être étendues à leur tour. 4) Vérifier l'entrée en vigueur et la publication pour information au JOPF (art. 8).",
+    "points_cles": [
+      "Qualifier la matière (art. 13/14)",
+      "Mention expresse ou exception de plein droit (art. 7)",
+      "Version applicable : cristallisation",
+      "Entrée en vigueur et publication au JOPF (art. 8)",
+      "Sources : LexPol pour le Pays, Légifrance pour l'État"
+    ],
+    "relances": [
+      "Et si c'est un texte sur la protection des données ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 7, 8, 13, 14"
+      }
+    ],
+    "fiche": "dp-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q063",
+    "theme": "institutions",
+    "sous_theme": "recours",
+    "difficulte": "facile",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : le recours pour excès de pouvoir permet d'obtenir une indemnisation du préjudice causé par un acte illégal.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Le REP est un recours objectif tendant uniquement à l'annulation de l'acte. L'indemnisation relève du plein contentieux. En PF, le REP contre les actes du Pays est porté devant le tribunal administratif de la Polynésie française, dans le délai de 2 mois du CJA, applicable de plein droit (art. 7-6° LO).",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 7-6°"
+      },
+      {
+        "titre": "Loi n° 2004-193 du 27 février 2004 complétant le statut d'autonomie de la Polynésie française – version consolidée au 09/07/2019 (LexPol)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=183864",
+        "precision": "art. 16"
+      }
+    ],
+    "fiche": "dp-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q064",
+    "theme": "institutions",
+    "sous_theme": "recours",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Une association estime illégale une délibération de l'assemblée de la PF publiée il y a trois semaines. Quelles voies de droit s'offrent à elle ?",
+    "explication": "Réponse attendue : la délibération est un acte administratif (hors lois du pays), transmise au haut-commissaire (art. 171-II). L'association peut : former un REP devant le TA de la Polynésie française dans les 2 mois, si elle justifie d'un intérêt à agir ; l'assortir d'un référé-suspension ; demander au haut-commissaire de déférer l'acte (déféré provoqué, art. 173), le HC disposant de 2 mois après transmission (art. 172). Moyens possibles : incompétence (matière de l'État, art. 14, ou du conseil des ministres), vice de procédure, illégalité interne ; nullité d'un acte pris hors session ou hors du lieu des séances (art. 146). Si le moyen porte sur la répartition des compétences, le TA renvoie pour avis au CE (art. 174). Ce régime ne vaut pas pour une loi du pays, contestée devant le CE (art. 176).",
+    "points_cles": [
+      "Nature : acte administratif, TA compétent",
+      "REP sous 2 mois, intérêt à agir",
+      "Référé-suspension",
+      "Déféré provoqué (art. 173)",
+      "Moyens, dont art. 146",
+      "Renvoi pour avis au CE (art. 174)",
+      "Distinction avec la loi du pays"
+    ],
+    "relances": [
+      "Et s'il s'agissait d'une loi du pays ?"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 146, 171, 172, 173, 174, 176"
+      },
+      {
+        "titre": "Loi n° 2004-193 du 27 février 2004 complétant le statut d'autonomie de la Polynésie française – version consolidée au 09/07/2019 (LexPol)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=183864",
+        "precision": "art. 16"
+      }
+    ],
+    "fiche": "dp-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q065",
+    "theme": "institutions",
+    "sous_theme": "actes-administratifs",
+    "difficulte": "facile",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Distinguez acte réglementaire et acte individuel, avec un exemple tiré de l'administration de la Polynésie française, et précisez quand chacun devient exécutoire.",
+    "explication": "Réponse attendue : l'acte réglementaire a une portée générale et impersonnelle (ex. : arrêté en conseil des ministres fixant les modalités d'un concours d'accès aux emplois publics, matière de l'art. 90) ; l'acte individuel désigne nominativement son destinataire (ex. : arrêté nommant un lauréat ou licenciant un agent). Les actes du Pays sont exécutoires dès leur publication (réglementaires) ou notification (individuels) et, pour ceux de la liste de l'art. 171-II (actes réglementaires, nominations, licenciements…), dès leur transmission au haut-commissaire. Les actes de droit privé ne relèvent pas de ce régime (art. 171-IV).",
+    "points_cles": [
+      "Définitions réglementaire / individuel",
+      "Exemples PF pertinents",
+      "Publication vs notification",
+      "Transmission au HC pour les actes de l'art. 171-II",
+      "Exclusion des actes de droit privé"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "art. 90, 171"
+      }
+    ],
+    "fiche": "dp-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q066",
+    "theme": "institutions",
+    "sous_theme": "lois-organiques",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle loi organique a fixé la prime majoritaire de 19 sièges, la limitation à deux mandats successifs du Président et la motion de défiance aux 3/5 ?",
+    "propositions": [
+      "LO n° 2019-706 du 5 juillet 2019",
+      "LO n° 2007-1719 du 7 décembre 2007",
+      "LO n° 2026-6 du 7 janvier 2026",
+      "LO n° 2011-918 du 1er août 2011"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "C'est la LO n° 2011-918 du 1er août 2011 relative au fonctionnement des institutions (art. 73, 74, 104, 105, 156, 156-1, 180-1 s.). La LO 2019-706 a introduit « Pays d'outre-mer » et refondu le CESEC ; la LO 2026-6 a réécrit l'art. 43-II ; la LO 2007-1719 a notamment modifié l'élection du Président et la commission permanente.",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "liste des lois organiques modificatives ; art. 105, 156 (rédaction LO 2011-918)"
+      }
+    ],
+    "fiche": "ref-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "inst-q067",
+    "theme": "institutions",
+    "sous_theme": "statuts-successifs",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "ouverte",
+    "enonce": "Citez les grandes étapes statutaires de la Polynésie française et indiquez où trouver le droit applicable.",
+    "explication": "Réponse attendue : ordonnance n° 58-1337 du 23/12/1958 ; loi n° 77-772 du 12/07/1977 (autonomie de gestion) ; loi n° 84-820 du 06/09/1984 (autonomie interne) ; LO n° 96-312 du 12/04/1996 ; LO n° 2004-192 et loi n° 2004-193 du 27/02/2004 (statut en vigueur). Réformes majeures : 2007 (LO 2007-1719), 2011 (LO 2011-918, stabilité des institutions), 2019 (LO 2019-706, « Pays d'outre-mer »), 2026 (LO 2026-6, communes) ; 15 LO modificatives au total. Sources : LexPol (SGG de la PF) pour le JOPF, les textes consolidés et le droit du Pays ; Légifrance pour le droit de l'État et ses mentions d'applicabilité.",
+    "points_cles": [
+      "1958, 1977, 1984, 1996, 2004",
+      "Réformes 2007, 2011, 2019, 2026",
+      "Statut à deux étages : LO 2004-192 + loi 2004-193",
+      "LexPol / JOPF pour le Pays, Légifrance / JORF pour l'État"
+    ],
+    "erreurs_frequentes": [
+      "Citer la LO 96-312 comme statut en vigueur."
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – version consolidée en vigueur au 11/02/2026 (PDF LexPol, 73 p.)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=184276",
+        "precision": "liste des textes abrogés et des LO modificatives"
+      },
+      {
+        "titre": "Loi n° 2004-193 du 27 février 2004 complétant le statut d'autonomie de la Polynésie française – version consolidée au 09/07/2019 (LexPol)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=183864",
+        "precision": "loi 2004-193"
+      }
+    ],
+    "fiche": "ref-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  }
+]

@@ -1,0 +1,2408 @@
+[
+  {
+    "id": "ent-q001",
+    "theme": "entretien",
+    "sous_theme": "format-epreuves",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Concours d'ingénieur de la FPPF, session 2026 : quelles sont la durée et le coefficient de l'entretien avec le jury ?",
+    "propositions": [
+      "30 minutes, précédées de 30 minutes de préparation, coefficient 5",
+      "20 minutes, coefficient 2",
+      "30 minutes, coefficient 5",
+      "80 minutes dont 40 de préparation, coefficient 5"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "L'annexe 1 de l'arrêté n° 9717 MFT/DTI du 6 novembre 2026 fixe l'entretien avec le jury à 30 minutes, coefficient 5. La préparation de 30 minutes existait en 2023 (arrêté 167 MEA/DGRH), elle n'est plus prévue en 2026. 80 min dont 40 de préparation, c'est l'interrogation technique. 20 minutes et coefficient 2, c'est l'épreuve facultative de langue.",
+    "sources": [
+      {
+        "titre": "Arrêté n° 9717 MFT/DTI du 6 novembre 2026 portant date d'ouverture et organisation matérielle d'un concours externe et interne du cadre d'emplois des ingénieurs… au titre de l'année 2026 (+ annexes 1 et 2)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1047577&idr=83&np=1&lang=fr",
+        "precision": "annexe 1, épreuve 1"
+      },
+      {
+        "titre": "Arrêté n° 167 MEA/DGRH du 6 janvier 2023 portant ouverture et organisation matérielle d'un concours externe et interne d'ingénieurs subdivisionnaires et d'ingénieurs en chef",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/01/Arrêté-n°-167-MEA_DGRH-du-06_01_2023.pdf",
+        "precision": "annexe 1 (comparaison 2023)"
+      }
+    ],
+    "fiche": "ann-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q002",
+    "theme": "entretien",
+    "sous_theme": "format-epreuves",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Session 2026 : comment est organisée l'interrogation technique ?",
+    "propositions": [
+      "80 minutes dont 40 de préparation, coefficient 5 ; le document rédigé pendant la préparation est évalué",
+      "45 minutes dont 15 de préparation, coefficient 3",
+      "80 minutes dont 40 de préparation, coefficient 3 ; seul l'oral est noté",
+      "Note de synthèse écrite de 4 heures, coefficient 5"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Arrêté 9717 MFT/DTI, annexe 1 : 80 minutes dont 40 de préparation, coefficient 5, sur un sujet tiré au sort dans la spécialité. Le document rédigé pendant la préparation est évalué et remis au jury. « 45 min dont 15, coef. 3 » était le format de 2023. La note de synthèse de 4 h était l'épreuve d'admissibilité de 2023, supprimée en 2026.",
+    "sources": [
+      {
+        "titre": "Arrêté n° 9717 MFT/DTI du 6 novembre 2026 portant date d'ouverture et organisation matérielle d'un concours externe et interne du cadre d'emplois des ingénieurs… au titre de l'année 2026 (+ annexes 1 et 2)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1047577&idr=83&np=1&lang=fr",
+        "precision": "annexe 1, épreuve 2"
+      },
+      {
+        "titre": "Arrêté n° 167 MEA/DGRH du 6 janvier 2023 portant ouverture et organisation matérielle d'un concours externe et interne d'ingénieurs subdivisionnaires et d'ingénieurs en chef",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/01/Arrêté-n°-167-MEA_DGRH-du-06_01_2023.pdf",
+        "precision": "annexe 1 (comparaison 2023)"
+      }
+    ],
+    "fiche": "ann-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q003",
+    "theme": "entretien",
+    "sous_theme": "format-epreuves",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Le concours d'ingénieur 2026 de la FPPF comporte une épreuve écrite d'admissibilité (note de synthèse).",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Depuis la délibération n° 2026-41 APF du 24 avril 2026 (nouvelle rédaction de l'art. 4 du statut particulier), « les concours comprennent des épreuves d'admission ». La session 2026 compte seulement l'entretien, l'interrogation technique et la langue facultative. La note de synthèse de 4 h, c'était en 2023.",
+    "sources": [
+      {
+        "titre": "Délibération n° 95-230 AT du 14 décembre 1995 portant statut particulier du cadre d'emplois des ingénieurs de la FPPF (version en vigueur au 01/05/2026, PDF consolidé LexPol)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=182150",
+        "precision": "art. 4"
+      },
+      {
+        "titre": "Arrêté n° 9717 MFT/DTI du 6 novembre 2026 portant date d'ouverture et organisation matérielle d'un concours externe et interne du cadre d'emplois des ingénieurs… au titre de l'année 2026 (+ annexes 1 et 2)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1047577&idr=83&np=1&lang=fr",
+        "precision": "annexe 1"
+      }
+    ],
+    "fiche": "ann-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q004",
+    "theme": "entretien",
+    "sous_theme": "format-epreuves",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelles langues peut-on choisir pour l'épreuve facultative du concours d'ingénieur 2026 ?",
+    "propositions": [
+      "Anglais ou espagnol, et tahitien en épreuve distincte",
+      "Tahitien, anglais, espagnol ou mandarin",
+      "Tahitien uniquement",
+      "Anglais, espagnol, tahitien ou reo mā'ohi des archipels"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "L'annexe 1 de l'arrêté 9717 MFT/DTI prévoit un entretien facultatif en tahitien, anglais, espagnol ou mandarin, sur un sujet d'ordre général. Le mandarin est une nouveauté. En 2023 il y avait deux épreuves facultatives : anglais ou espagnol, et tahitien.",
+    "sources": [
+      {
+        "titre": "Arrêté n° 9717 MFT/DTI du 6 novembre 2026 portant date d'ouverture et organisation matérielle d'un concours externe et interne du cadre d'emplois des ingénieurs… au titre de l'année 2026 (+ annexes 1 et 2)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1047577&idr=83&np=1&lang=fr",
+        "precision": "annexe 1, épreuve 3"
+      },
+      {
+        "titre": "Arrêté n° 167 MEA/DGRH du 6 janvier 2023 portant ouverture et organisation matérielle d'un concours externe et interne d'ingénieurs subdivisionnaires et d'ingénieurs en chef",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/01/Arrêté-n°-167-MEA_DGRH-du-06_01_2023.pdf",
+        "precision": "annexe 1 (2023)"
+      }
+    ],
+    "fiche": "ann-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q005",
+    "theme": "entretien",
+    "sous_theme": "format-epreuves",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "À l'épreuve facultative de langue (coefficient 2), seuls les points au-dessus de la moyenne comptent.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. Selon l'arrêté 9717 MFT/DTI, seuls les points au-dessus de 10/20 sont pris en compte. Une note faible ne pénalise donc pas. Le choix de la langue est en revanche définitif dès l'inscription.",
+    "sources": [
+      {
+        "titre": "Arrêté n° 9717 MFT/DTI du 6 novembre 2026 portant date d'ouverture et organisation matérielle d'un concours externe et interne du cadre d'emplois des ingénieurs… au titre de l'année 2026 (+ annexes 1 et 2)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1047577&idr=83&np=1&lang=fr",
+        "precision": "annexe 1, épreuve 3"
+      }
+    ],
+    "fiche": "ann-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q006",
+    "theme": "entretien",
+    "sous_theme": "calendrier",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Concours d'ingénieur 2026 : quelle est la bonne combinaison (inscriptions / début des épreuves d'admission) ?",
+    "propositions": [
+      "Du 6 novembre au 6 décembre 2026 / lundi 11 janvier 2027",
+      "Du 22 avril au 22 mai 2026 / jeudi 13 avril 2027",
+      "Du 9 novembre au 11 décembre 2026 / jeudi 13 avril 2027",
+      "Du 9 novembre au 11 décembre 2026 / lundi 25 janvier 2027"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "L'arrêté 9717 MFT/DTI (JOPF n° 254 du 09/11/2026) ouvre les inscriptions du 9 novembre au 11 décembre 2026 inclus. Les épreuves d'admission commencent le lundi 25 janvier 2027. Les autres dates sont des pièges : le 6 novembre 2026 est la date de l'arrêté, le 22 avril 2026 celle de l'arrêté d'autorisation 503 CM, et le 13 avril correspond aux écrits de 2023.",
+    "sources": [
+      {
+        "titre": "Arrêté n° 9717 MFT/DTI du 6 novembre 2026 portant date d'ouverture et organisation matérielle d'un concours externe et interne du cadre d'emplois des ingénieurs… au titre de l'année 2026 (+ annexes 1 et 2)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1047577&idr=83&np=1&lang=fr",
+        "precision": "art. 1 et calendrier"
+      },
+      {
+        "titre": "Arrêté n° 503 CM du 22 avril 2026 portant autorisation d'ouverture de concours… au titre des années 2026 et 2027",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1038230&idr=0&np=1&lang=fr",
+        "precision": "date de l'arrêté"
+      }
+    ],
+    "fiche": "ann-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q007",
+    "theme": "entretien",
+    "sous_theme": "format-epreuves",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "En 2026, comme en 2023, l'entretien avec le jury commence par un sujet d'ordre général préparé pendant 30 minutes.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. En 2023, l'entretien portait « sur un sujet d'ordre général », avec une préparation de même durée (arrêté 167 MEA/DGRH). En 2026, il apprécie l'expérience professionnelle et l'aptitude à exercer dans les services, EPA et AAI de la PF. Il est suivi de questions sur la PF (institutions, société, histoire, culture, environnement). Aucune préparation n'est prévue.",
+    "sources": [
+      {
+        "titre": "Arrêté n° 9717 MFT/DTI du 6 novembre 2026 portant date d'ouverture et organisation matérielle d'un concours externe et interne du cadre d'emplois des ingénieurs… au titre de l'année 2026 (+ annexes 1 et 2)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1047577&idr=83&np=1&lang=fr",
+        "precision": "annexe 1, épreuve 1"
+      },
+      {
+        "titre": "Arrêté n° 167 MEA/DGRH du 6 janvier 2023 portant ouverture et organisation matérielle d'un concours externe et interne d'ingénieurs subdivisionnaires et d'ingénieurs en chef",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/01/Arrêté-n°-167-MEA_DGRH-du-06_01_2023.pdf",
+        "precision": "annexe 1"
+      }
+    ],
+    "fiche": "ann-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q008",
+    "theme": "entretien",
+    "sous_theme": "format-epreuves",
+    "difficulte": "difficile",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "L'arrêté d'ouverture du concours d'ingénieur 2026 fixe à 10 minutes la durée de l'exposé initial du candidat lors de l'entretien avec le jury.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. L'arrêté 9717 MFT/DTI fixe seulement la durée totale (30 min). Les « 10 minutes sans document » viennent de la note de cadrage du concours d'attaché et du rapport de jury ASE 2024. On peut s'y préparer comme hypothèse probable, mais elle reste à confirmer par la convocation.",
+    "sources": [
+      {
+        "titre": "Arrêté n° 9717 MFT/DTI du 6 novembre 2026 portant date d'ouverture et organisation matérielle d'un concours externe et interne du cadre d'emplois des ingénieurs… au titre de l'année 2026 (+ annexes 1 et 2)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1047577&idr=83&np=1&lang=fr",
+        "precision": "annexe 1, épreuve 1"
+      },
+      {
+        "titre": "Note de cadrage – concours externe et interne des attachés d'administration – épreuves d'admission",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/07/Ext-Int_Epreuves-dadmission.pdf",
+        "precision": "déroulement de l'entretien"
+      },
+      {
+        "titre": "Rapport de jury – concours des assistants socio-éducatifs 2024 (rapport n° 13910/MFT/DGRH du 17/12/2024)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/01/2024_ASE__.pdf",
+        "precision": "déroulement"
+      }
+    ],
+    "fiche": "ann-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q009",
+    "theme": "entretien",
+    "sous_theme": "inscription",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Lors de l'inscription au concours d'ingénieur 2026, que dit l'arrêté d'ouverture sur le choix de la spécialité et de la langue facultative ?",
+    "propositions": [
+      "Le candidat peut choisir deux spécialités et modifier sa langue jusqu'à la veille de l'épreuve",
+      "La spécialité est fixée par le jury après l'entretien",
+      "Le candidat choisit une seule spécialité et, s'il le souhaite, une langue ; ces choix sont définitifs",
+      "La langue facultative se choisit le jour de l'épreuve"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Annexe 1, II-A de l'arrêté 9717 MFT/DTI : le candidat choisit une seule spécialité et, s'il le souhaite, la langue de l'épreuve facultative. Ces choix sont définitifs. Le recrutement se fait sur poste profilé (annexe 2), d'où l'importance de bien choisir la spécialité, par exemple « Ingénieur informatique – Développeur d'applications ».",
+    "sources": [
+      {
+        "titre": "Arrêté n° 9717 MFT/DTI du 6 novembre 2026 portant date d'ouverture et organisation matérielle d'un concours externe et interne du cadre d'emplois des ingénieurs… au titre de l'année 2026 (+ annexes 1 et 2)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1047577&idr=83&np=1&lang=fr",
+        "precision": "annexe 1, II-A"
+      }
+    ],
+    "fiche": "ann-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q010",
+    "theme": "entretien",
+    "sous_theme": "format-epreuves",
+    "difficulte": "facile",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "En 2026, l'interrogation technique a le même coefficient que l'entretien avec le jury.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. Les deux épreuves obligatoires ont chacune le coefficient 5 (arrêté 9717 MFT/DTI). En 2023, l'interrogation technique n'était qu'au coefficient 3. Il ne faut donc négliger ni l'entretien ni la préparation technique.",
+    "sources": [
+      {
+        "titre": "Arrêté n° 9717 MFT/DTI du 6 novembre 2026 portant date d'ouverture et organisation matérielle d'un concours externe et interne du cadre d'emplois des ingénieurs… au titre de l'année 2026 (+ annexes 1 et 2)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1047577&idr=83&np=1&lang=fr",
+        "precision": "annexe 1"
+      },
+      {
+        "titre": "Arrêté n° 167 MEA/DGRH du 6 janvier 2023 portant ouverture et organisation matérielle d'un concours externe et interne d'ingénieurs subdivisionnaires et d'ingénieurs en chef",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/01/Arrêté-n°-167-MEA_DGRH-du-06_01_2023.pdf",
+        "precision": "annexe 1"
+      }
+    ],
+    "fiche": "ann-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q011",
+    "theme": "entretien",
+    "sous_theme": "presentation",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "« Présentez-vous. » Comment structurer l'exposé d'ouverture de l'entretien (format probable : environ 10 minutes, sans document, à confirmer par la convocation) ?",
+    "explication": "Prévoir 8 à 10 minutes, sans support, en suivant un plan annoncé : 1) accroche et identité professionnelle en une phrase ; 2) parcours orienté compétences (pas un CV chronologique), avec 2 ou 3 réalisations décrites par le contexte, le rôle personnel, les technologies, l'ampleur chiffrée et le résultat ; 3) apport au poste ISPF 161111 (applications, bases SQL Server, site web, appui aux départements) ; 4) motivation pour le service public polynésien ; 5) projet à 3-5 ans, avec une posture d'ingénieur. Le jury peut interroger sur tout ce qui est évoqué.",
+    "points_cles": [
+      "Plan annoncé puis réellement suivi",
+      "Compétences et réalisations, pas une énumération de postes",
+      "Rôle personnel identifié et réalisations quantifiées",
+      "Lien explicite avec la fiche de poste ISPF",
+      "Projet professionnel et posture de cadre",
+      "Respect du temps, ni trop long ni moins de 5 minutes"
+    ],
+    "erreurs_frequentes": [
+      "Réciter un texte appris par cœur sans naturel",
+      "Exposé de moins de 5 minutes, jugé comme une préparation insuffisante",
+      "Dépasser le temps : le jury interrompt",
+      "Citer une technologie ou une expérience qu'on ne maîtrise pas"
+    ],
+    "relances": [
+      "Quelle réalisation vous rend le plus fier, et quel était votre rôle exact ?",
+      "Pourquoi ce fil conducteur ?",
+      "Qu'avez-vous appris d'un échec ?"
+    ],
+    "sources": [
+      {
+        "titre": "Note de cadrage – concours externe et interne des attachés d'administration – épreuves d'admission",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/07/Ext-Int_Epreuves-dadmission.pdf",
+        "precision": "grille I et qualités attendues"
+      },
+      {
+        "titre": "Rapport de jury – concours des assistants socio-éducatifs 2024 (rapport n° 13910/MFT/DGRH du 17/12/2024)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/01/2024_ASE__.pdf",
+        "precision": "défauts reprochés"
+      },
+      {
+        "titre": "Rapport du président du jury – examen professionnel d'ingénieur territorial, alinéa 2, 2024 (CDG 44)",
+        "url": "https://www.cdg44.fr/sites/default/files/content/fiche_concours_examens/pdf/Rapport%20jury%20EP%20INGE%2024%20A2.pdf",
+        "precision": "exposé"
+      },
+      {
+        "titre": "Fiche de poste ISPF n° 161111 – Analyste-développeur d'applications (mise à jour 07/02/2025)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/11/161111-ISPF.pdf",
+        "precision": "activités"
+      }
+    ],
+    "fiche": "ann-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q012",
+    "theme": "entretien",
+    "sous_theme": "motivation",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "« Pourquoi voulez-vous rejoindre la fonction publique de la Polynésie française plutôt que rester dans le privé ? »",
+    "explication": "Une réponse attendue part du sens du service (intérêt général, continuité et égalité d'accès), s'appuie sur le territoire (servir le Pays, ses archipels, ses décideurs) puis le poste (donnée publique, statistique au service des politiques publiques). Elle montre qu'on connaît le cadre : statut, obligations, recrutement sur poste profilé dans un EPA. Elle évite de dénigrer le privé et valorise ce que l'expérience privée apporte (méthodes, qualité, livraison).",
+    "points_cles": [
+      "Motivation fondée sur l'intérêt général, pas sur la sécurité de l'emploi",
+      "Lien avec les missions concrètes du poste et de l'ISPF",
+      "Connaissance des obligations du fonctionnaire (neutralité, discrétion, obéissance)",
+      "L'expérience privée présentée comme un atout transférable",
+      "Projection dans la durée (affectation souhaitable d'au moins 4 ans selon la fiche)"
+    ],
+    "erreurs_frequentes": [
+      "Invoquer la stabilité de l'emploi ou les horaires",
+      "Dénigrer l'employeur précédent",
+      "Discours générique, valable pour n'importe quelle administration"
+    ],
+    "relances": [
+      "Qu'est-ce qui vous manquera du privé ?",
+      "Comment réagirez-vous à des procédures plus lentes ?",
+      "Et si le poste ne correspond pas à vos attentes dans deux ans ?"
+    ],
+    "sources": [
+      {
+        "titre": "Fiche de poste ISPF n° 161111 – Analyste-développeur d'applications (mise à jour 07/02/2025)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/11/161111-ISPF.pdf",
+        "precision": "durée d'affectation, missions"
+      },
+      {
+        "titre": "Rapport du président du jury – examen professionnel d'ingénieur territorial, alinéa 2, 2024 (CDG 44)",
+        "url": "https://www.cdg44.fr/sites/default/files/content/fiche_concours_examens/pdf/Rapport%20jury%20EP%20INGE%2024%20A2.pdf",
+        "precision": "projet professionnel"
+      },
+      {
+        "titre": "Note de cadrage – concours externe et interne des attachés d'administration – épreuves d'admission",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/07/Ext-Int_Epreuves-dadmission.pdf",
+        "precision": "grille III, motivation"
+      }
+    ],
+    "fiche": "ann-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q013",
+    "theme": "entretien",
+    "sous_theme": "motivation-ispf",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "« Pourquoi l'ISPF, plutôt que la DSI du Pays ou une entreprise privée ? »",
+    "explication": "Arguments tirés du corpus : le sens (la donnée publique au service des décisions du Pays), la diversité technique (collecte, bases, SIG, web, sécurité), une petite équipe où l'on a de l'impact, l'actualité de l'institut (recensement 2027 en partenariat avec l'INSEE, open data à développer) et l'éthique du secret statistique. La réponse doit montrer qu'on connaît le statut de l'ISPF : EPA du Pays créé par la délibération n° 76-50 du 9 juillet 1976.",
+    "points_cles": [
+      "ISPF identifié comme EPA du Pays (délib. 76-50)",
+      "Missions de statistique publique comprises (indicateurs, enquêtes, comptes, diffusion)",
+      "Lien entre compétences techniques et besoins de l'institut",
+      "Référence à un enjeu d'actualité (RP 2027, diffusion des données)",
+      "Sens du secret statistique et de la confiance des répondants"
+    ],
+    "erreurs_frequentes": [
+      "Confondre l'ISPF et l'INSEE",
+      "Dire « l'ISPF réalise le recensement » sans préciser que l'INSEE en est responsable",
+      "Réponse purement technique sans lien avec la statistique publique"
+    ],
+    "relances": [
+      "Quelle différence avec l'INSEE ?",
+      "Quelle publication de l'ISPF avez-vous consultée ?",
+      "Que pourriez-vous apporter dès la première année ?"
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 1-2"
+      },
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "présentation"
+      },
+      {
+        "titre": "ISPF - Recensement de la population 2027 (page enquête RP2027)",
+        "url": "https://ispf.pf/ispf/enquete/RP2027",
+        "precision": "RP 2027"
+      },
+      {
+        "titre": "Fiche de poste ISPF n° 161111 – Analyste-développeur d'applications (mise à jour 07/02/2025)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/11/161111-ISPF.pdf",
+        "precision": "fiche de poste 161111"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q014",
+    "theme": "entretien",
+    "sous_theme": "projet-professionnel",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "« Où vous voyez-vous dans 3 à 5 ans ? »",
+    "explication": "Le jury attend un projet professionnel clair et réaliste qui montre une posture d'ingénieur, pas de technicien : consolider le poste (maîtrise du SI de l'institut, documentation, qualité), puis prendre en charge le pilotage de projets, la sécurité, l'accessibilité et la transmission des savoirs. Il faut parler de formation continue et de perspectives de carrière dans le cadre d'emplois, sans afficher d'emblée une volonté de quitter le poste.",
+    "points_cles": [
+      "Projet cohérent avec le poste et la durée d'affectation souhaitée",
+      "Montée en responsabilité : conduite de projet, pilotage, transmission",
+      "Formation continue revendiquée",
+      "Ouverture sur l'ensemble des services et établissements du Pays"
+    ],
+    "erreurs_frequentes": [
+      "Annoncer un départ rapide vers un autre poste",
+      "N'avoir aucun projet",
+      "Projet sans lien avec la catégorie A (rester un exécutant)"
+    ],
+    "relances": [
+      "Quel grade visez-vous à terme ?",
+      "Comment comptez-vous vous former ?",
+      "Accepteriez-vous un poste dans une autre administration du Pays ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du président du jury – examen professionnel d'ingénieur territorial, alinéa 2, 2024 (CDG 44)",
+        "url": "https://www.cdg44.fr/sites/default/files/content/fiche_concours_examens/pdf/Rapport%20jury%20EP%20INGE%2024%20A2.pdf",
+        "precision": "projet professionnel"
+      },
+      {
+        "titre": "Rapport du jury – concours ITRF ingénieur d'études, emploi-type E2C45 ingénierie logicielle, session 2024",
+        "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2025-04/e2c45ige---rapport-de-jury--cc-interne---ing-nieur-en-ing-nierie-logicielle---2024-2-pdf--36685.pdf",
+        "precision": "posture de cadre, formation continue"
+      },
+      {
+        "titre": "Fiche de poste ISPF n° 161111 – Analyste-développeur d'applications (mise à jour 07/02/2025)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/11/161111-ISPF.pdf",
+        "precision": "durée d'affectation"
+      },
+      {
+        "titre": "Délibération n° 95-230 AT du 14 décembre 1995 portant statut particulier du cadre d'emplois des ingénieurs de la FPPF (version en vigueur au 01/05/2026, PDF consolidé LexPol)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=182150",
+        "precision": "art. 1 (grades)"
+      }
+    ],
+    "fiche": "ann-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q015",
+    "theme": "entretien",
+    "sous_theme": "posture-ingenieur",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "« Vous êtes un très bon développeur. Mais qu'est-ce qui fait de vous un ingénieur de catégorie A et pas un technicien ? »",
+    "explication": "Il faut « prendre de la hauteur » : un ingénieur cadre le besoin, arbitre entre solutions (coût, délais, risques), pilote un projet, rend compte, intègre la sécurité, le RGPD, l'accessibilité et l'éco-responsabilité, documente et transmet. Le statut particulier prévoit d'ailleurs que les ingénieurs peuvent diriger un service ou une partie de service. Illustrer par une réalisation où l'on a joué ce rôle.",
+    "points_cles": [
+      "Distinction exécution / conception-pilotage",
+      "Prise en compte des dimensions sécurité, RGPD, accessibilité, éco-responsabilité",
+      "Capacité d'arbitrage et de reddition de comptes",
+      "Exemple concret à l'appui",
+      "Référence aux missions du cadre d'emplois (art. 2 du statut particulier)"
+    ],
+    "erreurs_frequentes": [
+      "Répondre par une liste de langages et frameworks",
+      "Dénigrer les techniciens",
+      "Rester abstrait, sans exemple"
+    ],
+    "relances": [
+      "Avez-vous déjà encadré quelqu'un ?",
+      "Comment avez-vous arbitré un choix technique coûteux ?",
+      "Qu'est-ce que l'éco-conception pour vous ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du président du jury – examen professionnel d'ingénieur territorial, alinéa 2, 2024 (CDG 44)",
+        "url": "https://www.cdg44.fr/sites/default/files/content/fiche_concours_examens/pdf/Rapport%20jury%20EP%20INGE%2024%20A2.pdf",
+        "precision": "posture d'ingénieur"
+      },
+      {
+        "titre": "Rapport du jury – concours ITRF ingénieur d'études, emploi-type E2C45 ingénierie logicielle, session 2024",
+        "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2025-04/e2c45ige---rapport-de-jury--cc-interne---ing-nieur-en-ing-nierie-logicielle---2024-2-pdf--36685.pdf",
+        "precision": "posture de cadre"
+      },
+      {
+        "titre": "Délibération n° 95-230 AT du 14 décembre 1995 portant statut particulier du cadre d'emplois des ingénieurs de la FPPF (version en vigueur au 01/05/2026, PDF consolidé LexPol)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=182150",
+        "precision": "art. 2"
+      }
+    ],
+    "fiche": "ann-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q016",
+    "theme": "entretien",
+    "sous_theme": "six-premiers-mois",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "« Vous êtes recruté à l'ISPF. Quelles sont vos priorités pour les six premiers mois ? »",
+    "explication": "Une proposition personnelle doit être présentée comme telle. Elle commence par l'écoute et le diagnostic (SI existant, dette technique, documentation), se poursuit par une contribution aux projets prioritaires de l'institut (outils liés au recensement 2027, enquêtes) et aboutit à un premier livrable visible et utile (par exemple automatiser une diffusion open data ou un prototype d'API). Elle s'inscrit sous l'autorité du chef du département informatique.",
+    "points_cles": [
+      "Phase d'écoute et de diagnostic avant toute refonte",
+      "Alignement sur les priorités de l'institut et de la hiérarchie",
+      "Premier livrable réaliste et mesurable",
+      "Documentation et sécurité intégrées"
+    ],
+    "erreurs_frequentes": [
+      "Annoncer une refonte totale sans connaître l'existant",
+      "Ignorer le rattachement hiérarchique",
+      "Plan sans lien avec l'actualité de l'ISPF"
+    ],
+    "relances": [
+      "Et si votre chef a d'autres priorités ?",
+      "Comment mesureriez-vous votre réussite ?"
+    ],
+    "sources": [
+      {
+        "titre": "Fiche de poste ISPF n° 161111 – Analyste-développeur d'applications (mise à jour 07/02/2025)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/11/161111-ISPF.pdf",
+        "precision": "rattachement, activités"
+      },
+      {
+        "titre": "ISPF - Recensement de la population 2027 (page enquête RP2027)",
+        "url": "https://ispf.pf/ispf/enquete/RP2027",
+        "precision": "RP 2027"
+      },
+      {
+        "titre": "data.gouv.fr - Organisation Institut de la statistique de la Polynésie française",
+        "url": "https://www.data.gouv.fr/fr/organizations/institut-de-la-statistique-de-la-polynesie-francaise/",
+        "precision": "jeux de données publiés"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q017",
+    "theme": "entretien",
+    "sous_theme": "question-piege",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Question piège : « Vous n'avez jamais encadré personne. Comment pouvez-vous prétendre à un poste de catégorie A ? »",
+    "explication": "Ne pas se braquer ni contester la question (le jury est « souverain »). Reconnaître le fait, puis montrer les situations d'encadrement fonctionnel déjà vécues (pilotage d'un projet, coordination de prestataires, tutorat, animation d'utilisateurs, formation). Rappeler que le poste ISPF 161111 ne comporte pas d'encadrement hiérarchique selon la fiche, mais que la catégorie A suppose la capacité à piloter et à convaincre. Terminer sur la volonté de se former au management.",
+    "points_cles": [
+      "Reconnaître honnêtement les limites",
+      "Valoriser l'encadrement fonctionnel ou de projet",
+      "Connaissance de la fiche de poste (pas d'encadrement prévu)",
+      "Projet de formation au management",
+      "Calme et absence d'agressivité"
+    ],
+    "erreurs_frequentes": [
+      "Contester la pertinence de la question",
+      "S'inventer une expérience de manager",
+      "Se dévaloriser"
+    ],
+    "relances": [
+      "Comment géreriez-vous un collègue plus ancien qui conteste vos choix ?",
+      "Qu'est-ce qu'un bon manager selon vous ?"
+    ],
+    "sources": [
+      {
+        "titre": "Note de cadrage – concours externe et interne des attachés d'administration – épreuves d'admission",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/07/Ext-Int_Epreuves-dadmission.pdf",
+        "precision": "qualités attendues : apprécier justement sa position"
+      },
+      {
+        "titre": "Fiche de poste ISPF n° 161111 – Analyste-développeur d'applications (mise à jour 07/02/2025)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/11/161111-ISPF.pdf",
+        "precision": "encadrement : aucun"
+      },
+      {
+        "titre": "Rapport du jury – concours ITRF ingénieur d'études, emploi-type E2C45 ingénierie logicielle, session 2024",
+        "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2025-04/e2c45ige---rapport-de-jury--cc-interne---ing-nieur-en-ing-nierie-logicielle---2024-2-pdf--36685.pdf",
+        "precision": "posture de cadre"
+      }
+    ],
+    "fiche": "ann-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q018",
+    "theme": "entretien",
+    "sous_theme": "question-piege",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "« Vous ne savez pas répondre à une question du jury sur les institutions polynésiennes. Que faites-vous ? » (question de posture)",
+    "explication": "Admettre son ignorance sans paniquer, puis raisonner à voix haute à partir de ce que l'on sait (principes, articulation des institutions), sans inventer. Garder confiance pour la suite : la note de cadrage des attachés insiste sur la gestion du stress et sur la capacité à « garder confiance après une question ratée ». Le jury apprécie aussi la capacité à profiter d'une question pour valoriser des connaissances pertinentes.",
+    "points_cles": [
+      "Honnêteté : ne pas inventer",
+      "Raisonnement à partir des principes connus",
+      "Gestion du stress, rebond sur la question suivante",
+      "Ne pas contester la question"
+    ],
+    "erreurs_frequentes": [
+      "Inventer un chiffre ou un texte",
+      "Se décourager pour le reste de l'épreuve",
+      "Répondre « ce n'est pas mon domaine, je suis informaticien »"
+    ],
+    "relances": [
+      "Où chercheriez-vous l'information ?",
+      "Que savez-vous malgré tout du sujet ?"
+    ],
+    "sources": [
+      {
+        "titre": "Note de cadrage – concours externe et interne des attachés d'administration – épreuves d'admission",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/07/Ext-Int_Epreuves-dadmission.pdf",
+        "precision": "qualités attendues"
+      },
+      {
+        "titre": "Rapport de jury – concours des assistants socio-éducatifs 2024 (rapport n° 13910/MFT/DGRH du 17/12/2024)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/01/2024_ASE__.pdf",
+        "precision": "défauts reprochés"
+      }
+    ],
+    "fiche": "ann-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q019",
+    "theme": "entretien",
+    "sous_theme": "question-piege",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Un membre du jury contredit fermement votre réponse. Comment réagir ?",
+    "explication": "La note de cadrage des attachés demande d'« être cohérent » : défendre ses idées sans donner systématiquement raison au contradicteur, mais savoir reconnaître une absurdité. Il faut rester courtois, ni familier ni agressif, argumenter calmement, reconnaître un point valable de l'objection et ajuster si l'on s'est trompé. Le jury teste souvent la solidité de l'argumentation et la maîtrise de soi.",
+    "points_cles": [
+      "Courtoisie et calme",
+      "Argumentation, ni capitulation systématique ni entêtement",
+      "Reconnaître une erreur réelle",
+      "S'adresser à l'ensemble du jury"
+    ],
+    "erreurs_frequentes": [
+      "Changer d'avis à la première objection",
+      "Devenir agressif ou péremptoire",
+      "Ne répondre qu'au membre du jury qui contredit"
+    ],
+    "relances": [
+      "Êtes-vous sûr de vous ?",
+      "Et si votre hiérarchie pensait comme moi ?"
+    ],
+    "sources": [
+      {
+        "titre": "Note de cadrage – concours externe et interne des attachés d'administration – épreuves d'admission",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/07/Ext-Int_Epreuves-dadmission.pdf",
+        "precision": "qualités attendues : être cohérent, apprécier justement sa position"
+      }
+    ],
+    "fiche": "ann-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q020",
+    "theme": "entretien",
+    "sous_theme": "question-piege",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "« Pourquoi devrions-nous vous recruter plutôt qu'un autre candidat ? »",
+    "explication": "Répondre sans dénigrer les autres candidats en synthétisant trois atouts reliés au poste : des compétences techniques en adéquation avec la fiche ISPF (.NET, SQL Server, web, R/Python), une posture de cadre (pilotage, sécurité, RGPD, accessibilité) et une motivation ancrée dans le service public polynésien et la donnée publique. Chaque atout doit être appuyé par une preuve tirée du parcours.",
+    "points_cles": [
+      "Trois atouts maximum, chacun prouvé",
+      "Adéquation explicite avec la fiche de poste",
+      "Motivation pour le service public",
+      "Humilité, sans dénigrer les autres"
+    ],
+    "erreurs_frequentes": [
+      "Arrogance ou fausse modestie",
+      "Répéter l'exposé initial",
+      "Atouts sans lien avec le poste"
+    ],
+    "relances": [
+      "Quel est votre principal point faible ?",
+      "Que ferez-vous si vous n'êtes pas reçu ?"
+    ],
+    "sources": [
+      {
+        "titre": "Fiche de poste ISPF n° 161111 – Analyste-développeur d'applications (mise à jour 07/02/2025)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/11/161111-ISPF.pdf",
+        "precision": "compétences"
+      },
+      {
+        "titre": "Rapport du jury – concours ITRF ingénieur d'études, emploi-type E2C45 ingénierie logicielle, session 2024",
+        "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2025-04/e2c45ige---rapport-de-jury--cc-interne---ing-nieur-en-ing-nierie-logicielle---2024-2-pdf--36685.pdf",
+        "precision": "réalisations quantifiées"
+      }
+    ],
+    "fiche": "ann-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q021",
+    "theme": "entretien",
+    "sous_theme": "connaissance-environnement",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "« L'entretien porte sur votre aptitude à exercer dans les services, établissements publics administratifs et autorités administratives indépendantes de la PF. Quelle différence faites-vous entre ces trois catégories, et où se situe l'ISPF ? »",
+    "explication": "Les services sont des administrations du Pays sans personnalité juridique propre, placées sous l'autorité du gouvernement. Un EPA a la personnalité morale et l'autonomie financière, sous la tutelle du Pays, pour une mission de service public administratif. Une AAI agit au nom du Pays sans être soumise au pouvoir hiérarchique du gouvernement  ; la loi organique du 1er août 2011 (art. 30-1) a ouvert cette possibilité au Pays. Exemple souvent avancé : l'Autorité polynésienne de la concurrence (présentée comme AAI du Pays dans la fiche eco-09, mais sans source vérifiée dans le corpus : à confirmer avant de l'affirmer). L'ISPF est un EPA du Pays (délib. n° 76-50).",
+    "points_cles": [
+      "Service : pas de personnalité morale, autorité hiérarchique du gouvernement",
+      "EPA : personnalité morale, autonomie, tutelle, conseil d'administration",
+      "AAI : indépendance, possibilité ouverte par l'art. 30-1 de la LO (2011)",
+      "ISPF = EPA du Pays"
+    ],
+    "erreurs_frequentes": [
+      "Confondre EPA et EPIC",
+      "Dire que l'ISPF est un service de l'État",
+      "Confondre DTI et DSI"
+    ],
+    "relances": [
+      "Citez une AAI du Pays.",
+      "Qui siège au conseil d'administration de l'ISPF ?"
+    ],
+    "sources": [
+      {
+        "titre": "Arrêté n° 9717 MFT/DTI du 6 novembre 2026 portant date d'ouverture et organisation matérielle d'un concours externe et interne du cadre d'emplois des ingénieurs… au titre de l'année 2026 (+ annexes 1 et 2)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1047577&idr=83&np=1&lang=fr",
+        "precision": "annexe 1, épreuve 1"
+      },
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 1"
+      },
+      {
+        "titre": "CSAD – Série de questions (sessions 2010-2024, 24 p.)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf",
+        "precision": "série 2008, Q2 (AAI, art. 30-1)"
+      }
+    ],
+    "fiche": "ann-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigee : APC présentée comme AAI sans source vérifiée : affirmation transformée en exemple à confirmer)"
+  },
+  {
+    "id": "ent-q022",
+    "theme": "entretien",
+    "sous_theme": "cadre-emplois",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel texte fixe le statut particulier du cadre d'emplois des ingénieurs de la FPPF ?",
+    "propositions": [
+      "La délibération n° 95-215 AT du 14 décembre 1995 (statut général)",
+      "L'arrêté n° 334 CM du 2 avril 1997",
+      "La délibération n° 95-230 AT du 14 décembre 1995 modifiée",
+      "L'arrêté n° 9717 MFT/DTI du 6 novembre 2026"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Le statut particulier (grades, missions, recrutement, stage d'un an, échelons) est la délibération n° 95-230 AT modifiée, en dernier lieu par la délibération 2026-41 APF. La 95-215 AT est le statut général. L'arrêté 334 CM fixe les modalités et programmes. L'arrêté 9717 organise seulement la session 2026.",
+    "sources": [
+      {
+        "titre": "Délibération n° 95-230 AT du 14 décembre 1995 portant statut particulier du cadre d'emplois des ingénieurs de la FPPF (version en vigueur au 01/05/2026, PDF consolidé LexPol)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=182150",
+        "precision": "art. 1 à 14"
+      },
+      {
+        "titre": "Arrêté n° 9717 MFT/DTI du 6 novembre 2026 portant date d'ouverture et organisation matérielle d'un concours externe et interne du cadre d'emplois des ingénieurs… au titre de l'année 2026 (+ annexes 1 et 2)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=1047577&idr=83&np=1&lang=fr",
+        "precision": "visas"
+      }
+    ],
+    "fiche": "ann-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q023",
+    "theme": "entretien",
+    "sous_theme": "stage-titularisation",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Une fois lauréat et nommé ingénieur subdivisionnaire stagiaire, combien de temps dure le stage ?",
+    "propositions": [
+      "Six mois, renouvelable une fois",
+      "Un an, prolongeable de 6 mois à titre exceptionnel",
+      "Deux ans",
+      "Aucun stage pour le concours externe sur titres"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Selon les art. 7 et 8 de la délibération 95-230 AT, le stage dure un an. La titularisation est prononcée sur rapport, et le stage peut être prolongé de 6 mois à titre exceptionnel. Le recrutement sur titres avec épreuves ne dispense pas du stage.",
+    "sources": [
+      {
+        "titre": "Délibération n° 95-230 AT du 14 décembre 1995 portant statut particulier du cadre d'emplois des ingénieurs de la FPPF (version en vigueur au 01/05/2026, PDF consolidé LexPol)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=182150",
+        "precision": "art. 7-8"
+      }
+    ],
+    "fiche": "ann-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q024",
+    "theme": "entretien",
+    "sous_theme": "mise-en-situation-projet",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Un chef de département de l'ISPF exige une nouvelle application pour une date que vous jugez intenable. Comment arbitrez-vous ?",
+    "explication": "Le jury attend un raisonnement sous plusieurs angles (réglementaire, financier, RH, technique, usagers) et un choix justifié. D'abord reformuler le besoin et l'échéance réelle (qu'est-ce qui doit absolument être prêt ?), puis chiffrer la charge et les risques. Proposer des options : périmètre réduit (MVP), phasage, renfort ou prestation (avec les contraintes de la commande publique et du budget), report argumenté. Remonter l'arbitrage au chef du département informatique et formaliser la décision par écrit.",
+    "points_cles": [
+      "Reformulation et priorisation du besoin",
+      "Analyse multi-angles : technique, RH, budget, commande publique",
+      "Options alternatives chiffrées",
+      "Arbitrage par la hiérarchie et décision tracée",
+      "Sécurité et qualité non sacrifiées"
+    ],
+    "erreurs_frequentes": [
+      "Accepter sans analyse puis échouer",
+      "Refuser sèchement",
+      "Contourner la hiérarchie",
+      "Sacrifier la sécurité ou les tests"
+    ],
+    "relances": [
+      "Le directeur confirme la date. Que faites-vous ?",
+      "Peut-on recourir à un prestataire en urgence ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport de jury – concours des assistants socio-éducatifs 2024 (rapport n° 13910/MFT/DGRH du 17/12/2024)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/01/2024_ASE__.pdf",
+        "precision": "mises en situation"
+      },
+      {
+        "titre": "Note de cadrage – concours externe et interne des attachés d'administration – épreuves d'admission",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/07/Ext-Int_Epreuves-dadmission.pdf",
+        "precision": "encadrement : conduite de projet"
+      },
+      {
+        "titre": "Fiche de poste ISPF n° 161111 – Analyste-développeur d'applications (mise à jour 07/02/2025)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/11/161111-ISPF.pdf",
+        "precision": "rattachement"
+      }
+    ],
+    "fiche": "ann-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q025",
+    "theme": "entretien",
+    "sous_theme": "mise-en-situation-conflit",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Vous pilotez un projet. Deux agents de l'équipe sont en conflit ouvert et le projet prend du retard. Que faites-vous ?",
+    "explication": "Démarche graduée : recevoir chaque agent individuellement pour comprendre les faits sans prendre parti, puis organiser un échange commun centré sur le travail et les objectifs. Clarifier les rôles et responsabilités, réorganiser si besoin. Informer la hiérarchie si le conflit persiste, et s'appuyer sur les RH en cas de souffrance au travail (risques psychosociaux). Suivre la situation et documenter. Le jury rappelle qu'il y a « presque toujours plusieurs réponses possibles » : c'est la justification qui compte.",
+    "points_cles": [
+      "Écoute individuelle et neutralité",
+      "Recentrage sur les objectifs et les rôles",
+      "Escalade hiérarchique et appui RH si nécessaire",
+      "Prise en compte des risques psychosociaux",
+      "Suivi dans le temps"
+    ],
+    "erreurs_frequentes": [
+      "Ignorer le conflit en espérant qu'il se règle",
+      "Prendre parti d'emblée",
+      "Sanctionner sans en avoir le pouvoir"
+    ],
+    "relances": [
+      "Et si l'un des deux est votre supérieur hiérarchique ?",
+      "Quand faut-il saisir la hiérarchie ?"
+    ],
+    "sources": [
+      {
+        "titre": "Note de cadrage – concours externe et interne des attachés d'administration – épreuves d'admission",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/07/Ext-Int_Epreuves-dadmission.pdf",
+        "precision": "encadrement : gestion de conflit"
+      },
+      {
+        "titre": "Rapport de jury – concours des assistants socio-éducatifs 2024 (rapport n° 13910/MFT/DGRH du 17/12/2024)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/01/2024_ASE__.pdf",
+        "precision": "mises en situation"
+      }
+    ],
+    "fiche": "ann-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q026",
+    "theme": "entretien",
+    "sous_theme": "mise-en-situation-confidentialite",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Vous découvrez qu'un collègue a transmis à un journaliste un fichier de données individuelles d'enquête. Que faites-vous ?",
+    "explication": "Qualifier : manquement à la discrétion professionnelle (statut général, art. 12 al. 2) et atteinte au secret professionnel pour des informations sur des personnes (art. 12 al. 1). Pour l'ISPF s'y ajoute le secret statistique (délib. 76-50, art. 7). Agir : alerter immédiatement la hiérarchie, prendre des mesures techniques conservatoires (révocation d'accès, journaux), prévenir le DPO. Traiter comme une violation de données : qualification de l'incident et notification à la CNIL ou aux personnes selon la gravité. Rédiger un rapport circonstancié. Suites possibles : procédure disciplinaire et signalement au procureur (art. 40 CPP) si délit.",
+    "points_cles": [
+      "Qualification juridique : discrétion, secret professionnel, secret statistique",
+      "Alerte hiérarchique immédiate et DPO",
+      "Mesures conservatoires techniques et traçabilité",
+      "Procédure de violation de données",
+      "Suites disciplinaires et pénales possibles, sans se faire justice soi-même"
+    ],
+    "erreurs_frequentes": [
+      "Régler l'affaire entre collègues sans en référer",
+      "Confondre devoir de réserve et discrétion professionnelle",
+      "Contacter soi-même le journaliste"
+    ],
+    "relances": [
+      "Et si le collègue est votre ami ?",
+      "Qui décide d'une sanction ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "art. 12, 15, 25"
+      },
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 7"
+      },
+      {
+        "titre": "Le règlement général sur la protection des données personnelles (RGPD) – DSI",
+        "url": "https://www.service-public.pf/dsi/protection-des-donnees-rgpd/",
+        "precision": "violation de données"
+      }
+    ],
+    "fiche": "adm-14",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q027",
+    "theme": "entretien",
+    "sous_theme": "mise-en-situation-secret-statistique",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Un chef de département vous demande en urgence d'extraire des données individuelles d'enquête pour les transmettre à un ministère. Que faites-vous ?",
+    "explication": "Rappeler le secret statistique : aucune communication de données individuelles, aucun usage à des fins de contrôle fiscal ou de répression économique (délib. 76-50, art. 7). Remonter à la hiérarchie et au DPO. Proposer une alternative légale : des agrégats respectant les règles de diffusion, ou une procédure d'accès encadrée (accès dérogatoire pour la recherche). Ne jamais transmettre de fichier nominatif hors cadre, et tracer la demande. Si l'ordre est maintenu et manifestement illégal, appliquer l'art. 14 du statut général.",
+    "points_cles": [
+      "Secret statistique (délib. 76-50, art. 7)",
+      "Alternative constructive : agrégats ou accès encadré",
+      "Hiérarchie et DPO informés",
+      "Traçabilité de la demande",
+      "Lien avec l'art. 14 (ordre manifestement illégal)"
+    ],
+    "erreurs_frequentes": [
+      "Exécuter parce que c'est urgent et vient d'un ministère",
+      "Refuser sèchement sans proposer d'alternative",
+      "Ignorer le DPO"
+    ],
+    "relances": [
+      "Le ministre insiste personnellement. Que faites-vous ?",
+      "Quelles règles de diffusion pour les agrégats ?"
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 7"
+      },
+      {
+        "titre": "ISPF - Protection des données (RGPD)",
+        "url": "https://ispf.pf/ispf/rgpd",
+        "precision": "protection des données"
+      },
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "art. 14"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q028",
+    "theme": "entretien",
+    "sous_theme": "mise-en-situation-ordre-illegal",
+    "difficulte": "expert",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Votre chef de service vous demande de modifier des résultats statistiques avant publication pour les rendre « plus présentables ». Comment réagissez-vous ?",
+    "explication": "Principe : l'agent doit obéissance, sauf si l'ordre est manifestement illégal ET de nature à compromettre gravement un intérêt public (statut général, art. 14). Altérer des résultats publiés porte atteinte à l'intégrité de la statistique publique et à la confiance du public. Démarche graduée : demander un ordre écrit en exposant les motifs, en référer à l'autorité supérieure, refuser d'exécuter si les deux conditions sont réunies. L'ordre hiérarchique n'exonère pas d'un acte manifestement illégal. Si le désaccord est seulement technique ou d'opportunité, il faut obéir en faisant valoir ses observations.",
+    "points_cles": [
+      "Double condition de l'art. 14",
+      "Ordre écrit et recours à l'autorité supérieure",
+      "Distinguer désaccord technique et ordre illégal",
+      "Responsabilité personnelle de l'agent qui exécute",
+      "Indépendance et intégrité de la statistique publique"
+    ],
+    "erreurs_frequentes": [
+      "Refuser tout ordre qui déplaît : faute disciplinaire",
+      "Obéir en pensant être couvert",
+      "Alerter la presse sans passer par la voie hiérarchique"
+    ],
+    "relances": [
+      "Et s'il s'agit seulement d'arrondir ou de choisir un graphique ?",
+      "Que risquez-vous si vous refusez à tort ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "art. 14"
+      },
+      {
+        "titre": "UNSD - Principes fondamentaux de la statistique officielle",
+        "url": "https://unstats.un.org/fpos/",
+        "precision": "principes 1 et 2"
+      }
+    ],
+    "fiche": "adm-14",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q029",
+    "theme": "entretien",
+    "sous_theme": "mise-en-situation-conflit-interets",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Vous participez au choix d'un prestataire pour un projet informatique. Vous apprenez que votre conjoint est associé de l'une des entreprises candidates. Que faites-vous ?",
+    "explication": "Le statut général interdit de prendre des intérêts de nature à compromettre l'indépendance de l'agent (art. 11 al. 2). Le code pénal réprime la prise illégale d'intérêts et le favoritisme. Il faut se déporter et informer le supérieur par écrit, ne participer à aucune étape (cahier des charges, analyse des offres, avis) et tracer ce déport. Le statut de la PF ne prévoit ni référent déontologue ni déclaration d'intérêts (dispositifs métropolitains de 2016 non applicables) : la hiérarchie est l'interlocuteur.",
+    "points_cles": [
+      "Identification du conflit d'intérêts (art. 11)",
+      "Déport écrit et total",
+      "Information de la hiérarchie",
+      "Risque pénal : prise illégale d'intérêts, favoritisme",
+      "Pas de référent déontologue dans le statut PF"
+    ],
+    "erreurs_frequentes": [
+      "Rester dans la commission en s'abstenant au seul vote",
+      "Ne rien dire parce que l'offre est objectivement la meilleure",
+      "Invoquer un référent déontologue inexistant en PF"
+    ],
+    "relances": [
+      "Et si vous l'apprenez après l'attribution ?",
+      "Quels principes de la commande publique sont en jeu ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "art. 11"
+      }
+    ],
+    "fiche": "adm-14",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q030",
+    "theme": "entretien",
+    "sous_theme": "mise-en-situation-journaliste",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Un journaliste vous appelle directement pour obtenir des chiffres de l'ISPF qui ne sont pas encore publiés. Que répondez-vous ?",
+    "explication": "Ne rien communiquer et rester courtois. Renvoyer vers le service communication ou la direction. Il faut respecter le calendrier de diffusion, qui garantit l'égal accès de tous aux statistiques (par exemple l'IPC publié le 20 du mois), le secret statistique et la discrétion professionnelle (art. 12 du statut général). Informer ensuite la hiérarchie de l'appel.",
+    "points_cles": [
+      "Aucune communication anticipée",
+      "Renvoi vers la communication ou la direction",
+      "Calendrier de diffusion et égalité d'accès",
+      "Discrétion professionnelle",
+      "Information de la hiérarchie"
+    ],
+    "erreurs_frequentes": [
+      "Donner une tendance « officieuse »",
+      "Raccrocher sans orienter le journaliste",
+      "Confondre discrétion et devoir de réserve"
+    ],
+    "relances": [
+      "Et si les chiffres sont déjà publiés ?",
+      "Un élu vous demande la même chose : est-ce différent ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "art. 12"
+      },
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "diffusion"
+      },
+      {
+        "titre": "ISPF - Thème Prix (IPC)",
+        "url": "https://www.ispf.pf/themes/prix",
+        "precision": "calendrier de diffusion de l'IPC (le 20 du mois)"
+      }
+    ],
+    "fiche": "adm-14",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigee : ajout de la source ISPF Prix pour l'exemple de l'IPC publié le 20 du mois)"
+  },
+  {
+    "id": "ent-q031",
+    "theme": "entretien",
+    "sous_theme": "mise-en-situation-tracabilite",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Votre directeur vous demande de « ne pas trop documenter » le choix d'un prestataire informatique. Que faites-vous ?",
+    "explication": "La commande publique impose la traçabilité des choix (égalité de traitement, transparence) et les contrôles possibles (contrôle des dépenses engagées, CTC) la supposent. Il faut refuser poliment en argumentant sur les risques juridiques et pour le directeur lui-même, proposer une documentation proportionnée, et faire un recours hiérarchique en cas d'insistance. Si la demande vise à masquer une irrégularité, appliquer la logique de l'art. 14 (ordre manifestement illégal).",
+    "points_cles": [
+      "Principes de la commande publique et obligation de traçabilité",
+      "Contrôles possibles (CDE, CTC)",
+      "Refus courtois et argumenté",
+      "Recours hiérarchique si insistance",
+      "Lien avec l'art. 14"
+    ],
+    "erreurs_frequentes": [
+      "Obéir sans réserve",
+      "Accuser publiquement le directeur",
+      "Ignorer les mécanismes de contrôle"
+    ],
+    "relances": [
+      "Et si le montant est très faible ?",
+      "Qui contrôle la régularité des achats du Pays ?"
+    ],
+    "sources": [
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "art. 14"
+      }
+    ],
+    "fiche": "adm-14",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q032",
+    "theme": "entretien",
+    "sous_theme": "mise-en-situation-acces-documents",
+    "difficulte": "expert",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Une entreprise demande à l'établissement public où vous travaillez de lui communiquer les annexes financières d'un contrat informatique. Comment traiter la demande ?",
+    "explication": "Le Conseil d'État a appliqué le CRPA (art. L. 311-1 et L. 311-6) à une demande adressée à l'OPT, établissement du Pays, après saisine de la CADA. Les montants et annexes ne relevaient pas du secret des affaires et étaient communicables (CE, 25 juin 2025, n° 478373). Démarche : vérifier que le document est achevé, identifier les mentions protégées (secret des affaires, vie privée) et les occulter, communiquer le reste, en lien avec la hiérarchie ou le service juridique. Le silence vaut refus, et la saisine de la CADA est un préalable obligatoire à un recours.",
+    "points_cles": [
+      "Applicabilité du CRPA à un établissement du Pays (CE 2025, OPT)",
+      "Document achevé et communicable par principe",
+      "Occultation des mentions protégées",
+      "CADA : saisine préalable obligatoire",
+      "Arbitrage transparence / secret protégé par la loi"
+    ],
+    "erreurs_frequentes": [
+      "Affirmer que le CRPA ne s'applique pas en PF",
+      "Refuser en bloc au nom du secret des affaires",
+      "Répondre seul sans la hiérarchie"
+    ],
+    "relances": [
+      "Qu'est-ce qu'un document préparatoire ?",
+      "Que se passe-t-il si l'établissement ne répond pas ?"
+    ],
+    "sources": [
+      {
+        "titre": "Conseil d'État, 25 juin 2025, n° 478373, Office des postes et télécommunications de la PF",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-06-25/478373",
+        "precision": "CE 25/06/2025 n° 478373"
+      }
+    ],
+    "fiche": "adm-14",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigee : « avis » remplacé par « saisine » de la CADA, conformément à la fiche adm-14)"
+  },
+  {
+    "id": "ent-q033",
+    "theme": "entretien",
+    "sous_theme": "mise-en-situation-fuite",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Vous constatez qu'une base de données d'enquête a été exposée sur Internet par erreur de configuration. Quelles sont vos actions ?",
+    "explication": "Procédure générique : confiner (couper l'accès), évaluer l'étendue (données, durée, accès dans les journaux), prévenir immédiatement le DPO et la hiérarchie. Notifier la CNIL s'il existe un risque, informer les personnes si le risque est élevé. Analyser la cause, corriger (configuration, revue des droits), documenter. L'enjeu central est la confiance des répondants, qui conditionne les taux de réponse. Nuance : l'applicabilité juridique du RGPD en PF (PTOM) passe vraisemblablement par la loi 78-17 modifiée, point non vérifié.",
+    "points_cles": [
+      "Confinement immédiat",
+      "Évaluation à partir des journaux",
+      "DPO et hiérarchie prévenus",
+      "Notification CNIL / personnes selon le risque",
+      "Correction, retour d'expérience, documentation",
+      "Confiance des répondants"
+    ],
+    "erreurs_frequentes": [
+      "Corriger discrètement sans prévenir",
+      "Oublier la notification",
+      "Affirmer sans nuance que le RGPD s'applique directement en PF"
+    ],
+    "relances": [
+      "Quel délai de notification ?",
+      "Comment éviter que cela se reproduise ?"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Protection des données (RGPD)",
+        "url": "https://ispf.pf/ispf/rgpd",
+        "precision": "protection des données"
+      },
+      {
+        "titre": "Le règlement général sur la protection des données personnelles (RGPD) – DSI",
+        "url": "https://www.service-public.pf/dsi/protection-des-donnees-rgpd/",
+        "precision": "violation de données"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q034",
+    "theme": "entretien",
+    "sous_theme": "mise-en-situation-archipels",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "L'ISPF doit collecter une enquête dans des îles éloignées où la connexion est faible. Comment concevez-vous l'application de collecte ?",
+    "explication": "Proposition personnelle à présenter comme telle : mode hors ligne et synchronisation différée, chiffrement des données sur le terminal et en transit, authentification forte, contrôles de saisie, géolocalisation reliée aux districts du SIG, suivi de collecte en temps réel au retour de connexion, exports normalisés, tests sur le terrain avec les enquêteurs. Le contexte : l'ISPF collecte sur tablette depuis 2024.",
+    "points_cles": [
+      "Hors ligne et synchronisation",
+      "Sécurité : chiffrement, authentification",
+      "Qualité : contrôles de saisie",
+      "Lien avec le SIG",
+      "Tests terrain et formation des enquêteurs"
+    ],
+    "erreurs_frequentes": [
+      "Supposer une connexion permanente",
+      "Négliger la sécurité des terminaux",
+      "Ignorer les utilisateurs (enquêteurs)"
+    ],
+    "relances": [
+      "Que faire en cas de perte d'une tablette ?",
+      "Développer ou acheter ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'APF - Année 2025, fiche 3.6.1.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6.1.10_EPA_ISPF_Institut_statistique.pdf",
+        "precision": "collecte sur tablettes"
+      },
+      {
+        "titre": "Fiche de poste ISPF n° 161111 – Analyste-développeur d'applications (mise à jour 07/02/2025)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/11/161111-ISPF.pdf",
+        "precision": "activités"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q035",
+    "theme": "entretien",
+    "sous_theme": "mise-en-situation-changement",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "situation",
+    "enonce": "Vous proposez d'abandonner un logiciel statistique propriétaire au profit d'outils open source. Les chargés d'études sont réticents. Comment conduisez-vous ce changement ?",
+    "explication": "Position équilibrée : accompagner sans imposer. Partir des besoins des utilisateurs (SAS et R sont demandés aux chargés d'études). Argumenter sur les coûts et la reproductibilité. Prévoir une phase de double fonctionnement (double run), de la formation et des référents. Le développeur fournit l'outillage (dépôts Git, environnements, paquets internes). La décision appartient à la direction.",
+    "points_cles": [
+      "Écoute des utilisateurs",
+      "Arguments objectivés : coûts, reproductibilité",
+      "Double run et formation",
+      "Outillage fourni par l'équipe informatique",
+      "Décision de la hiérarchie"
+    ],
+    "erreurs_frequentes": [
+      "Imposer un outil par préférence personnelle",
+      "Sous-estimer le coût de migration",
+      "Oublier la formation"
+    ],
+    "relances": [
+      "Comment mesurer le succès ?",
+      "Et si la direction refuse ?"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Fiche de poste « Chargé d'études statistiques Tourisme » (mise à jour 26/01/2021)",
+        "url": "https://ispf.pf/content//uploads/Fiche_de_poste_Charge_d_etudes_statistiques_Tourisme_d449be2660.pdf",
+        "precision": "compétences demandées (SAS et R)"
+      },
+      {
+        "titre": "Note de cadrage – concours externe et interne des attachés d'administration – épreuves d'admission",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/07/Ext-Int_Epreuves-dadmission.pdf",
+        "precision": "encadrement : conduite du changement"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigee : source « présentation ISPF » remplacée par la fiche de poste qui atteste SAS et R)"
+  },
+  {
+    "id": "ent-q036",
+    "theme": "entretien",
+    "sous_theme": "ispf-connaissance",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "« Quelle différence faites-vous entre l'ISPF et l'INSEE, notamment pour le recensement ? »",
+    "explication": "L'ISPF est un établissement public du Pays (délib. 76-50) ; l'INSEE relève de l'État. Le recensement de la population est de la compétence de l'État : l'INSEE en est responsable, en partenariat avec l'ISPF, qui recrute les agents et contrôleurs, assure la cartographie et participe au traitement et à la diffusion. Le prochain recensement est prévu du 2 septembre au 2 octobre 2027. Des cadres de l'INSEE sont détachés à la direction de l'ISPF.",
+    "points_cles": [
+      "ISPF = Pays, INSEE = État",
+      "Recensement : compétence de l'État, responsabilité de l'INSEE",
+      "Rôle opérationnel de l'ISPF (recrutement, cartographie, traitement, diffusion)",
+      "RP 2027 : 2 septembre - 2 octobre 2027"
+    ],
+    "erreurs_frequentes": [
+      "Dire que l'ISPF réalise seul le recensement",
+      "Présenter l'ISPF comme une antenne de l'INSEE"
+    ],
+    "relances": [
+      "Quelle est la population de la PF au dernier recensement ?",
+      "Que change le numérique pour le recensement ?"
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 1"
+      },
+      {
+        "titre": "ISPF - Présentation de l'ISPF (historique, textes, direction, CA, départements, missions)",
+        "url": "https://ispf.pf/ispf/presentation",
+        "precision": "présentation"
+      },
+      {
+        "titre": "ISPF - Recensement de la population 2027 (page enquête RP2027)",
+        "url": "https://ispf.pf/ispf/enquete/RP2027",
+        "precision": "RP 2027"
+      },
+      {
+        "titre": "Décret n° 2022-361 du 14 mars 2022 organisant le recensement de la population de la Polynésie française de 2022 (JORF 16/03/2022)",
+        "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045358438",
+        "precision": "décret RP 2022"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q037",
+    "theme": "entretien",
+    "sous_theme": "secret-statistique",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "« Qu'est-ce que le secret statistique, et quelles en sont les limites ? »",
+    "explication": "Le secret statistique interdit de communiquer des données individuelles et de les utiliser pour un contrôle fiscal ou une répression économique (délib. 76-50, art. 7, pour les enquêtes du Pays). La loi n° 51-711 du 7 juin 1951 s'applique dans son principe en PF (art. 9, TOM). Les règles de diffusion imposent au moins 3 unités par case et une dominance au plus égale à 85 %. Il existe un accès dérogatoire pour la recherche (art. 6 de la loi de 1951). Point non vérifié : l'applicabilité en PF des modifications postérieures de la loi de 1951.",
+    "points_cles": [
+      "Pas de communication de données individuelles",
+      "Pas d'usage à des fins de contrôle ou de répression",
+      "Fondements : délib. 76-50 et loi 51-711",
+      "Règles de diffusion (seuils)",
+      "Accès dérogatoire encadré pour la recherche"
+    ],
+    "erreurs_frequentes": [
+      "Confondre secret statistique et RGPD",
+      "Affirmer que toute la loi de 1951 consolidée s'applique en PF"
+    ],
+    "relances": [
+      "Comment le garantir techniquement ?",
+      "Un chercheur peut-il accéder aux données ?"
+    ],
+    "sources": [
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 7"
+      },
+      {
+        "titre": "Loi n° 51-711 du 7 juin 1951 sur l'obligation, la coordination et le secret en matière de statistiques (version consolidée au 23 avril 2020)",
+        "url": "https://isee.nc/sites/default/files/2025-11/loi-51-711-07061951.pdf",
+        "precision": "art. 6 et 9"
+      },
+      {
+        "titre": "ISPF - Répertoire territorial des entreprises (RTE) / numéro TAHITI",
+        "url": "https://ispf.pf/rte",
+        "precision": "règles de diffusion"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q038",
+    "theme": "entretien",
+    "sous_theme": "open-data",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "« L'ISPF et l'open data : quel constat, et que proposeriez-vous ? »",
+    "explication": "Constat au 30/11/2026 d'après le corpus : 15 jeux publiés sur data.gouv.fr, aucune API ; 111 jeux dans la rubrique « Chiffres détaillés » du site. Propositions (personnelles) : API REST ou SDMX documentée, formats ouverts (CSV, Parquet), métadonnées DCAT, automatisation des publications, accessibilité RGAA. Le tout dans le respect du secret statistique et du calendrier de diffusion.",
+    "points_cles": [
+      "Constat chiffré et daté",
+      "Propositions concrètes et réalistes",
+      "Respect du secret statistique",
+      "Accessibilité et formats ouverts",
+      "Automatisation de la diffusion"
+    ],
+    "erreurs_frequentes": [
+      "Citer des chiffres non datés",
+      "Proposer d'ouvrir des données individuelles"
+    ],
+    "relances": [
+      "Quel premier jeu de données ouvririez-vous en API ?",
+      "Quels risques pour le secret statistique ?"
+    ],
+    "sources": [
+      {
+        "titre": "data.gouv.fr - Organisation Institut de la statistique de la Polynésie française",
+        "url": "https://www.data.gouv.fr/fr/organizations/institut-de-la-statistique-de-la-polynesie-francaise/",
+        "precision": "organisation ISPF sur data.gouv.fr"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q039",
+    "theme": "entretien",
+    "sous_theme": "securite-donnees",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "« Comment protégez-vous des données confidentielles d'enquête dans un système d'information ? »",
+    "explication": "Moindre privilège (gestion des droits via l'annuaire), cloisonnement, chiffrement, journalisation, sauvegardes et plan de reprise. Pseudonymisation : par exemple, les noms ne sont pas enregistrés dans les fichiers du recensement. Registre des traitements et rôle du DPO de l'ISPF. Il faut relier ces mesures au secret statistique et à la confiance des répondants.",
+    "points_cles": [
+      "Moindre privilège et cloisonnement",
+      "Chiffrement et journalisation",
+      "Sauvegardes et PRA",
+      "Pseudonymisation et minimisation",
+      "DPO et registre des traitements"
+    ],
+    "erreurs_frequentes": [
+      "Réponse limitée au pare-feu",
+      "Oublier l'organisationnel (procédures, formation)"
+    ],
+    "relances": [
+      "Qui doit avoir accès aux données brutes ?",
+      "Comment auditer les accès ?"
+    ],
+    "sources": [
+      {
+        "titre": "ISPF - Fiche de poste « Technicien d'administration et d'exploitation des systèmes et réseaux » (poste 161 201, mise à jour 29/08/2024)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2025/06/FP_03_ISPF_161201_B_TECH_Technicien-dadministration-et-dexploitation-des-systemes-et-reseaux_29-08-2024-BAC.pdf",
+        "precision": "outils d'exploitation"
+      },
+      {
+        "titre": "ISPF - Protection des données (RGPD)",
+        "url": "https://ispf.pf/ispf/rgpd",
+        "precision": "DPO"
+      },
+      {
+        "titre": "ISPF - Recensement de la population 2027 (page enquête RP2027)",
+        "url": "https://ispf.pf/ispf/enquete/RP2027",
+        "precision": "RP 2027"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q040",
+    "theme": "entretien",
+    "sous_theme": "principes-statistique",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "« Citez des principes fondamentaux de la statistique officielle et dites comment un développeur contribue à les respecter. »",
+    "explication": "Les 10 principes fondamentaux de la statistique officielle de l'ONU (1994, confirmés par la résolution 68/261 de l'Assemblée générale en 2014) sont désormais cités dans les missions de l'ISPF. Ils portent notamment sur la pertinence, l'impartialité et l'égal accès, le professionnalisme, la transparence des méthodes et la confidentialité. Le développeur y contribue par la reproductibilité des traitements (code versionné), la diffusion simultanée pour tous, la sécurité et la confidentialité des données, la documentation des méthodes.",
+    "points_cles": [
+      "Principes de l'ONU (1994, AG 68/261 en 2014)",
+      "Cités dans les missions de l'ISPF",
+      "Impartialité, égal accès, confidentialité, transparence",
+      "Traduction technique concrète"
+    ],
+    "erreurs_frequentes": [
+      "Confondre avec le RGPD",
+      "Rester théorique, sans traduction technique"
+    ],
+    "relances": [
+      "Comment garantir l'indépendance professionnelle à l'ISPF ?"
+    ],
+    "sources": [
+      {
+        "titre": "UNSD - Principes fondamentaux de la statistique officielle",
+        "url": "https://unstats.un.org/fpos/",
+        "precision": "principes"
+      },
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 2 (missions)"
+      }
+    ],
+    "fiche": "ispf-13",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q041",
+    "theme": "entretien",
+    "sous_theme": "numerique-polynesie",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2004 (n° 38) : « Les technologies de l'information et de la communication constituent-elles une chance ou un danger pour la Polynésie ? »",
+    "explication": "Sujet idéal pour un ingénieur informaticien, à traiter comme une question de jury avec une problématique et deux temps. Chances : désenclavement des archipels, accès dématérialisé aux services publics, collecte et diffusion de données (par exemple la collecte sur tablette de l'ISPF), nouveaux emplois. Risques : fracture numérique territoriale et sociale, cybersécurité et protection des données, dépendance technologique. Conclure sur les conditions d'une « chance » : infrastructures, accessibilité, formation, sécurité. Rester factuel et ne citer que des données sourcées.",
+    "points_cles": [
+      "Problématique claire (chance sous conditions)",
+      "Prise en compte de la spécificité géographique (archipels)",
+      "Données et services publics numériques",
+      "Fracture numérique, cybersécurité, données personnelles",
+      "Ouverture sur le rôle de l'ingénieur du Pays"
+    ],
+    "erreurs_frequentes": [
+      "Réponse purement technophile",
+      "Oublier les archipels et l'égalité d'accès",
+      "Avancer des chiffres non vérifiés"
+    ],
+    "relances": [
+      "Comment garantir la sécurité des données publiques ?",
+      "Quels services publics numériser en priorité ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Interne et intégration (attachés 2001-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/interne-integration-sp91/",
+        "precision": "p. 3, n° 38"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'APF - Année 2025, fiche 3.6.1.10 ISPF",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6.1.10_EPA_ISPF_Institut_statistique.pdf",
+        "precision": "collecte sur tablettes"
+      }
+    ],
+    "fiche": "ann-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours interne / intégration d'attaché d'administration de la FPPF, voie générale",
+      "annee": 2004,
+      "epreuve": "Entretien avec le jury",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/entretien_avec_le_jury_par_voie_generale_2004-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q042",
+    "theme": "entretien",
+    "sous_theme": "egalite-acces-archipels",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Annale attaché 2004 (n° 42) : « Alors qu'ils sont répartis sur 118 îles et atolls, quels sont, selon vous, les conditions et les moyens pour offrir un égal accès de tous les citoyens à l'administration de la Polynésie française ? »",
+    "explication": "La réponse part du principe d'égalité devant le service public, puis de la contrainte géographique de l'éparpillement. Moyens : déconcentration des services dans les archipels, relais communaux, services en ligne et démarches dématérialisées (avec accompagnement des publics éloignés du numérique), applications fonctionnant hors connexion, accessibilité. Pour un ingénieur : concevoir des services numériques sobres, accessibles et utilisables avec une connexion faible.",
+    "points_cles": [
+      "Principe d'égalité devant le service public",
+      "Déconcentration et relais de proximité",
+      "Dématérialisation accompagnée, sans exclusion",
+      "Contraintes techniques : connectivité, hors ligne",
+      "Accessibilité"
+    ],
+    "erreurs_frequentes": [
+      "Tout miser sur le numérique",
+      "Ignorer les publics éloignés du numérique",
+      "Confondre déconcentration et décentralisation"
+    ],
+    "relances": [
+      "Différence entre déconcentration et décentralisation ?",
+      "Quel service en ligne vous paraît prioritaire ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Interne et intégration (attachés 2001-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/interne-integration-sp91/",
+        "precision": "p. 3, n° 42"
+      }
+    ],
+    "fiche": "ann-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours interne / intégration d'attaché d'administration de la FPPF, voie générale",
+      "annee": 2004,
+      "epreuve": "Entretien avec le jury",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/entretien_avec_le_jury_par_voie_generale_2004-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q043",
+    "theme": "entretien",
+    "sous_theme": "qualite-service-public",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2004 (n° 17) : « Les procédures administratives s'accommodent t-elle d'une démarche qualité ou bien cette dernière est-elle réservée à la sphère du secteur privé ? »",
+    "explication": "Thèse attendue : la démarche qualité est compatible avec l'administration, à condition de l'adapter au service public. Le but n'est pas le profit mais la satisfaction de l'usager, la continuité, l'égalité et l'adaptabilité (mutabilité). Exemples : délais de traitement, simplification et dématérialisation des démarches, indicateurs de performance. Limites : la légalité prime, et il faut éviter la « culture du chiffre ». Un développeur peut citer la qualité logicielle (tests, recette, documentation) et la qualité des données statistiques.",
+    "points_cles": [
+      "Compatibilité argumentée",
+      "Lien avec les principes du service public",
+      "Exemples concrets",
+      "Limites : légalité, égalité, risques du pilotage par indicateurs",
+      "Transposition au métier"
+    ],
+    "erreurs_frequentes": [
+      "Opposer caricaturalement public et privé",
+      "Oublier l'usager"
+    ],
+    "relances": [
+      "Comment mesurer la qualité d'un service public numérique ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Interne et intégration (attachés 2001-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/interne-integration-sp91/",
+        "precision": "p. 2, n° 17"
+      }
+    ],
+    "fiche": "ann-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours interne / intégration d'attaché d'administration de la FPPF, voie générale",
+      "annee": 2004,
+      "epreuve": "Entretien avec le jury",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/entretien_avec_le_jury_par_voie_generale_2004-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigee : énoncé rétabli mot pour mot selon ann-03 (orthographe d'origine))"
+  },
+  {
+    "id": "ent-q044",
+    "theme": "entretien",
+    "sous_theme": "modernisation-administration",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2004 (n° 43) : « Administration polynésienne : toujours plus ou toujours mieux ? »",
+    "explication": "Problématique : la qualité et l'efficience du service rendu plutôt que l'accroissement des moyens. Mobiliser : besoins de la population et des archipels, contraintes budgétaires, modernisation et transformation numérique, compétences des agents, évaluation des politiques publiques (rôle de la statistique publique). Prendre une position nuancée et argumentée.",
+    "points_cles": [
+      "Problématique explicite",
+      "Efficience et qualité du service",
+      "Contraintes budgétaires",
+      "Numérique comme levier, pas comme fin",
+      "Évaluation fondée sur des données"
+    ],
+    "erreurs_frequentes": [
+      "Discours anti-fonctionnaires",
+      "Réponse sans exemple polynésien"
+    ],
+    "relances": [
+      "Comment évaluer une politique publique ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Interne et intégration (attachés 2001-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/interne-integration-sp91/",
+        "precision": "p. 3, n° 43"
+      }
+    ],
+    "fiche": "ann-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours interne / intégration d'attaché d'administration de la FPPF, voie générale",
+      "annee": 2004,
+      "epreuve": "Entretien avec le jury",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/entretien_avec_le_jury_par_voie_generale_2004-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q045",
+    "theme": "entretien",
+    "sous_theme": "numerique-pacifique",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Annale attaché 2006 (n° 53) : « Avantages et inconvénients d'Internet pour les communautés du Pacifique ? »",
+    "explication": "Avantages : désenclavement, accès à l'information, à la formation et aux services, maintien du lien avec la diaspora, valorisation des langues et cultures, développement économique. Inconvénients : fracture d'accès (coût, couverture des îles), dépendance aux infrastructures et aux acteurs extérieurs, uniformisation culturelle, désinformation, cybermenaces. Conclure sur les politiques publiques : infrastructures, éducation numérique, contenus locaux.",
+    "points_cles": [
+      "Plan avantages / inconvénients équilibré",
+      "Dimension culturelle et identitaire",
+      "Accès et infrastructures dans des espaces insulaires",
+      "Sécurité et désinformation",
+      "Ouverture sur les politiques publiques"
+    ],
+    "erreurs_frequentes": [
+      "Réponse limitée à la Polynésie, alors que le sujet vise le Pacifique",
+      "Réponse technique sans dimension sociale"
+    ],
+    "relances": [
+      "Comment valoriser les langues polynésiennes en ligne ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Interne et intégration (attachés 2001-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/interne-integration-sp91/",
+        "precision": "p. 6, n° 53"
+      }
+    ],
+    "fiche": "ann-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours interne / intégration d'attaché d'administration de la FPPF (session février-mars 2006)",
+      "annee": 2006,
+      "epreuve": "Entretien avec le jury",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/Entretien_avec_le_jury_Attache_2006-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q046",
+    "theme": "entretien",
+    "sous_theme": "statistique-confiance",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2006 (question 12) : « Commentez cette citation : Il y a trois sortes de mensonges : les mensonges, les sacrés mensonges et les statistiques. Mark Twain »",
+    "explication": "Sujet très pertinent pour un candidat à l'ISPF. Reconnaître la part de vérité de la citation (une statistique peut être mal choisie, sortie de son contexte ou instrumentalisée), puis montrer comment la statistique officielle s'en prémunit : principes fondamentaux de l'ONU (impartialité, méthodes transparentes, égal accès), secret statistique, calendrier de diffusion, documentation des concepts (par exemple distinguer population municipale et population totale au recensement). Conclure sur le rôle du développeur : reproductibilité, traçabilité, diffusion égale.",
+    "points_cles": [
+      "Part de vérité reconnue",
+      "Garde-fous de la statistique officielle",
+      "Exemple de concept à préciser (population municipale / totale)",
+      "Rôle technique dans la confiance",
+      "Esprit critique"
+    ],
+    "erreurs_frequentes": [
+      "Défendre la statistique sans nuance",
+      "Ne pas faire le lien avec le poste visé"
+    ],
+    "relances": [
+      "Comment l'ISPF garantit-il son indépendance ?",
+      "Donnez un exemple de chiffre souvent mal interprété."
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Interne et intégration (attachés 2001-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/interne-integration-sp91/",
+        "precision": "p. 2, question 12"
+      },
+      {
+        "titre": "UNSD - Principes fondamentaux de la statistique officielle",
+        "url": "https://unstats.un.org/fpos/",
+        "precision": "principes"
+      },
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JORF 21/12/2022)",
+        "url": "https://ispf.pf/content/uploads/Decret_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_de_Polynesie_francaise_7ed43eca47.pdf",
+        "precision": "populations légales RP 2022"
+      }
+    ],
+    "fiche": "ann-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours interne / intégration d'attaché d'administration de la FPPF (session février-mars 2006)",
+      "annee": 2006,
+      "epreuve": "Entretien avec le jury",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/Entretien_avec_le_jury_Attache_2006-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q047",
+    "theme": "entretien",
+    "sous_theme": "administration-usagers",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2006 (n° 19) : « Comment doit-on concevoir les relations entre l'administration et les citoyens ? »",
+    "explication": "Axes attendus : principes du service public (égalité, continuité, adaptabilité), transparence et accès aux documents administratifs (le CRPA a été appliqué à un établissement du Pays par le Conseil d'État en 2025), écoute et simplification, protection des données personnelles, services en ligne accessibles avec maintien d'un accueil humain. Pour un agent : discrétion professionnelle, neutralité, sens du service.",
+    "points_cles": [
+      "Principes du service public",
+      "Transparence et accès aux documents",
+      "Simplification et numérique accessible",
+      "Protection des données",
+      "Obligations de l'agent"
+    ],
+    "erreurs_frequentes": [
+      "Réponse purement morale sans cadre juridique",
+      "Oublier les publics éloignés du numérique"
+    ],
+    "relances": [
+      "Un usager peut-il obtenir un document d'un établissement public du Pays ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Interne et intégration (attachés 2001-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/interne-integration-sp91/",
+        "precision": "p. 3, n° 19"
+      },
+      {
+        "titre": "Conseil d'État, 25 juin 2025, n° 478373, Office des postes et télécommunications de la PF",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-06-25/478373",
+        "precision": "CE 25/06/2025 n° 478373"
+      }
+    ],
+    "fiche": "ann-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours interne / intégration d'attaché d'administration de la FPPF (session février-mars 2006)",
+      "annee": 2006,
+      "epreuve": "Entretien avec le jury",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/Entretien_avec_le_jury_Attache_2006-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q048",
+    "theme": "entretien",
+    "sous_theme": "defis-administration",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Annale attaché 2006 (n° 17) : « Quels sont les défis que doit relever l'administration aujourd'hui ? »",
+    "explication": "Sujet à actualiser au 2026 : transformation numérique et cybersécurité, protection des données, égalité d'accès dans les archipels, attractivité et compétences des agents (recrutement sur poste profilé), contraintes budgétaires, évaluation des politiques publiques grâce à la donnée. Le candidat hiérarchise trois défis et relie chacun à son futur métier.",
+    "points_cles": [
+      "Hiérarchisation de 2 ou 3 défis",
+      "Ancrage polynésien",
+      "Numérique, données et cybersécurité",
+      "Ressources humaines et compétences",
+      "Lien avec le poste"
+    ],
+    "erreurs_frequentes": [
+      "Liste sans hiérarchie",
+      "Défis génériques, non polynésiens"
+    ],
+    "relances": [
+      "Lequel de ces défis concerne directement l'ISPF ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Interne et intégration (attachés 2001-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/interne-integration-sp91/",
+        "precision": "p. 3, n° 17"
+      }
+    ],
+    "fiche": "ann-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours interne / intégration d'attaché d'administration de la FPPF (session février-mars 2006)",
+      "annee": 2006,
+      "epreuve": "Entretien avec le jury",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/Entretien_avec_le_jury_Attache_2006-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q049",
+    "theme": "entretien",
+    "sous_theme": "indicateurs-developpement",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2000, spécialité statisticien-économiste (n° 13) : « Les indicateurs économiques suffisent-ils à mesurer le développement ? »",
+    "explication": "Montrer l'utilité des indicateurs économiques (PIB, prix, emploi, produits notamment par l'ISPF : indicateurs, comptes, enquêtes) et leurs limites : ils ne mesurent ni les inégalités, ni le bien-être, ni l'environnement, ni l'économie non marchande, importante en PF. Évoquer des indicateurs complémentaires (pauvreté, santé, éducation, environnement) et l'enjeu de produire des données à l'échelle des archipels. Conclure sur le rôle de la statistique publique dans l'aide à la décision.",
+    "points_cles": [
+      "Utilité des indicateurs économiques",
+      "Limites : inégalités, environnement, non-marchand",
+      "Indicateurs complémentaires",
+      "Spécificités polynésiennes",
+      "Rôle de l'ISPF"
+    ],
+    "erreurs_frequentes": [
+      "Rejeter le PIB en bloc",
+      "Oublier les données infra-territoriales"
+    ],
+    "relances": [
+      "Quels indicateurs l'ISPF publie-t-il ?",
+      "Comment mesurer la pauvreté ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Externe 2 (attachés, spécialité statisticien : 1999-2011) dont « entretien avec le jury spécialité statisticien 2000 » et « Entretien avec le jury 2005 »",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/externe-695/",
+        "precision": "p. 2, n° 13"
+      },
+      {
+        "titre": "Délibération n° 76-50 du 9 juillet 1976 portant création de l'Institut de la statistique de la Polynésie française (version consolidée en vigueur au 07/07/2025)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=207041",
+        "precision": "art. 2 (missions)"
+      }
+    ],
+    "fiche": "ann-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours externe d'attaché d'administration de la FPPF, spécialité statisticien-économiste",
+      "annee": 2000,
+      "epreuve": "Épreuve d'entretien avec le jury – Sujets",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/entretien_avec_le_jury_specialite_statisticien_2000-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q050",
+    "theme": "entretien",
+    "sous_theme": "question-piege",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2000 (n° 11), transposée par le candidat : « Y a-t'il trop de fonctionnaires ? Quelles sont, selon vous, les principales qualités demandées à un attaché d'administration ? » Comment y répondre, et comment adapter la seconde partie à un ingénieur ?",
+    "explication": "Question piège classique : ne pas répondre par oui ou non. Le nombre de fonctionnaires dépend des missions confiées, des besoins de la population (dispersion géographique) et des moyens budgétaires ; l'enjeu est l'adéquation entre missions, compétences et organisation. Seconde partie, transposée à l'ingénieur : compétence technique, capacité de conception et de pilotage, sens du service public, respect des obligations (neutralité, discrétion, obéissance), capacité d'adaptation et de transmission (statut particulier, art. 2 : les ingénieurs peuvent diriger un service).",
+    "points_cles": [
+      "Refus du oui/non, raisonnement sur missions et besoins",
+      "Contexte polynésien (archipels)",
+      "Qualités du cadre : technique, pilotage, service public, déontologie",
+      "Transposition explicite à l'ingénieur"
+    ],
+    "erreurs_frequentes": [
+      "Répondre « oui » à un jury de fonctionnaires, ou « non » sans argument",
+      "Recycler la question d'attaché sans l'adapter"
+    ],
+    "relances": [
+      "Faut-il externaliser l'informatique de l'administration ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Externe 2 (attachés, spécialité statisticien : 1999-2011) dont « entretien avec le jury spécialité statisticien 2000 » et « Entretien avec le jury 2005 »",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/externe-695/",
+        "precision": "p. 2, n° 11"
+      },
+      {
+        "titre": "Délibération n° 95-230 AT du 14 décembre 1995 portant statut particulier du cadre d'emplois des ingénieurs de la FPPF (version en vigueur au 01/05/2026, PDF consolidé LexPol)",
+        "url": "https://lexpol.cloud.pf/LexpolAfficheTexte.php?texte=182150",
+        "precision": "art. 2"
+      }
+    ],
+    "fiche": "ann-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours externe d'attaché d'administration de la FPPF, spécialité statisticien-économiste",
+      "annee": 2000,
+      "epreuve": "Épreuve d'entretien avec le jury – Sujets",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/entretien_avec_le_jury_specialite_statisticien_2000-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigee : énoncé rétabli mot pour mot selon ann-03 (orthographe d'origine))"
+  },
+  {
+    "id": "ent-q051",
+    "theme": "entretien",
+    "sous_theme": "mesure-pauvrete",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "Annale attaché 2005 (liste « Questions pour l'épreuve d'admission », page tamponnée ISPF) : « La mesure de la pauvreté »",
+    "explication": "Distinguer les approches : pauvreté monétaire relative (seuil défini par rapport au revenu médian), conditions de vie et privations, pauvreté ressentie. Besoins en données : enquêtes auprès des ménages (budget des familles), données administratives. Limites : non-marchand, autoconsommation, solidarités familiales, écarts entre archipels. Rôle de l'ISPF : produire des indicateurs comparables et documentés, en respectant le secret statistique. Ne citer aucun chiffre non vérifié.",
+    "points_cles": [
+      "Plusieurs approches de la pauvreté",
+      "Sources de données (enquêtes ménages)",
+      "Spécificités polynésiennes",
+      "Limites méthodologiques",
+      "Rôle de la statistique publique"
+    ],
+    "erreurs_frequentes": [
+      "Une seule définition présentée comme évidente",
+      "Chiffres inventés"
+    ],
+    "relances": [
+      "Quelle enquête de l'ISPF permet de mesurer le niveau de vie ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Externe (attachés, spécialité gestionnaire : 2003-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/externe-sp693/",
+        "precision": "p. 2"
+      }
+    ],
+    "fiche": "ann-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours d'attaché d'administration de la FPPF (fichier commun spécialités statisticien et gestionnaire)",
+      "annee": 2005,
+      "epreuve": "Entretien avec le jury – Questions pour l'épreuve d'admission (actualité économique de la PF)",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/Entretien_avec_le_jury_-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q052",
+    "theme": "entretien",
+    "sous_theme": "isolement-geographique",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2006 (question 4) : « L'isolement géographique de la Polynésie : atout ou handicap ? »",
+    "explication": "Handicaps : coûts de transport et d'importation, dépendance, accès aux services dans les archipels, vulnérabilité des approvisionnements et des réseaux (câbles). Atouts : environnement préservé, identité culturelle forte, attractivité touristique, espace maritime. Le numérique atténue certains handicaps (télé-services, télétravail) mais crée des dépendances aux infrastructures. Conclure de façon nuancée, en fonction des politiques publiques.",
+    "points_cles": [
+      "Plan dialectique",
+      "Exemples économiques et sociaux",
+      "Rôle du numérique et dépendance aux infrastructures",
+      "Conclusion nuancée"
+    ],
+    "erreurs_frequentes": [
+      "Réponse uniquement touristique",
+      "Oublier les archipels éloignés"
+    ],
+    "relances": [
+      "Comment le numérique peut-il réduire l'isolement des archipels ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Interne et intégration (attachés 2001-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/interne-integration-sp91/",
+        "precision": "p. 1, question 4"
+      }
+    ],
+    "fiche": "ann-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours interne / intégration d'attaché d'administration de la FPPF (session février-mars 2006)",
+      "annee": 2006,
+      "epreuve": "Sujets pour l'oral du concours d'attaché (question tirée au sort)",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/Entretien_avec_le_jury_Attache_2006-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q053",
+    "theme": "entretien",
+    "sous_theme": "limites-numerisation",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Annale CSAD (examen professionnel, au titre de 2019) : « Quelles sont les limites de la numérisation de la fonction publique ? »",
+    "explication": "Sujet issu d'un examen professionnel administratif, utile pour un ingénieur. Limites : fracture numérique (publics éloignés, couverture des archipels), cybersécurité et incidents de données (la DSI du Pays a géré 5 incidents en 2025), protection des données personnelles, coûts et dette technique, dépendance aux prestataires, conduite du changement auprès des agents, risque de déshumanisation du service. Conclure : un numérique inclusif, sécurisé et accompagné.",
+    "points_cles": [
+      "Fracture numérique et égalité d'accès",
+      "Sécurité et données personnelles",
+      "Coûts, dette technique, dépendance",
+      "Conduite du changement",
+      "Maintien d'un accueil humain"
+    ],
+    "erreurs_frequentes": [
+      "Réponse uniquement technique",
+      "Nier les apports de la numérisation"
+    ],
+    "relances": [
+      "Comment concilier dématérialisation et égalité d'accès ?"
+    ],
+    "sources": [
+      {
+        "titre": "CSAD – Série de questions (sessions 2010-2024, 24 p.)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf",
+        "precision": "p. 22-23, Q4"
+      },
+      {
+        "titre": "Rapport du Président 2025 – 4.2 Système d'information",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/04.2_Systeme_information.pdf",
+        "precision": "système d'information"
+      }
+    ],
+    "fiche": "ann-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) de la FPPF",
+      "annee": "Au titre de 2019 (épreuve du 14 décembre 2021)",
+      "epreuve": "Série de questions relatives à l'organisation administrative, la fonction publique et les règles budgétaires et comptables (2 h, coef. 2)",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "ent-q054",
+    "theme": "entretien",
+    "sous_theme": "management",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "ouverte",
+    "enonce": "Annale CSAD (examen professionnel, au titre de 2019) : « Peut-on considérer la notation et l'avancement comme des outils de management ? »",
+    "explication": "La notation (délibération n° 95-221 AT) et l'avancement sont d'abord des outils statutaires de gestion de carrière, mais ils peuvent servir au management : entretien annuel, fixation d'objectifs, reconnaissance, motivation. Limites : marges de manœuvre réduites, risque de notation uniforme, poids de l'ancienneté. Un cadre doit en faire un vrai moment de dialogue professionnel. Sujet d'examen administratif, transposable aux questions d'encadrement posées à un ingénieur.",
+    "points_cles": [
+      "Nature statutaire de la notation et de l'avancement",
+      "Usage managérial : objectifs, dialogue, reconnaissance",
+      "Limites",
+      "Posture du cadre évaluateur"
+    ],
+    "erreurs_frequentes": [
+      "Confondre notation et sanction",
+      "Ignorer les limites statutaires"
+    ],
+    "relances": [
+      "Comment conduire un entretien d'évaluation difficile ?"
+    ],
+    "sources": [
+      {
+        "titre": "CSAD – Série de questions (sessions 2010-2024, 24 p.)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf",
+        "precision": "p. 22-23, Q2"
+      },
+      {
+        "titre": "Statut général de la fonction publique de la Polynésie française – Tome I : Dispositions générales (délib. n° 95-215 AT modifiée ; délib. n° 95-221 AT notation ; n° 95-222 AT discipline ; n° 95-224 AT cumuls ; n° 2004-15 APF agents non titulaires…)",
+        "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2026/06/TOME-I_-Dispositions-generales.pdf",
+        "precision": "délib. 95-221 AT (notation)"
+      }
+    ],
+    "fiche": "ann-03",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Examen professionnel de conseiller des services administratifs (CSAD) de la FPPF",
+      "annee": "Au titre de 2019 (épreuve du 14 décembre 2021)",
+      "epreuve": "Série de questions relatives à l'organisation administrative, la fonction publique et les règles budgétaires et comptables (2 h, coef. 2)",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2023/03/CSAD_Serie-de-questions.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  }
+]

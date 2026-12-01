@@ -1,0 +1,5 @@
+*
+!app/
+!questions/*.json
+!cours/*.md
+!cours/img/

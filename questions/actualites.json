@@ -1,0 +1,1427 @@
+[
+  {
+    "id": "actu-q001",
+    "theme": "actualites",
+    "sous_theme": "scission-tavini",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Début avril 2026, des représentants (15 selon l'article du 09/04/2026, 14 selon d'autres décomptes) quittent le groupe Tavini à l'Assemblée de la Polynésie française. Quel groupe créent-ils le 7 avril 2026, et qui le préside ?",
+    "propositions": [
+      "A Here ia Porinetia, présidé par Antony Géros",
+      "A Fano Ti'a, présidé par Tematai Le Gayic",
+      "Tapura Huiraatira, présidé par Édouard Fritch",
+      "A Fano Ti'a, présidé par Oscar Temaru"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Le groupe A Fano Ti'a est créé officiellement le 7 avril 2026 par les élus démissionnaires du Tavini (15 selon l'article du 09/04/2026 ; le décompte varie entre 14 et 15) ; il est présidé par Tematai Le Gayic, ancien député (article LNC/AFP du 09/04/2026). Oscar Temaru préside le groupe Tavini, dont il a reçu les démissions le 2 avril ; Antony Géros est le numéro 2 du Tavini et président de l'APF ; le Tapura et A Here ia Porinetia sont des formations autonomistes d'opposition.",
+    "erreurs_frequentes": [
+      "Attribuer A Fano Ti'a à Temaru, alors qu'il s'est formé contre la direction du Tavini.",
+      "Confondre avec les groupes autonomistes."
+    ],
+    "sources": [
+      {
+        "titre": "Articles LNC/AFP/Outremers 360 sur la scission du Tavini (avril 2026) et la décolonisation (sept.-oct. 2026)",
+        "url": "https://www.lnc.nc/article/polynesie-les-dissidents-du-parti-independantiste-tavini-creent-un-groupe-a-l-assemblee",
+        "precision": "article du 09/04/2026 : création du groupe le 07/04, 15 élus"
+      }
+    ],
+    "fiche": "actu-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigée : énoncé et explication : nombre de démissionnaires présenté comme divergent (14/15))"
+  },
+  {
+    "id": "actu-q002",
+    "theme": "actualites",
+    "sous_theme": "scission-tavini",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Depuis la scission d'avril 2026, le Tavini Huiraatira conserve la majorité absolue à l'Assemblée de la Polynésie française grâce à la prime majoritaire obtenue en 2023.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Le Tavini avait obtenu 38 sièges sur 57 aux territoriales de 2023. Après le départ de 15 élus vers A Fano Ti'a (7 avril 2026), il n'en compte plus que 22 sur 57 et perd la majorité absolue (29 sièges). La prime majoritaire joue au moment de l'élection, elle ne protège pas d'une scission ultérieure. Les sources varient entre 22 et 23 sièges selon la date (14 puis 15 démissionnaires).",
+    "erreurs_frequentes": [
+      "Croire que la prime majoritaire garantit la majorité pour toute la mandature."
+    ],
+    "sources": [
+      {
+        "titre": "Articles LNC/AFP/Outremers 360 sur la scission du Tavini (avril 2026) et la décolonisation (sept.-oct. 2026)",
+        "url": "https://www.lnc.nc/article/polynesie-les-dissidents-du-parti-independantiste-tavini-creent-un-groupe-a-l-assemblee",
+        "precision": "article du 09/04/2026 : Tavini à 22 sièges sur 57"
+      }
+    ],
+    "fiche": "actu-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q003",
+    "theme": "actualites",
+    "sous_theme": "scission-tavini",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Expliquez les causes de la crise au sein du Tavini Huiraatira au printemps 2026 (situation au 30/11/2026).",
+    "explication": "Déclencheur : des municipales de mars 2026 décevantes pour le Tavini (perte de Paea par Antony Géros, réélection de Temaru à Faa'a avec moins de voix). Le 27 mars, sur Radio1, Moetai Brotherson dénonce des « erreurs stratégiques » et se dit prêt à démissionner si le parti le demande ; réunion de crise le 28 mars à Faa'a, sans démission ni motion de censure. Fond du désaccord : la stratégie d'accession à l'indépendance et l'exploitation des ressources marines (fonds marins), sur laquelle Brotherson se dit « non négociable ». Issue : départ de 15 élus le 2 avril (14 selon certains décomptes), groupe A Fano Ti'a le 7 avril. La fracture se prolonge à l'automne 2026 autour du projet de déclaration unilatérale d'indépendance porté par Temaru, que Brotherson rejette.",
+    "points_cles": [
+      "Déclencheur : échec municipal de mars 2026",
+      "Désaccord sur la stratégie d'indépendance",
+      "Désaccord sur les ressources marines / fonds marins",
+      "Dates : 28/03 réunion de crise, 02/04 démissions, 07/04 A Fano Ti'a",
+      "Prolongement : déclaration unilatérale d'indépendance (sept.-oct. 2026)",
+      "Exposé neutre, sans prise de parti"
+    ],
+    "relances": [
+      "Le président de la PF peut-il gouverner sans son parti ?",
+      "Quel lien avec la politique de protection de l'océan ?"
+    ],
+    "sources": [
+      {
+        "titre": "Polynésie : le parti indépendantiste se déchire après l'échec des municipales",
+        "url": "https://www.lnc.nc/article/pacifique/polynesie-francaise/politique/polynesie-le-parti-independantiste-se-dechire-apres-l-echec-des-municipales",
+        "precision": "réunion du 28/03/2026, désaccords"
+      },
+      {
+        "titre": "Articles LNC/AFP/Outremers 360 sur la scission du Tavini (avril 2026) et la décolonisation (sept.-oct. 2026)",
+        "url": "https://www.lnc.nc/article/polynesie-les-dissidents-du-parti-independantiste-tavini-creent-un-groupe-a-l-assemblee",
+        "precision": "article du 09/04/2026"
+      },
+      {
+        "titre": "Avenir institutionnel de la Polynésie : les élus seront conviés à Paris avant la fin de l'année, sans l'ONU",
+        "url": "https://www.lnc.nc/article/avenir-institutionnel-de-la-polynesie-les-elus-seront-convies-a-paris-avant-la-fin-de-l-annee-sans-l-onu",
+        "precision": "positions d'octobre 2026"
+      }
+    ],
+    "fiche": "actu-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigée : démissionnaires 14/15 signalé)"
+  },
+  {
+    "id": "actu-q004",
+    "theme": "actualites",
+    "sous_theme": "majorite-relative",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le gouvernement Brotherson ne dispose plus que d'une majorité relative depuis avril 2026. Quelles conséquences pour l'action publique et pour un service comme l'ISPF ?",
+    "explication": "Conséquences politiques : nécessité de composer avec A Fano Ti'a, proche du président, et de négocier texte par texte (lois du pays, collectifs, BP 2027) ; risque d'une motion de défiance selon les alliances entre Tavini « orthodoxe » et autonomistes ; réformes ralenties ou défaites (réforme du RNS adoptée le 08/01/2026 puis abrogée le 07/05/2026). L'IEOM cite la scission parmi les facteurs d'incertitude économique de 2026. Pour l'administration : la continuité du service public est assurée ; un service statistique doit continuer à produire des données fiables et neutres, utiles à tous les décideurs. Le candidat expose sans prendre parti.",
+    "points_cles": [
+      "Majorité relative : 22 sièges Tavini sur 57 (23 selon certaines sources, avril 2026)",
+      "Négociation au cas par cas, budgets plus difficiles à adopter",
+      "Risque de motion de défiance",
+      "Exemple : RNS adopté puis abrogé (janv./mai 2026)",
+      "Incertitude économique relevée par l'IEOM",
+      "Continuité du service public et neutralité du fonctionnaire / de la statistique"
+    ],
+    "relances": [
+      "Qu'est-ce qu'une motion de défiance constructive ?",
+      "Comment restez-vous neutre si un élu vous demande un chiffre favorable ?"
+    ],
+    "erreurs_frequentes": [
+      "Prendre parti pour un camp politique.",
+      "Confondre majorité relative et chute du gouvernement."
+    ],
+    "sources": [
+      {
+        "titre": "Articles LNC/AFP/Outremers 360 sur la scission du Tavini (avril 2026) et la décolonisation (sept.-oct. 2026)",
+        "url": "https://www.lnc.nc/article/polynesie-les-dissidents-du-parti-independantiste-tavini-creent-un-groupe-a-l-assemblee",
+        "precision": "Tavini à 22 sièges"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "facteurs d'incertitude 2026 ; RNS"
+      }
+    ],
+    "fiche": "actu-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigée : sièges Tavini 22/23 signalé)"
+  },
+  {
+    "id": "actu-q005",
+    "theme": "actualites",
+    "sous_theme": "positions-politiques",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "À l'automne 2026, quelle est la position du président Moetai Brotherson sur le projet de déclaration unilatérale d'indépendance porté par Oscar Temaru ?",
+    "propositions": [
+      "Il le soutient et l'a présenté à l'ONU",
+      "Il le rejette et privilégie un dialogue de décolonisation menant à un référendum « sans issue prédéterminée »",
+      "Il propose de le soumettre au vote de l'APF avant la fin 2026",
+      "Il s'abstient de toute prise de position"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Brotherson rejette la déclaration unilatérale d'indépendance (qu'il qualifie de « surréaliste » début septembre, puis écarte le 14-15 octobre 2026), alors que Temaru lance une pétition. À l'ONU début octobre 2026, il demande au contraire un dialogue fondé sur le droit international et un référendum « sans issue prédéterminée ». Il ne s'agit ni d'un soutien, ni d'un vote à l'APF, ni d'un silence.",
+    "erreurs_frequentes": [
+      "Assimiler le président à la ligne de la direction du Tavini (Temaru)."
+    ],
+    "sources": [
+      {
+        "titre": "Avenir institutionnel de la Polynésie : les élus seront conviés à Paris avant la fin de l'année, sans l'ONU",
+        "url": "https://www.lnc.nc/article/avenir-institutionnel-de-la-polynesie-les-elus-seront-convies-a-paris-avant-la-fin-de-l-annee-sans-l-onu",
+        "precision": "article sur l'annonce du 14/10/2026 et la pétition Temaru"
+      },
+      {
+        "titre": "French Polynesia demands UN start independence process from France",
+        "url": "https://nit.com.au/13-10-2026/26919/french-polynesia-demands-the-un-start-the-independence-process-from-france",
+        "precision": "discours de Brotherson à l'ONU, octobre 2026"
+      }
+    ],
+    "fiche": "actu-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q006",
+    "theme": "actualites",
+    "sous_theme": "papeete",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Qui a remporté la mairie de Papeete au second tour des municipales de mars 2026 ?",
+    "propositions": [
+      "Tematai Le Gayic",
+      "Michel Buillard",
+      "Rémy Brillant",
+      "René Temeharo"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Rémy Brillant, dauphin du maire sortant Michel Buillard, l'emporte au second tour avec 43,44 % et 25 sièges. Tematai Le Gayic (23,34 %, 4 sièges) et René Temeharo (22,19 %, 4 sièges) sont battus. Michel Buillard ne conduisait pas de liste : il figurait en 9e position sur la liste Brillant.",
+    "erreurs_frequentes": [
+      "Croire que Michel Buillard s'est représenté comme tête de liste.",
+      "Confondre les scores du 1er tour (Brillant 37,15 %) et du 2nd tour (43,44 %)."
+    ],
+    "sources": [
+      {
+        "titre": "Municipales 2026 en Polynésie : Rémy Brillant confirmé à Papeete, renouveau à Papara et dans le sud de Tahiti",
+        "url": "https://outremers360.com/bassin-pacifique-appli/municipales-2026-en-polynesie-remy-brillant-confirme-a-papeete-renouveau-a-papara-et-dans-le-sud-de-tahiti",
+        "precision": "résultats du 2nd tour à Papeete"
+      },
+      {
+        "titre": "Municipales 2026 en Polynésie : prime aux sortants, recul indépendantiste et participation en hausse",
+        "url": "https://outremers360.com/bassin-pacifique-appli/municipales-2026-en-polynesie-prime-aux-sortants-recul-independantiste-et-participation-en-hausse",
+        "precision": "scores du 1er tour"
+      }
+    ],
+    "fiche": "actu-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q007",
+    "theme": "actualites",
+    "sous_theme": "paea",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Aux municipales de mars 2026, Antony Géros, numéro 2 du Tavini et président de l'Assemblée de la Polynésie française, a été battu à Paea.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. À Paea, Antony Géros est battu par l'autonomiste Tepuarauri Teriitahi (52,5 %). Ce revers symbolique, avec la réélection plus étroite d'Oscar Temaru à Faa'a, a précipité la crise interne du Tavini (voir actu-01).",
+    "sources": [
+      {
+        "titre": "Municipales 2026 en Polynésie : prime aux sortants, recul indépendantiste et participation en hausse",
+        "url": "https://outremers360.com/bassin-pacifique-appli/municipales-2026-en-polynesie-prime-aux-sortants-recul-independantiste-et-participation-en-hausse",
+        "precision": "Paea : Géros battu par T. Teriitahi"
+      }
+    ],
+    "fiche": "actu-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q008",
+    "theme": "actualites",
+    "sous_theme": "lecture-politique",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Que retenez-vous des élections municipales de mars 2026 en Polynésie française ?",
+    "explication": "Scrutin des 15 et 22 mars 2026. Lecture d'Outremers 360 : « prime aux sortants, recul indépendantiste et participation en hausse » (54,17 % à 17 h au 1er tour contre 38,73 % en 2020, année du Covid). Nombreux maires réélus dès le 1er tour (Fritch à Pirae, Lissant à Punaauia, Temaru à Faa'a, Tong Sang à Bora Bora…). Revers du Tavini : perte de Paea par Antony Géros. À Papeete, Rémy Brillant succède à Michel Buillard. Conséquence : décalage entre un ancrage communal plutôt autonomiste et la majorité territoriale indépendantiste de 2023, et déclenchement de la crise du Tavini puis de la scission d'avril 2026. Résultats publiés sous réserve des recours.",
+    "points_cles": [
+      "Dates : 15 et 22 mars 2026",
+      "Prime aux sortants",
+      "Recul indépendantiste (Paea perdue par Géros)",
+      "Participation en hausse par rapport à 2020",
+      "Lien avec la scission du Tavini (avril 2026)",
+      "Prudence : recours possibles, neutralité"
+    ],
+    "relances": [
+      "Pourquoi comparer à 2020 est-il délicat ?",
+      "Quel lien entre scrutin municipal et stabilité du gouvernement du Pays ?"
+    ],
+    "erreurs_frequentes": [
+      "Comparer la participation sans signaler l'effet Covid de 2020."
+    ],
+    "sources": [
+      {
+        "titre": "Municipales 2026 en Polynésie : prime aux sortants, recul indépendantiste et participation en hausse",
+        "url": "https://outremers360.com/bassin-pacifique-appli/municipales-2026-en-polynesie-prime-aux-sortants-recul-independantiste-et-participation-en-hausse",
+        "precision": "synthèse du scrutin, participation, réélus"
+      },
+      {
+        "titre": "Municipales 2026 en Polynésie : Rémy Brillant confirmé à Papeete, renouveau à Papara et dans le sud de Tahiti",
+        "url": "https://outremers360.com/bassin-pacifique-appli/municipales-2026-en-polynesie-remy-brillant-confirme-a-papeete-renouveau-a-papara-et-dans-le-sud-de-tahiti",
+        "precision": "2nd tour"
+      },
+      {
+        "titre": "Polynésie : le parti indépendantiste se déchire après l'échec des municipales",
+        "url": "https://www.lnc.nc/article/pacifique/polynesie-francaise/politique/polynesie-le-parti-independantiste-se-dechire-apres-l-echec-des-municipales",
+        "precision": "lien avec la crise du Tavini"
+      }
+    ],
+    "fiche": "actu-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q009",
+    "theme": "actualites",
+    "sous_theme": "communes-statistique",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Après les municipales de 2026, de nombreux exécutifs communaux sont installés ou reconduits. En quoi les communes sont-elles des partenaires d'un institut statistique comme l'ISPF ?",
+    "explication": "Les communes sont à la fois productrices et utilisatrices de données : elles tiennent l'état civil (naissances, décès, mariages), source du bilan démographique annuel de l'ISPF ; elles sont destinataires des fiches géographiques et données communales de l'ISPF pour piloter leurs politiques (équipements, eau, déchets). Leurs compétences ont été élargies (LO n° 2019-706, LO n° 2026-6 du 7 janvier 2026 sur l'article 43 II), ce qui accroît leurs besoins de données locales.",
+    "points_cles": [
+      "État civil communal = source du bilan démographique",
+      "Utilisatrices des données communales",
+      "Données communales / fiches géographiques ISPF",
+      "Compétences élargies (LO 2026-6 du 07/01/2026, art. 43 II)"
+    ],
+    "relances": [
+      "Quelles données diffuseriez-vous en priorité aux nouveaux maires ?"
+    ],
+    "sources": [
+      {
+        "titre": "Bilan démographique 2025 - Une population stable et vieillissante (Points Études et Bilans n° 1536)",
+        "url": "https://www.tntvnews.pf/tntv/wp-content/uploads/2026/07/1536_Bilan_demographique_2025_f586c2eb12.pdf",
+        "precision": "bilan démographique 2025 (état civil)"
+      },
+      {
+        "titre": "Rapport du Président de la PF à l'APF - Année 2025 : 1.1.1 Bilan ministériel de la Présidence",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.1.1_Bilan_PR.pdf",
+        "precision": "LO n° 2026-6 du 7 janvier 2026"
+      }
+    ],
+    "fiche": "actu-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q010",
+    "theme": "actualites",
+    "sous_theme": "notation",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "En juin 2026, l'agence S&P a modifié la note de la Polynésie française. Laquelle de ces affirmations est exacte ?",
+    "propositions": [
+      "La note est abaissée à A en raison du choc pétrolier",
+      "La note est relevée à A+, meilleure note depuis 2000",
+      "La note est maintenue à A+ avec perspective négative liée à la scission du Tavini",
+      "La note est relevée à AA, au niveau de l'État"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "En juin 2026, S&P relève la note de la PF à A+, sa meilleure note depuis 2000, en raison notamment de la transparence financière et du Code des finances publiques (IEOM). Il ne s'agit ni d'une dégradation, ni d'un maintien, ni d'un alignement sur l'État.",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "finances publiques, notation S&P juin 2026"
+      }
+    ],
+    "fiche": "actu-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q011",
+    "theme": "actualites",
+    "sous_theme": "compte-administratif",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon les publications du Pays et de l'IEOM, quelle combinaison décrit le mieux la situation financière du Pays à fin 2025 (compte administratif 2025 approuvé en juin 2026) ?",
+    "propositions": [
+      "Résultat de 28,2 Md F.CFP et dette d'environ 144 Md F.CFP",
+      "Déficit de 28,2 Md F.CFP et dette d'environ 154 Md F.CFP",
+      "Résultat de 6,9 Md F.CFP et dette d'environ 238 Md F.CFP",
+      "Résultat de 24,9 Md F.CFP et dette d'environ 185 Md F.CFP"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Le CA 2025, approuvé par les délibérations n° 2026-45 à 2026-48 APF des 25 et 26 juin 2026, affiche un résultat de l'exercice de 28,2 Md F.CFP (réserves de 24,9 Md mobilisables pour les collectifs 2026). La dette est ramenée à 144 Md F.CFP fin 2025 (154 Md fin 2023). 6,9 Md est le montant du collectif « hydrocarbures » de mars 2026 selon l'IEOM (5,9 Md selon l'AFP), 238,72 Md le BP 2026 et 185,7 Md sa section de fonctionnement.",
+    "erreurs_frequentes": [
+      "Confondre le montant du BP 2026 (238,72 Md) avec la dette.",
+      "Confondre réserves (24,9 Md) et résultat (28,2 Md)."
+    ],
+    "sources": [
+      {
+        "titre": "Présentation du compte administratif 2025 (Publication n° 06)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/08/Brochure-info-CA-2025_VF-1.pdf",
+        "precision": "résultat de l'exercice, réserves, délibérations 2026-45 à 48"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "dette fin 2025"
+      },
+      {
+        "titre": "Brochure d'information financière - Budget 2026 (Publication n° 05)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/02/brochure-dinfo-financiere-BP-2026.pdf",
+        "precision": "BP 2026"
+      }
+    ],
+    "fiche": "actu-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigée : collectif 6,9/5,9 Md signalé)"
+  },
+  {
+    "id": "actu-q012",
+    "theme": "actualites",
+    "sous_theme": "choc-petrolier",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Comment le Pays a-t-il amorti le choc pétrolier de 2026, et à quel prix pour ses finances ?",
+    "explication": "Choc : après le déclenchement du conflit au Moyen-Orient le 28/02/2026, le Brent passe d'environ 70 $ à un pic de 106,5 $. Réponse : collectif budgétaire de mars 2026 (6,9 Md F.CFP selon l'IEOM, dont 3,5 Md pour le Fonds de régulation des prix des hydrocarbures ; l'AFP évoquait 5,9 Md au stade du Conseil des ministres), financé par les marges dégagées (CA 2025 : réserves de 24,9 Md) ; prix administrés des carburants. Coût : selon l'IEOM, la crise pourrait conduire à reconsidérer la trajectoire de désendettement (dette ramenée à 144 Md fin 2025) pour soutenir emploi et ménages. Contexte politique : majorité relative depuis avril 2026, qui complique l'adoption des collectifs et du BP 2027.",
+    "points_cles": [
+      "Brent ~70 $ → pic 106,5 $ après le 28/02/2026",
+      "Collectif de mars 2026, part FRPH 3,5 Md (montant total 6,9 ou 5,9 Md selon la source)",
+      "Financement par les marges du CA 2025",
+      "Arbitrage soutien aux ménages / désendettement (IEOM)",
+      "Contrainte politique de la majorité relative"
+    ],
+    "relances": [
+      "Qu'est-ce qu'un collectif budgétaire ?",
+      "Quels indicateurs statistiques suivriez-vous pour mesurer l'effet sur les ménages ?"
+    ],
+    "erreurs_frequentes": [
+      "Donner un montant unique du collectif sans signaler la divergence 6,9 / 5,9 Md."
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président à l'APF 2025 : 2. Situation économique, sociale et financière",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/02_Situation_economique_sociale_financiere.pdf",
+        "precision": "choc pétrolier, Brent à 106,5 $"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "collectif de mars 2026, trajectoire de désendettement"
+      },
+      {
+        "titre": "Présentation du compte administratif 2025 (Publication n° 06)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/08/Brochure-info-CA-2025_VF-1.pdf",
+        "precision": "réserves du CA 2025"
+      }
+    ],
+    "fiche": "actu-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q013",
+    "theme": "actualites",
+    "sous_theme": "cycle-budgetaire",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Le BP 2027 doit être le premier budget du Pays établi en programmation triennale. Rappelez le cycle budgétaire du Pays et l'intérêt de cette évolution (situation au 30/11/2026).",
+    "explication": "Cycle : débat d'orientation budgétaire, vote du budget primitif par l'APF en N-1 (BP 2026 : 238,72 Md F.CFP), collectifs en cours d'année (ex. mars 2026), compte administratif approuvé en N+1 (CA 2025 approuvé les 25-26/06/2026). Contrôles : Chambre territoriale des comptes et haut-commissaire. La programmation triennale prévue à partir du BP 2027 donne de la visibilité pluriannuelle aux dépenses et à la trajectoire de dette, dans la ligne de la réforme des finances publiques (Code des finances publiques) saluée par S&P. Le BP 2027 n'était pas publié au 30/11/2026.",
+    "points_cles": [
+      "DOB → BP (N-1) → collectifs → CA (N+1)",
+      "Chiffres : BP 2026 238,72 Md ; CA 2025 juin 2026",
+      "Contrôle CTC / haut-commissaire",
+      "Triennal dès le BP 2027 : visibilité pluriannuelle",
+      "Lien avec le Code des finances publiques"
+    ],
+    "relances": [
+      "Quelle place pour les prévisions macroéconomiques (ISPF, IEOM) dans la préparation du budget ?"
+    ],
+    "sources": [
+      {
+        "titre": "Présentation du compte administratif 2025 (Publication n° 06)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/08/Brochure-info-CA-2025_VF-1.pdf",
+        "precision": "cycle budgétaire, CA 2025"
+      },
+      {
+        "titre": "Brochure d'information financière - Budget 2026 (Publication n° 05)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/02/brochure-dinfo-financiere-BP-2026.pdf",
+        "precision": "BP 2026"
+      },
+      {
+        "titre": "Rapport du Président à l'APF 2025 : 1.1.5 Bilan du ministère de l'Économie, du Budget et des Finances",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.1.5_Bilan_MEF.pdf",
+        "precision": "programmation triennale à partir du BP 2027"
+      }
+    ],
+    "fiche": "actu-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q014",
+    "theme": "actualites",
+    "sous_theme": "tva-archipels",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Quelle mesure contre la vie chère est entrée en vigueur le 1er juillet 2026 en Polynésie française ?",
+    "propositions": [
+      "Une TVA à 1 % sur toutes les ventes au détail dans les îles",
+      "Une TVA à 1 % sur les ventes entre professionnels (B2B) à destination des Tuamotu, Marquises, Australes et Gambier",
+      "La suppression de la TVA sur les produits de première nécessité dans toute la PF",
+      "Le passage de la TVA réduite de 5 % à 1 % à Tahiti et Moorea"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Au 01/07/2026, une TVA à 1 % s'applique aux ventes B2B vers les archipels éloignés (Tuamotu, Marquises, Australes, Gambier), avec une baisse de prix attendue d'environ 15 %. Ce n'est pas une TVA sur toute la consommation des îles, ni une mesure générale sur les PPN ou sur Tahiti.",
+    "erreurs_frequentes": [
+      "Croire qu'il s'agit d'une TVA à 1 % sur toute la consommation des archipels."
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président à l'APF 2025 : 1.1.5 Bilan du ministère de l'Économie, du Budget et des Finances",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.1.5_Bilan_MEF.pdf",
+        "precision": "mesures contre la vie chère : TVA à 1 %"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "TVA à 1 % au 01/07/2026, effet sur les recettes"
+      }
+    ],
+    "fiche": "actu-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q015",
+    "theme": "actualites",
+    "sous_theme": "cps",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "La « CPS » supprimée le 1er octobre 2023 est la Caisse de prévoyance sociale.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. C'est la contribution pour la solidarité (taxe de 1 % dite « TVA sociale ») qui a été supprimée au 1er octobre 2023 (LP n° 2023-29 du 7 août 2023). La Caisse de prévoyance sociale, gestionnaire de la PSG, existe toujours. Les deux sont abrégées « CPS ».",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "suppression de la contribution pour la solidarité"
+      }
+    ],
+    "fiche": "actu-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q016",
+    "theme": "actualites",
+    "sous_theme": "tva-sucre",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Depuis le 1er janvier 2025, à quel taux de TVA sont soumis les produits sucrés (soumis à la TCP), et dans quel but ?",
+    "propositions": [
+      "13 %, pour financer le tourisme",
+      "5 %, pour soutenir le pouvoir d'achat",
+      "16 %, dans un objectif de prévention de l'obésité",
+      "1 %, pour les archipels éloignés uniquement"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Les produits sucrés passent du taux réduit de 5 % au taux normal de 16 % au 01/01/2025 (LP n° 2024-35 du 10/12/2024), mesure de prévention de l'obésité et des maladies non transmissibles. 13 % est le taux des services ; 1 % concerne les ventes B2B vers les archipels depuis juillet 2026.",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "TVA sucre de 5 à 16 %, prévention"
+      }
+    ],
+    "fiche": "actu-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q017",
+    "theme": "actualites",
+    "sous_theme": "transmission-prix",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Que pensez-vous des mesures fiscales contre la vie chère prises en 2025-2026 (PPN, fret, essence, TVA à 1 % dans les archipels) ? Font-elles vraiment baisser les prix ?",
+    "explication": "Mesures : extension des PPN (01/03/2025), essence de 155 à 150 F.CFP/l (déc. 2025), suppression de la TDL sur 14 positions (01/01/2026), prise en charge de 10 % du fret international de certains PPN (01/03/2026), TVA à 1 % B2B vers les archipels (01/07/2026). Contexte : inflation basse (+1,3 % en 2025, ISPF ; recul des prix au 1er trimestre 2026, IEOM), mais risque d'inflation importée avec le choc pétrolier. Limites : la transmission aux prix n'est pas garantie (marges des distributeurs), d'où les contrôles de la DGAE ; coût budgétaire (la TVA à 1 % réduit les recettes de 2026). Évaluation : mesurer l'effet dans les archipels supposerait des relevés de prix hors de Tahiti, la couverture géographique de l'IPC restant à vérifier. Réponse attendue nuancée et neutre.",
+    "points_cles": [
+      "Citer 3-4 mesures datées",
+      "Inflation 2025 +1,3 % ; recul des prix T1 2026",
+      "Transmission incertaine (marges), contrôle DGAE",
+      "Coût en recettes fiscales",
+      "Besoin d'une évaluation statistique (prix dans les archipels)",
+      "Neutralité : pas de jugement politique"
+    ],
+    "relances": [
+      "Comment l'ISPF pourrait-il évaluer l'effet de la TVA à 1 % ?",
+      "Quel risque si les baisses de taxes ne sont pas répercutées ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président à l'APF 2025 : 1.1.5 Bilan du ministère de l'Économie, du Budget et des Finances",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.1.5_Bilan_MEF.pdf",
+        "precision": "mesures 2025-2026"
+      },
+      {
+        "titre": "Bilan des prix 2025 (Points Études et Bilans n° 1519)",
+        "url": "https://www.ispf.pf/content//uploads/1519_Bilan_prix_2025_0d4a3b7e16.pdf",
+        "precision": "inflation 2025"
+      },
+      {
+        "titre": "Tendances conjoncturelles - Premier trimestre 2026 (Polynésie française)",
+        "url": "https://www.ieom.fr/IMG/pdf/tc_t1_2026_-_pf_vf.pdf",
+        "precision": "recul des prix T1 2026"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "TVA à 1 % et recettes"
+      }
+    ],
+    "fiche": "actu-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q018",
+    "theme": "actualites",
+    "sous_theme": "evaluation",
+    "difficulte": "expert",
+    "niveau": "argumenter",
+    "type": "situation",
+    "enonce": "Le ministre de l'Économie vous demande, comme ingénieur de l'ISPF, une première évaluation de l'effet de la TVA à 1 % sur les prix dans les archipels éloignés, entrée en vigueur le 01/07/2026. Comment procédez-vous ?",
+    "explication": "Cadrer la question (prix à la consommation ou prix de gros, quels produits, quel horizon). Vérifier ce que couvre l'IPC (couverture géographique à confirmer) ; si les archipels ne sont pas couverts, mobiliser d'autres sources : relevés de la DGAE (« PPN no te mau motu »), données des douanes et de la DICP, éventuellement enquête ad hoc. Comparer avant/après en contrôlant les autres chocs (prix du pétrole en 2026, fret), idéalement avec un groupe témoin (Tahiti, non concernée). Annoncer l'attendu (~15 % de baisse) sans le présupposer. Livrer une note méthodologique transparente sur les limites, en respectant l'indépendance professionnelle et le secret statistique.",
+    "points_cles": [
+      "Cadrage du besoin",
+      "Vérifier la couverture de l'IPC",
+      "Sources complémentaires : DGAE, douanes, DICP",
+      "Avant/après avec contrôle des chocs (pétrole) et groupe témoin",
+      "Transparence sur les limites, indépendance professionnelle"
+    ],
+    "relances": [
+      "Et si le résultat déplaît au ministre ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président à l'APF 2025 : 1.1.5 Bilan du ministère de l'Économie, du Budget et des Finances",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.1.5_Bilan_MEF.pdf",
+        "precision": "TVA à 1 %, baisse de prix attendue"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "TVA à 1 % au 01/07/2026"
+      }
+    ],
+    "fiche": "actu-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q019",
+    "theme": "actualites",
+    "sous_theme": "record-2025",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon l'ISPF (publication de janvier 2026), combien de touristes la Polynésie française a-t-elle accueillis en 2025 ?",
+    "propositions": [
+      "280 000",
+      "281 227",
+      "351 289",
+      "450 000"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "281 227 touristes en 2025 (+6,6 %), troisième record consécutif ; l'objectif de 280 000 de Fāri'ira'a Manihini 2027 est atteint avec deux ans d'avance. 351 289 est le nombre de visiteurs (touristes + 70 062 excursionnistes) ; 450 000 est le nouvel objectif pour 2033 fixé en mars 2026. 280 000 est l'objectif de FM27, dépassé.",
+    "erreurs_frequentes": [
+      "Confondre touristes et visiteurs (excursionnistes inclus)."
+    ],
+    "sources": [
+      {
+        "titre": "Fréquentation touristique - Décembre 2025 (Points Conjoncture n° 1517)",
+        "url": "https://www.ispf.pf/content//uploads/1517_PC_Tourisme_2025_12_9e5f74a421.pdf",
+        "precision": "fréquentation 2025"
+      }
+    ],
+    "fiche": "actu-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q020",
+    "theme": "actualites",
+    "sous_theme": "recul-2026",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Le record touristique de 2025 était-il fragile ? Analysez le recul observé début 2026.",
+    "explication": "Recul : -6 % sur les deux premiers mois de 2026 (Nord-Américains -18 %), -5,6 % sur quatre mois (Américains -12,5 %, article du 04/07/2026). Causes : rénovation d'environ 18 % du parc hôtelier haut de gamme, conflit au Moyen-Orient (28/02/2026) et hausse du kérosène répercutée sur les billets, baisse du dollar d'environ 12 % en 2025 qui renchérit la destination. Le président parle d'une baisse « conjoncturelle ». Fragilités structurelles : dépendance au marché américain, au change, au pétrole et à la capacité hôtelière. Enjeu : le tourisme a porté la croissance 2025. Prudence statistique : les baisses à deux chiffres citées par la presse concernent probablement la fréquentation hôtelière, pas le total.",
+    "points_cles": [
+      "Chiffres : -6 % (2 mois), -5,6 % (4 mois), Américains en forte baisse",
+      "Causes : rénovation hôtelière, pétrole/kérosène, dollar",
+      "Dépendance au marché nord-américain",
+      "Distinguer fréquentation totale et hôtelière",
+      "Lecture « conjoncturelle » du gouvernement à discuter"
+    ],
+    "relances": [
+      "Quels indicateurs de l'ISPF suivre pour savoir si la baisse est durable ?",
+      "Les données de l'automne 2026 confirment-elles la tendance ?"
+    ],
+    "erreurs_frequentes": [
+      "Reprendre les -12,6 % / -19,1 % de la presse comme baisse du total."
+    ],
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "début 2026, parc hôtelier, dollar"
+      },
+      {
+        "titre": "Tourisme : malgré un recul des fréquentations début 2026, la Polynésie table sur une nouvelle hausse en 2026",
+        "url": "https://outremers360.com/bassin-pacifique-appli/tourisme-malgre-un-recul-des-frequentations-debut-2026-la-polynesie-table-sur-une-nouvelle-hausse-en-2026",
+        "precision": "-5,6 % sur quatre mois"
+      },
+      {
+        "titre": "Tendances conjoncturelles - Premier trimestre 2026 (Polynésie française)",
+        "url": "https://www.ieom.fr/IMG/pdf/tc_t1_2026_-_pf_vf.pdf",
+        "precision": "essoufflement du tourisme T1 2026"
+      }
+    ],
+    "fiche": "actu-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q021",
+    "theme": "actualites",
+    "sous_theme": "strategie-2027-2035",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "En mars 2026, quel nouvel objectif de fréquentation le gouvernement a-t-il fixé, et quelle démarche a été lancée le 19 juin 2026 ?",
+    "propositions": [
+      "600 000 touristes en 2033 ; révision de Fāri'ira'a Manihini 2027",
+      "450 000 touristes en 2033 ; élaboration d'une stratégie touristique 2027-2035",
+      "280 000 touristes en 2027 ; création d'un observatoire du tourisme",
+      "450 000 touristes en 2030 ; plafonnement juridique de la fréquentation"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "En mars 2026, l'objectif est ramené à 450 000 touristes d'ici 2033 (au lieu de la promesse de 600 000 en dix ans). Le 19 juin 2026, l'Observatoire du tourisme lance la stratégie 2027-2035, confiée au consortium EY Advisory / My Hononui, avec une concertation dans une vingtaine d'îles. 280 000 était l'objectif de FM27, déjà atteint en 2025 ; ce n'est pas un plafond juridique.",
+    "sources": [
+      {
+        "titre": "La Polynésie française prépare sa stratégie touristique 2027-2035",
+        "url": "https://outremers360.com/bassin-pacifique-appli/la-polynesie-francaise-prepare-sa-strategie-touristique-2027-2035",
+        "precision": "objectif 450 000 en 2033, lancement du 19/06/2026"
+      }
+    ],
+    "fiche": "actu-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q022",
+    "theme": "actualites",
+    "sous_theme": "pilotage",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "ouverte",
+    "enonce": "Que pensez-vous du passage d'un objectif de 600 000 à 450 000 touristes à l'horizon 2033 ? Quels indicateurs pour piloter la future stratégie 2027-2035 ?",
+    "explication": "Réalisme : 281 227 touristes en 2025 et recul au début 2026 rendaient 600 000 peu atteignable ; 450 000 reste ambitieux et suppose capacité hôtelière, sièges aériens et acceptabilité sociale/environnementale. Le bilan FM27 (100 % de l'objectif de fréquentation, 105 Md F.CFP de retombées, 14 022 emplois) montre l'intérêt d'objectifs chiffrés suivis. Indicateurs : fréquentation et fréquentation hôtelière mensuelles (ISPF), nuitées, dépenses et retombées, emplois, répartition par archipel et par marché, capacité (clés, sièges), indicateurs environnementaux. Position nuancée, sans jugement politique.",
+    "points_cles": [
+      "Comparer au niveau 2025 (281 227)",
+      "Contraintes : capacité, aérien, environnement",
+      "Bilan FM27 chiffré",
+      "Indicateurs ISPF de suivi",
+      "Diversification des marchés et répartition entre archipels"
+    ],
+    "relances": [
+      "Faut-il un plafond de fréquentation ?"
+    ],
+    "sources": [
+      {
+        "titre": "La Polynésie française prépare sa stratégie touristique 2027-2035",
+        "url": "https://outremers360.com/bassin-pacifique-appli/la-polynesie-francaise-prepare-sa-strategie-touristique-2027-2035",
+        "precision": "objectifs 600 000 / 450 000"
+      },
+      {
+        "titre": "Rapport du Président à l'APF 2025 : 1.2.1 Stratégie de développement touristique - Fāri'ira'a Manihini",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.1_Strategie_touristique_Fariiraa_Manihini.pdf",
+        "precision": "bilan FM27"
+      },
+      {
+        "titre": "Fréquentation touristique - Décembre 2025 (Points Conjoncture n° 1517)",
+        "url": "https://www.ispf.pf/content//uploads/1517_PC_Tourisme_2025_12_9e5f74a421.pdf",
+        "precision": "fréquentation 2025"
+      }
+    ],
+    "fiche": "actu-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q023",
+    "theme": "actualites",
+    "sous_theme": "onu",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Depuis quelle année la Polynésie française figure-t-elle (de nouveau) sur la liste des territoires non autonomes de l'ONU ?",
+    "propositions": [
+      "1946",
+      "1986",
+      "2004",
+      "2013"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "La PF a été réinscrite sur la liste des territoires non autonomes de l'ONU en 2013. 2004 est l'année du statut d'autonomie (LO n° 2004-192).",
+    "sources": [
+      {
+        "titre": "Avenir institutionnel de la Polynésie : les élus seront conviés à Paris avant la fin de l'année, sans l'ONU",
+        "url": "https://www.lnc.nc/article/avenir-institutionnel-de-la-polynesie-les-elus-seront-convies-a-paris-avant-la-fin-de-l-annee-sans-l-onu",
+        "precision": "réinscription en 2013"
+      }
+    ],
+    "fiche": "actu-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q024",
+    "theme": "actualites",
+    "sous_theme": "paris-sans-onu",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Le 14 octobre 2026, la ministre des Outre-mer Naïma Moutchou a annoncé au Sénat :",
+    "propositions": [
+      "L'acceptation d'une mission de visite de l'ONU en Polynésie",
+      "L'organisation d'un référendum d'autodétermination en 2027",
+      "L'invitation des élus polynésiens à Paris avant la fin de l'année pour discuter de l'avenir institutionnel, sans rôle pour l'ONU",
+      "Le transfert de nouvelles compétences régaliennes au Pays"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "En réponse au sénateur Édouard Fritch, la ministre annonce que les élus seront conviés à Paris avant fin 2026, sans l'ONU. Paris refuse la mission de visite demandée par autonomistes et indépendantistes ; aucun référendum ni transfert de compétences régaliennes n'a été annoncé.",
+    "sources": [
+      {
+        "titre": "Avenir institutionnel de la Polynésie : les élus seront conviés à Paris avant la fin de l'année, sans l'ONU",
+        "url": "https://www.lnc.nc/article/avenir-institutionnel-de-la-polynesie-les-elus-seront-convies-a-paris-avant-la-fin-de-l-annee-sans-l-onu",
+        "precision": "annonce du 14/10/2026"
+      }
+    ],
+    "fiche": "actu-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q025",
+    "theme": "actualites",
+    "sous_theme": "mission-visite",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Début octobre 2026, la demande d'une mission de visite de l'ONU en Polynésie française n'était portée que par le camp indépendantiste.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Autonomistes (Tapura, Fritch) et indépendantistes ont demandé ensemble une mission de visite de l'ONU début octobre 2026 ; Paris l'a refusée. Brotherson n'exige d'ailleurs plus de mission préalable, mais souhaite que des représentants de l'ONU assistent aux discussions.",
+    "sources": [
+      {
+        "titre": "Avenir institutionnel de la Polynésie : les élus seront conviés à Paris avant la fin de l'année, sans l'ONU",
+        "url": "https://www.lnc.nc/article/avenir-institutionnel-de-la-polynesie-les-elus-seront-convies-a-paris-avant-la-fin-de-l-annee-sans-l-onu",
+        "precision": "positions de Fritch, Brotherson, Temaru"
+      }
+    ],
+    "fiche": "actu-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q026",
+    "theme": "actualites",
+    "sous_theme": "positions",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Présentez de manière neutre les positions des différents acteurs sur l'avenir institutionnel de la Polynésie française à l'automne 2026.",
+    "explication": "Gouvernement Brotherson : dialogue de décolonisation tripartite (France, institutions polynésiennes, ONU), vœu du Conseil des ministres du 30/09/2026, demandes à l'ONU début octobre (dialogue fondé sur le droit international, programme d'information, mission de visite, référendum « sans issue prédéterminée »). État : la France rappelle l'autonomie déjà étendue (Jay Dharmadhikari à l'ONU) ; refus de la mission de visite ; réunion à Paris avant fin 2026 sans l'ONU (Moutchou, 14/10/2026). Autonomistes (Fritch) : ont soutenu la mission de visite, veulent éviter le scénario néo-calédonien. Oscar Temaru : pétition pour une déclaration unilatérale d'indépendance, rejetée par Brotherson. Issue de la réunion de Paris inconnue au 30/11/2026.",
+    "points_cles": [
+      "Brotherson : dialogue tripartite, référendum sans issue prédéterminée",
+      "État : autonomie étendue, pas de rôle pour l'ONU, réunion à Paris",
+      "Autonomistes : soutien à la mission de visite, repoussoir calédonien",
+      "Temaru : déclaration unilatérale, pétition",
+      "Neutralité et dates précises",
+      "Réunion de Paris : à actualiser"
+    ],
+    "relances": [
+      "Quelle différence entre autonomie et indépendance ?",
+      "Un fonctionnaire peut-il exprimer son opinion sur ce sujet ?"
+    ],
+    "erreurs_frequentes": [
+      "Prendre parti.",
+      "Confondre le C24 et la Quatrième Commission."
+    ],
+    "sources": [
+      {
+        "titre": "Avenir institutionnel de la Polynésie : les élus seront conviés à Paris avant la fin de l'année, sans l'ONU",
+        "url": "https://www.lnc.nc/article/avenir-institutionnel-de-la-polynesie-les-elus-seront-convies-a-paris-avant-la-fin-de-l-annee-sans-l-onu",
+        "precision": "annonce Moutchou, positions des acteurs"
+      },
+      {
+        "titre": "French Polynesia demands UN start independence process from France",
+        "url": "https://nit.com.au/13-10-2026/26919/french-polynesia-demands-the-un-start-the-independence-process-from-france",
+        "precision": "discours de Brotherson et réponse de la France à l'ONU"
+      }
+    ],
+    "fiche": "actu-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q027",
+    "theme": "actualites",
+    "sous_theme": "autonomie-independance",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "À la lumière du débat de 2026, expliquez la différence entre le statut d'autonomie actuel de la Polynésie française et une indépendance.",
+    "explication": "Autonomie : la PF est une collectivité d'outre-mer (art. 74 de la Constitution) régie par la LO n° 2004-192 ; le Pays exerce une compétence de droit commun (fiscalité, économie, santé, éducation…), l'État conserve les compétences régaliennes (défense, justice, monnaie, nationalité, ordre public). Toute évolution passe par une loi organique après avis de l'APF, comme la LO n° 2026-6 du 7 janvier 2026 (art. 43 II, intervention des communes dans les compétences du Pays). Indépendance : souveraineté pleine, y compris monnaie, défense, justice, nationalité. Cadre onusien : résolutions 1514 et 1541 ; la PF est sur la liste des territoires non autonomes depuis 2013. Exposé neutre.",
+    "points_cles": [
+      "Art. 74 / LO 2004-192",
+      "Compétences du Pays vs compétences régaliennes de l'État",
+      "Évolution par loi organique (ex. LO 2026-6)",
+      "Indépendance = souveraineté (monnaie, défense, justice, nationalité)",
+      "Cadre ONU (liste 2013)"
+    ],
+    "relances": [
+      "Que changerait l'indépendance pour un service statistique comme l'ISPF ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la PF à l'APF - Année 2025 : 1.1.1 Bilan ministériel de la Présidence",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.1.1_Bilan_PR.pdf",
+        "precision": "LO n° 2026-6 du 7 janvier 2026"
+      },
+      {
+        "titre": "Avenir institutionnel de la Polynésie : les élus seront conviés à Paris avant la fin de l'année, sans l'ONU",
+        "url": "https://www.lnc.nc/article/avenir-institutionnel-de-la-polynesie-les-elus-seront-convies-a-paris-avant-la-fin-de-l-annee-sans-l-onu",
+        "precision": "liste ONU 2013"
+      }
+    ],
+    "fiche": "actu-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q028",
+    "theme": "actualites",
+    "sous_theme": "loi-organique-2026",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Que modifie la loi organique n° 2026-6 du 7 janvier 2026 ?",
+    "propositions": [
+      "Le mode de scrutin de l'Assemblée de la Polynésie française",
+      "Le II de l'article 43 du statut, relatif à l'intervention des communes dans les compétences du Pays",
+      "Les conditions de la motion de défiance",
+      "Le transfert au Pays de la compétence monétaire"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "La LO n° 2026-6 du 7 janvier 2026, portée par les sénateurs polynésiens, modifie le II de l'article 43 de la LO 2004-192 (intervention des communes dans des matières relevant du Pays). Elle ne touche ni au mode de scrutin, ni à la motion de défiance, ni à la monnaie (compétence de l'État).",
+    "sources": [
+      {
+        "titre": "Rapport du Président de la PF à l'APF - Année 2025 : 1.1.1 Bilan ministériel de la Présidence",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.1.1_Bilan_PR.pdf",
+        "precision": "LO n° 2026-6, art. 43 II"
+      }
+    ],
+    "fiche": "actu-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q029",
+    "theme": "actualites",
+    "sous_theme": "rns",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "La réforme du régime des non-salariés (RNS), adoptée le 8 janvier 2026, est toujours en vigueur au 30/11/2026 sans modification.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La réforme du RNS, qui imposait l'affiliation de toute activité non salariée même secondaire, a été adoptée le 08/01/2026, puis un texte visant son abrogation a été adopté le 07/05/2026 (IEOM ; la promulgation n'a pas été vérifiée). C'est un marqueur de l'instabilité politique de 2026.",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "réforme du RNS : adoption et abrogation"
+      }
+    ],
+    "fiche": "actu-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q030",
+    "theme": "actualites",
+    "sous_theme": "rns",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "La réforme du RNS a été adoptée en janvier 2026 puis abrogée en mai 2026. Comment expliquez-vous cet échec et quels enseignements en tirer ?",
+    "explication": "Contenu : affiliation obligatoire de toute activité non salariée, même secondaire, au RNS, dans un contexte de besoin de financement de la PSG (dépenses 2025 : 166,7 Md F.CFP, +3,2 %, maladie +8,1 %). Facteurs d'échec : rejet par les petits entrepreneurs et patentés, contexte électoral (municipales de mars 2026), perte de la majorité absolue du Tavini (avril 2026). Enseignements : concertation et étude d'impact préalables (données sur la pluriactivité, revenus des non-salariés), pédagogie, calendrier politique. Rôle possible de la statistique publique : éclairer l'impact avant le vote.",
+    "points_cles": [
+      "Dates : 08/01/2026 adoption, 07/05/2026 abrogation",
+      "Objet : affiliation des activités non salariées même secondaires",
+      "Enjeu de financement de la PSG (166,7 Md en 2025)",
+      "Causes : opposition des patentés, municipales, scission",
+      "Enseignement : étude d'impact, concertation, données"
+    ],
+    "relances": [
+      "Quelles données faudrait-il pour mesurer la pluriactivité en PF ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "RNS, dépenses de la PSG 2025"
+      }
+    ],
+    "fiche": "actu-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q031",
+    "theme": "actualites",
+    "sous_theme": "emploi-aide",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "La réforme des aides à l'emploi de septembre 2024 a créé deux dispositifs. Lesquels, et à quoi correspondent-ils ?",
+    "propositions": [
+      "Tiama (CDI aidés) et Ti'aturi (stages d'insertion)",
+      "Tiama (stages d'insertion) et Ti'aturi (CDI aidés)",
+      "Forever Young (emploi des jeunes) et Tiama (CDI aidés)",
+      "CAE (contrats d'accès à l'emploi) et Mataea (stages)"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Tiama correspond aux CDI aidés (plus de 1 270 en 2025) et Ti'aturi aux stages d'insertion (environ 600 en 2025) ; les offres d'emploi aidé progressent de 55 %. « Forever Young » est le Schéma directeur de la jeunesse 2025-2035 adopté le 24/04/2025 ; Mataea est une enquête de santé (2021).",
+    "erreurs_frequentes": [
+      "Inverser Tiama et Ti'aturi.",
+      "Prendre Forever Young pour un dispositif d'emploi."
+    ],
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "réforme des aides à l'emploi"
+      },
+      {
+        "titre": "Rapport du Président à l'APF 2025 : 2. Situation économique, sociale et financière",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/02_Situation_economique_sociale_financiere.pdf",
+        "precision": "Schéma directeur de la jeunesse"
+      }
+    ],
+    "fiche": "actu-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q032",
+    "theme": "actualites",
+    "sous_theme": "prevention-sante",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "ouverte",
+    "enonce": "Les maladies non transmissibles sont un enjeu majeur de santé publique en Polynésie française. Quelles politiques ont été engagées en 2025-2026 et quel rôle pour la statistique ?",
+    "explication": "Constat (ARASS, juillet 2026, données Mataea 2021) : obésité 51 %, diabète 12,2 %. Politiques : TVA à 16 % sur les produits sucrés (01/01/2025) ; séminaire de prévention de mars 2025 (addictions dont l'« ice », obésité, cancer) préparant un plan de prévention 2026-2036 ; assises de la vieillesse ; projet de Schéma d'organisation sanitaire 2026-2031 (CESEC, nov. 2025). Coût : dépenses maladie +8,1 % en 2025. Statistique : enquête STEPS (mars-juin 2025, 4 000 personnes) dont les résultats n'étaient pas publiés au 30/11/2026 ; vieillissement (ICF 1,6 en 2025) qui accroît la pression sur la PSG ; besoin d'indicateurs pour évaluer les mesures (ventes de produits sucrés, prévalence).",
+    "points_cles": [
+      "Obésité 51 %, diabète 12,2 % (Mataea 2021)",
+      "TVA sucre 16 % (2025)",
+      "Plan de prévention 2026-2036, SOS 2026-2031",
+      "STEPS 2025 : résultats attendus, ne pas en citer",
+      "Vieillissement et coût de la PSG",
+      "Évaluation par les données"
+    ],
+    "relances": [
+      "Comment évalueriez-vous l'effet de la TVA sur les produits sucrés ?"
+    ],
+    "erreurs_frequentes": [
+      "Citer des chiffres STEPS 2025 non publiés.",
+      "Confondre STEPS 2019 (48 %) et Mataea 2021 (51 %)."
+    ],
+    "sources": [
+      {
+        "titre": "Observation de la santé et ses déterminants - Polynésie française, données 2019-2025 (infographie)",
+        "url": "https://www.service-public.pf/arass/wp-content/uploads/sites/46/2026/08/Infographie-Observation-de-la-sante-2026.pdf",
+        "precision": "obésité, diabète"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "TVA sucre, séminaire de prévention, STEPS, dépenses maladie"
+      },
+      {
+        "titre": "Rapport du Président à l'APF 2025 : 2. Situation économique, sociale et financière",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/02_Situation_economique_sociale_financiere.pdf",
+        "precision": "SOS 2026-2031"
+      },
+      {
+        "titre": "Bilan démographique 2025 - Une population stable et vieillissante (Points Études et Bilans n° 1536)",
+        "url": "https://www.tntvnews.pf/tntv/wp-content/uploads/2026/07/1536_Bilan_demographique_2025_f586c2eb12.pdf",
+        "precision": "ICF 2025"
+      }
+    ],
+    "fiche": "actu-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q033",
+    "theme": "actualites",
+    "sous_theme": "tainui-atea",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Annoncée à l'UNOC de juin 2025, la transformation de Tainui Atea en aire marine protégée a été formalisée par quel acte, et quelle surface classée en protection ?",
+    "propositions": [
+      "Une loi du pays de 2018, sur 95 % de la ZEE",
+      "L'arrêté n° 1828 CM du 25/09/2025, sur environ 1,07 million de km²",
+      "Un décret du Premier ministre de juin 2025, sur 4,8 millions de km²",
+      "Une délibération de l'APF de juin 2026, sur 500 000 km²"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "L'arrêté n° 1828 CM du 25 septembre 2025 classe plus de 1 068 000 km² (plus de 20 % de la ZEE), dont 900 000 km² en protection stricte (réserve intégrale Ouest Société et parc marin des Gambier) et 168 000 km² de zones côtières. Les « 95 % de la ZEE » correspondent au périmètre de l'aire marine gérée créée en 2018, pas aux zones protégées. Les 500 000 km² sont l'extension annoncée en juin 2026 aux Marquises et aux Australes. La gestion de la ZEE relève du Pays, pas d'un décret.",
+    "erreurs_frequentes": [
+      "Dire que l'AMP couvre 95 % de la ZEE.",
+      "Confondre aire marine gérée (2018) et AMP (2025)."
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.16 Tainui Atea : arrêté n° 1828 CM du 25/09/2025, surfaces"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "AMP de juin 2025, extension de juin 2026"
+      }
+    ],
+    "fiche": "actu-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q034",
+    "theme": "actualites",
+    "sous_theme": "peche",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Quel événement de mai 2026 fragilise la filière de la pêche palangrière polynésienne ?",
+    "propositions": [
+      "L'interdiction totale de la pêche dans la ZEE",
+      "La suspension provisoire du label MSC de la pêcherie",
+      "La fin des droits de douane américains",
+      "La fermeture du marché japonais au thon polynésien"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "En mai 2026, le label MSC (obtenu en 2018 pour le germon et l'albacore, étendu à l'espadon fin 2021) est suspendu provisoirement ; le motif précis n'est pas indiqué dans les sources consultées. La pêche palangrière durable reste reconnue par l'arrêté de 2025 ; les droits de douane américains et le marché japonais ne sont pas en cause dans cet événement.",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "pêche : suspension du label MSC en mai 2026"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.16 Tainui Atea : reconnaissance de la pêche palangrière durable (arrêté 1828 CM)"
+      }
+    ],
+    "fiche": "actu-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigée : source Tainui Atea ajoutée pour la mention de l'arrêté de 2025)"
+  },
+  {
+    "id": "actu-q035",
+    "theme": "actualites",
+    "sous_theme": "protection-developpement",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Protection de l'océan et développement économique : que pensez-vous de la politique maritime menée par la Polynésie française depuis 2025 ?",
+    "explication": "Protection : Tainui Atea AMP (UNOC juin 2025, arrêté n° 1828 CM du 25/09/2025, ~1,07 M km² dont 900 000 stricts ; interdiction de l'exploitation minière des fonds marins et des DCP dérivants) ; nouvelles AMP Marquises et Australes en juin 2026 (+500 000 km² interdits à la palangre). Atouts : image internationale, tourisme, labels. Contraintes : filière de 82 palangriers fragilisée (exportations de poisson 1,6 Md F.CFP en 2025, -31 % ; droits de douane américains de 10 % depuis avril 2025, alors que 82 % des exportations de poisson vont aux États-Unis ; suspension MSC en mai 2026) ; les professionnels dénoncent un « protectionnisme côtier ». Dimension politique : le refus d'exploiter les fonds marins est l'un des désaccords entre Brotherson et la direction du Tavini (mars 2026). Réponse nuancée : accompagnement de la filière, suivi statistique des captures et des exportations.",
+    "points_cles": [
+      "Tainui Atea : arrêté 1828 CM du 25/09/2025, ~1,07 M km² (pas 95 % de la ZEE)",
+      "Extension de juin 2026",
+      "Choc sur la pêche : -31 % en valeur, droits de douane US, MSC suspendu",
+      "Fonds marins : enjeu politique (scission Tavini)",
+      "Arbitrage image / rentabilité, besoin d'accompagnement et de données"
+    ],
+    "relances": [
+      "Qui contrôle la ZEE : le Pays ou l'État ?",
+      "Quels indicateurs pour suivre la filière ?"
+    ],
+    "erreurs_frequentes": [
+      "Reprendre « 95 % de la ZEE » pour l'AMP."
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.16 Tainui Atea"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "pêche, exportations, droits de douane, MSC, AMP 2026"
+      },
+      {
+        "titre": "Polynésie : le parti indépendantiste se déchire après l'échec des municipales",
+        "url": "https://www.lnc.nc/article/pacifique/polynesie-francaise/politique/polynesie-le-parti-independantiste-se-dechire-apres-l-echec-des-municipales",
+        "precision": "désaccord sur les ressources marines"
+      }
+    ],
+    "fiche": "actu-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "actu-q036",
+    "theme": "actualites",
+    "sous_theme": "droits-de-douane",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "En 2025, les exportations de poisson de la Polynésie française ont reculé d'environ 31 % en valeur, dans un contexte de droits de douane américains de 10 % instaurés en avril 2025.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. Selon l'IEOM, les exportations de poisson tombent à 1,6 Md F.CFP en 2025 (-31 % en valeur, environ 1 455 t, -20 % en volume). Les États-Unis, qui reçoivent 82 % des exportations de poisson, appliquent depuis avril 2025 des droits de 10 % ; la baisse du dollar (environ -12 % en 2025) pèse aussi.",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "pêche et commerce extérieur 2025"
+      }
+    ],
+    "fiche": "actu-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  }
+]

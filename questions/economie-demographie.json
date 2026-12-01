@@ -1,0 +1,2598 @@
+[
+  {
+    "id": "eco-q001",
+    "theme": "economie-demographie",
+    "sous_theme": "pib",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon les comptes économiques rapides publiés en juin 2026 (ISPF/CEROM), quel est l'ordre de grandeur du PIB nominal de la Polynésie française en 2025 ?",
+    "propositions": [
+      "Environ 73 milliards de F.CFP",
+      "Environ 729 milliards de F.CFP",
+      "Environ 2 900 milliards de F.CFP",
+      "Environ 7 290 milliards de F.CFP"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Le PIB 2025 est estimé à 729,3 Md F.CFP (environ 6,1 Md€). Les autres valeurs sont des erreurs d'ordre de grandeur (facteur 10 ou 4). Repère : avec un PIB par habitant de 2,6 M F.CFP pour environ 280 000 habitants, on retrouve bien environ 730 Md F.CFP.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Confondre milliards de F.CFP et milliards d'euros (1 € = 119,33 F.CFP)"
+    ],
+    "fiche": "eco-01",
+    "sources": [
+      {
+        "titre": "La croissance reste positive en 2025 - Comptes économiques rapides 2025 (Points Référence n° 1530)",
+        "url": "https://www.cerom-outremer.fr/IMG/pdf/1530_comptes_rapides_2025.pdf",
+        "precision": "synthèse, PIB 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q002",
+    "theme": "economie-demographie",
+    "sous_theme": "croissance",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "En 2025, le PIB polynésien progresse de +2,2 % en valeur, avec une hausse des prix de +1,0 %. Quelle est la croissance en volume et quel en est le principal moteur (comptes rapides 2025) ?",
+    "propositions": [
+      "+3,2 %, tirée par la consommation des ménages",
+      "+1,2 %, tirée par la consommation des ménages",
+      "+1,2 %, tirée par la demande extérieure (tourisme, perles)",
+      "+2,2 %, tirée par l'investissement public"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Valeur ≈ prix + volume : 2,2 % = 1,0 % de prix + 1,2 % de volume. En 2025, la demande extérieure contribue pour +1,3 point (dépenses touristiques +8,1 %, produits perliers +32,8 % en volume), tandis que la demande intérieure contribue pour -0,1 point (consommation des ménages +0,1 % seulement). En 2024, c'était l'inverse (demande intérieure motrice).",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Additionner prix et valeur au lieu de les soustraire",
+      "Supposer que la consommation est toujours le moteur"
+    ],
+    "fiche": "eco-01",
+    "sources": [
+      {
+        "titre": "La croissance reste positive en 2025 - Comptes économiques rapides 2025 (Points Référence n° 1530)",
+        "url": "https://www.cerom-outremer.fr/IMG/pdf/1530_comptes_rapides_2025.pdf",
+        "precision": "contributions à la croissance 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q003",
+    "theme": "economie-demographie",
+    "sous_theme": "comptes-economiques",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "Le jury : « Comment l'ISPF peut-il publier un PIB 2025 dès juin 2026, alors que les derniers comptes définitifs portent sur 2021 ? Quelles précautions d'usage en découlent ? »",
+    "explication": "Les comptes rapides sont produits depuis 2014 dans le cadre du partenariat CEROM (ISPF, AFD, IEOM). Ils reposent sur un modèle macro-économétrique keynésien quasi-comptable (19 branches, 20 produits) calé sur le dernier tableau des entrées-sorties et alimenté par les premiers indicateurs disponibles (douanes, CPS, prix, tourisme). Ce sont des estimations, révisées ensuite : la croissance 2024 est passée de +1,1 % (août 2025) à +1,2 %. Il faut donc toujours citer le millésime, distinguer comptes rapides et définitifs et tracer les révisions.",
+    "points_cles": [
+      "Partenariat CEROM depuis 2014 : ISPF, AFD, IEOM",
+      "Modèle macro-économétrique calé sur le TES, alimenté par des indicateurs avancés",
+      "Estimations révisées (ex. 2024 : +1,1 % puis +1,2 %)",
+      "Derniers comptes définitifs : 2021",
+      "Citer le millésime ; enjeu SI : versionnage des millésimes, traçabilité des révisions"
+    ],
+    "erreurs_frequentes": [
+      "Présenter un chiffre de comptes rapides comme définitif"
+    ],
+    "relances": [
+      "Comment géreriez-vous, dans une base de diffusion, la coexistence de plusieurs millésimes d'un même indicateur ?",
+      "Quelles sources administratives alimentent le modèle ?"
+    ],
+    "fiche": "eco-01",
+    "sources": [
+      {
+        "titre": "La croissance reste positive en 2025 - Comptes économiques rapides 2025 (Points Référence n° 1530)",
+        "url": "https://www.cerom-outremer.fr/IMG/pdf/1530_comptes_rapides_2025.pdf",
+        "precision": "encadré méthodologique CEROM"
+      },
+      {
+        "titre": "Une croissance économique modérée… - Comptes rapides 2024 (Points Référence n° 1492)",
+        "url": "https://www.cerom-outremer.fr/IMG/pdf/202508_1492_comptes_rapides_2024.pdf",
+        "precision": "1re estimation 2024"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q004",
+    "theme": "economie-demographie",
+    "sous_theme": "pib-par-habitant",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Le PIB par habitant de la Polynésie française est de 2,6 millions de F.CFP courants en 2025. Situez-le par rapport à l'Hexagone et discutez les limites du PIB comme indicateur de niveau de vie en Polynésie.",
+    "explication": "2,6 M F.CFP par habitant en 2025, soit moins de la moitié de l'Hexagone (plus de 5 M F.CFP). Limites : le PIB ne mesure ni l'autoconsommation (pêche lagonaire, agriculture vivrière), ni l'informel, ni la répartition des revenus ; il ne tient pas compte du niveau des prix (vie chère) ; il est issu de comptes rapides révisables. Il faut le compléter par des indicateurs d'inégalités, de pauvreté et de prix.",
+    "points_cles": [
+      "2,6 M F.CFP/hab en 2025, moins de la moitié de l'Hexagone (> 5 M)",
+      "Autoconsommation et informel non mesurés",
+      "Pas d'information sur la répartition",
+      "Niveau des prix plus élevé : comparaison en pouvoir d'achat délicate",
+      "Estimation révisable"
+    ],
+    "erreurs_frequentes": [
+      "Comparer des PIB/hab en euros d'années différentes (20 955 € pour 2024 vs ~21 800 € pour 2025)"
+    ],
+    "relances": [
+      "Quels indicateurs l'ISPF pourrait-il mobiliser pour compléter le PIB ?"
+    ],
+    "fiche": "eco-01",
+    "sources": [
+      {
+        "titre": "La croissance reste positive en 2025 - Comptes économiques rapides 2025 (Points Référence n° 1530)",
+        "url": "https://www.cerom-outremer.fr/IMG/pdf/1530_comptes_rapides_2025.pdf",
+        "precision": "PIB par habitant 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q005",
+    "theme": "economie-demographie",
+    "sous_theme": "valeur-ajoutee",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon l'IEOM (comptes définitifs 2021), quelle est la part du secteur tertiaire dans la valeur ajoutée de la Polynésie française ?",
+    "propositions": [
+      "Environ 60 %",
+      "Environ 70 %",
+      "Environ 85 %",
+      "Environ 95 %"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Le tertiaire produit 85 % de la VA en 2021, dont 38 % pour les services non marchands. Le secondaire pèse 12 % et le primaire 3 %. Attention : 85 % concerne la valeur ajoutée 2021 ; en emploi salarié, la part du tertiaire est d'environ 82 % fin 2025.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Confondre la part dans la VA et la part dans l'emploi salarié"
+    ],
+    "fiche": "eco-02",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "structure de l'économie, VA 2021"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q006",
+    "theme": "economie-demographie",
+    "sous_theme": "secteur-public",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "vrai_faux",
+    "enonce": "La part des services non marchands dans la valeur ajoutée est passée de 33 % en 2019 à 38 % en 2021 : cela traduit avant tout une forte croissance des effectifs administratifs pendant la crise sanitaire.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La hausse de la part des services non marchands reflète surtout l'effondrement du tourisme et des transports (hôtellerie-restauration de 7 % à 4 %, transports de 9 % à 5 % de la VA) : c'est un effet de structure (le dénominateur baisse), pas une explosion de l'administration.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Lire une variation de part comme une variation de niveau"
+    ],
+    "fiche": "eco-02",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "structure de l'économie, VA 2019-2021"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q007",
+    "theme": "economie-demographie",
+    "sous_theme": "structure",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le jury : « Le secteur public est-il trop lourd en Polynésie française ? » Argumentez à partir de données chiffrées.",
+    "explication": "Arguments pour : services non marchands = 38 % de la VA (2021), 26 % de l'emploi salarié fin 2025, transferts de l'État ≈ un tiers du PIB, salaire moyen public 412 000 F.CFP contre 348 000 dans le privé (écart de 18 %). Arguments contre : une part importante des effectifs relève de l'État (10 983 agents fin 2025, dont 51 % dans l'enseignement), financée par la solidarité nationale ; dans les archipels éloignés, le marché est absent et le public assure les services de base ; la fonction publique du Pays compte 7 217 agents, dont 28 % dans la santé. Ouverture : efficience, mutualisation, dématérialisation.",
+    "points_cles": [
+      "VA non marchande 38 % (2021)",
+      "FP Pays 7 217 agents, FP État 10 983 (fin 2025)",
+      "Transferts de l'État ≈ 1/3 du PIB",
+      "Écart salarial public/privé de 18 % (2025)",
+      "Contre-arguments : enseignants payés par l'État, archipels sans marché",
+      "Ouverture : efficience et numérique"
+    ],
+    "erreurs_frequentes": [
+      "Répondre par une opinion sans chiffres",
+      "Oublier la distinction FP Pays / FP État / FP communale"
+    ],
+    "relances": [
+      "Quel apport concret du numérique à l'efficience administrative ?",
+      "Pourquoi les agents de l'État sont-ils mal couverts par les données CPS ?"
+    ],
+    "fiche": "eco-02",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "emploi, fonctions publiques, salaires 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q008",
+    "theme": "economie-demographie",
+    "sous_theme": "entreprises",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle affirmation décrit correctement le tissu d'entreprises polynésien en 2025 (IEOM) ?",
+    "propositions": [
+      "94 % des entreprises ont au plus 2 salariés",
+      "La moitié des entreprises ont plus de 10 salariés",
+      "80 % des entreprises relèvent du secteur secondaire",
+      "Environ 4 000 entreprises sont recensées"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Sur 40 907 entreprises en 2025 (+4 %), 94 % ont au plus 2 salariés et 0,2 % au moins 100 salariés ; 80 % sont dans le tertiaire. Les autres propositions inversent la structure ou se trompent d'un facteur 10 sur le nombre.",
+    "points_cles": [],
+    "erreurs_frequentes": [],
+    "fiche": "eco-02",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "tissu d'entreprises 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q009",
+    "theme": "economie-demographie",
+    "sous_theme": "smig",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel est le montant du SMIG brut mensuel en Polynésie française en vigueur depuis le 1er mai 2024 (base 169 heures) ?",
+    "propositions": [
+      "166 536 F.CFP",
+      "173 181 F.CFP",
+      "217 545 F.CFP",
+      "152 914 F.CFP"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Le SMIG polynésien est de 173 181 F.CFP brut depuis le 1er mai 2024. 166 536 F.CFP est le SMG de Nouvelle-Calédonie (août 2024) et 217 545 F.CFP l'équivalent du SMIC hexagonal en janvier 2026 : trois salaires minimums distincts.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Confondre SMIG (PF), SMG (NC) et SMIC (Hexagone)"
+    ],
+    "fiche": "eco-02",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "salaires, SMIG"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q010",
+    "theme": "economie-demographie",
+    "sous_theme": "frequentation",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon l'ISPF, combien de touristes la Polynésie française a-t-elle accueillis en 2025 ?",
+    "propositions": [
+      "236 642",
+      "263 766",
+      "281 227",
+      "351 289"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "281 227 touristes en 2025 (+6,6 %), record pour la 3e année consécutive. 351 289 correspond aux visiteurs (touristes + 70 062 excursionnistes des croisières transpacifiques), 263 766 au chiffre 2024 et 236 642 à celui de 2019.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Confondre touristes et visiteurs (excursionnistes inclus)"
+    ],
+    "fiche": "eco-03",
+    "sources": [
+      {
+        "titre": "Fréquentation touristique - Décembre 2025 (Points Conjoncture n° 1517)",
+        "url": "https://www.ispf.pf/content//uploads/1517_PC_Tourisme_2025_12_9e5f74a421.pdf",
+        "precision": "bilan annuel 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q011",
+    "theme": "economie-demographie",
+    "sous_theme": "mesure",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Pour l'ISPF, un passager de croisière transpacifique qui fait escale à Papeete sans y passer de nuit à terre est compté comme touriste.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Un touriste est arrivé par voie aérienne et a dormi au moins une nuit. Les passagers des croisières transpacifiques sont des excursionnistes, comptés à part (70 062 en 2025). Touristes + excursionnistes = visiteurs (351 289 en 2025).",
+    "points_cles": [],
+    "erreurs_frequentes": [],
+    "fiche": "eco-03",
+    "sources": [
+      {
+        "titre": "Fréquentation touristique - Décembre 2025 (Points Conjoncture n° 1517)",
+        "url": "https://www.ispf.pf/content//uploads/1517_PC_Tourisme_2025_12_9e5f74a421.pdf",
+        "precision": "définitions"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q012",
+    "theme": "economie-demographie",
+    "sous_theme": "fm27",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Quel était l'objectif central de fréquentation de la stratégie touristique Fāri'ira'a Manihini 2027 (FM27) ?",
+    "propositions": [
+      "600 000 touristes par an en 2027",
+      "450 000 touristes par an en 2027",
+      "280 000 touristes par an en 2027, seuil présenté comme soutenable",
+      "Un quota juridique de 300 000 entrées annuelles"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "FM27 visait 280 000 touristes par an en 2027 (« seuil soutenable », principe « un touriste pour un habitant »). C'est un objectif de pilotage, pas un quota juridique. 600 000 en dix ans est une ambition politique du gouvernement Brotherson ; 450 000 d'ici 2033 est l'objectif révisé en mars 2026.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Présenter 280 000 comme un plafond juridique",
+      "Confondre les horizons 2027 et 2033"
+    ],
+    "stabilite": "actualite",
+    "fiche": "eco-03",
+    "sources": [
+      {
+        "titre": "Fāri'ira'a Manihini 2027 - Stratégie de développement touristique 2022-2027 (document et flyer)",
+        "url": "https://www.service-public.pf/sdt/wp-content/uploads/sites/40/2023/03/Fariiraa-Manihini-2027.pdf",
+        "precision": "objectifs chiffrés"
+      },
+      {
+        "titre": "Rapport du Président à l'APF 2025 : 1.2.1 Stratégie de développement touristique - Fāri'ira'a Manihini",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.1_Strategie_touristique_Fariiraa_Manihini.pdf",
+        "precision": "bilan FM27 au 31/12/2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q013",
+    "theme": "economie-demographie",
+    "sous_theme": "strategie",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le jury : « La cible de 280 000 touristes de FM27 a été atteinte dès 2025. Faut-il viser 450 000, voire 600 000 touristes ? »",
+    "explication": "Constat : 281 227 touristes en 2025, recettes estimées à 107 Md F.CFP, 14 300 salariés (23 % de l'emploi salarié). Le bilan FM27 fin 2025 montre des retombées et emplois au-delà des cibles, mais des clés hôtelières à 89 % de la cible, d'où l'essor des meublés de tourisme (39 % des chambres) et des tensions sur le logement. Freins : capacité de charge (eau, déchets, foncier), dépendance au marché américain (près de 2 touristes sur 5, -18 % début 2026), desserte aérienne. Compromis gouvernemental : 450 000 d'ici 2033, montée en gamme, répartition entre archipels ; stratégie 2027-2035 en préparation. Rôle ISPF : indicateurs de pilotage.",
+    "points_cles": [
+      "2025 : 281 227 touristes, 107 Md F.CFP de recettes (est.)",
+      "Tourisme = 23 % de l'emploi salarié",
+      "Déficit de chambres hôtelières (89 % de la cible) et meublés",
+      "Capacité de charge, logement, environnement",
+      "Dépendance au marché nord-américain",
+      "Objectif révisé : 450 000 en 2033 (mars 2026)"
+    ],
+    "erreurs_frequentes": [
+      "Raisonner uniquement en volume sans parler des retombées par touriste"
+    ],
+    "relances": [
+      "Quels indicateurs construiriez-vous pour suivre la soutenabilité du tourisme ?",
+      "Pourquoi la fréquentation recule-t-elle début 2026 ?"
+    ],
+    "stabilite": "actualite",
+    "fiche": "eco-03",
+    "sources": [
+      {
+        "titre": "Fréquentation touristique - Décembre 2025 (Points Conjoncture n° 1517)",
+        "url": "https://www.ispf.pf/content//uploads/1517_PC_Tourisme_2025_12_9e5f74a421.pdf",
+        "precision": "bilan 2025"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "tourisme, chapitre sectoriel"
+      },
+      {
+        "titre": "Rapport du Président à l'APF 2025 : 1.2.1 Stratégie de développement touristique - Fāri'ira'a Manihini",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.1_Strategie_touristique_Fariiraa_Manihini.pdf",
+        "precision": "bilan FM27"
+      },
+      {
+        "titre": "La Polynésie française prépare sa stratégie touristique 2027-2035",
+        "url": "https://outremers360.com/bassin-pacifique-appli/la-polynesie-francaise-prepare-sa-strategie-touristique-2027-2035",
+        "precision": "objectif 2033"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q014",
+    "theme": "economie-demographie",
+    "sous_theme": "recettes",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Pourquoi dit-on que le tourisme est la première ressource propre de la Polynésie française ? Appuyez-vous sur des chiffres 2025.",
+    "explication": "Selon l'IEOM, le tourisme représente environ 90 % des recettes à l'exportation (services compris). Recettes estimées à 107 Md F.CFP en 2025, contre environ 14 Md F.CFP d'exportations de biens ; 14 300 salariés (23 % de l'emploi salarié), 5 900 entreprises, 18 % du CA déclaré. Il alimente aussi la fiscalité (redevance de promotion touristique, TVA). C'est la principale source de devises en dehors des transferts publics.",
+    "points_cles": [
+      "~90 % des recettes d'exportation (biens et services)",
+      "107 Md F.CFP de recettes en 2025 vs ~14 Md d'exportations de biens",
+      "23 % de l'emploi salarié",
+      "Recettes fiscales induites",
+      "Distinguer ressource propre et transferts de l'État"
+    ],
+    "erreurs_frequentes": [
+      "Comparer les 90 % aux seules exportations de biens"
+    ],
+    "relances": [
+      "Quels risques fait peser cette concentration ?"
+    ],
+    "fiche": "eco-03",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "tourisme et commerce extérieur"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q015",
+    "theme": "economie-demographie",
+    "sous_theme": "perle",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "En 2025, quel est le principal débouché des perles brutes de Tahiti exportées (IEOM) ?",
+    "propositions": [
+      "Le Japon",
+      "La France hexagonale",
+      "Hong Kong",
+      "Les États-Unis"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Hong Kong reçoit 5,1 Md F.CFP de perles en 2025 (environ deux tiers du total), devant le Japon (2 Md, 25 %) ; une grande partie est retravaillée puis revendue en Chine. La France et les États-Unis sont des débouchés marginaux pour la perle (les États-Unis sont en revanche le premier client du poisson).",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Confondre le client de la perle (Hong Kong) et celui du poisson (États-Unis)"
+    ],
+    "fiche": "eco-04",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "perliculture, débouchés 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q016",
+    "theme": "economie-demographie",
+    "sous_theme": "perle",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "En 2025, les volumes de perles brutes exportées ont augmenté d'environ 32 % : le prix moyen au gramme a donc lui aussi progressé.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. En 2025, les perles brutes progressent de +32 % en volume et +16 % en valeur, mais le prix moyen recule de 12 % (735 F.CFP/g contre 838 en 2024), tout en restant au-dessus de la moyenne décennale (590 F.CFP/g). Volume et prix peuvent évoluer en sens contraire.",
+    "points_cles": [],
+    "erreurs_frequentes": [],
+    "fiche": "eco-04",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "perliculture, prix moyen 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q017",
+    "theme": "economie-demographie",
+    "sous_theme": "perle",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Le jury : « La perle reste la première exportation de biens, mais on parle de déclin de la filière. Qu'en pensez-vous, et comment la relancer ? »",
+    "explication": "Poids : 8,5 Md F.CFP de produits perliers exportés en 2025, première exportation de biens. Volatilité : 17 Md F.CFP de recettes perlières en 2023, 7 Md en 2024, rebond en 2025 ; un seul produit et un client dominant (Hong Kong) font varier le taux de couverture. Déclin de long terme : 503 exploitants en 2025 contre 694 en 2019, volumes moyens passés de plus de 13 t/an (2010-2019) à environ 12 t (2020-2025), raréfaction des nacres (climat, surexploitation), pénurie de greffeurs. Régulation : quotas (loi du pays de 2017, arrêté de 2023 : 2 500 perles/ha). Leviers : traçabilité et labels, diversification des débouchés, transformation locale, écloseries, gestion durable des lagons.",
+    "points_cles": [
+      "8,5 Md F.CFP exportés en 2025, 1re exportation de biens",
+      "Volatilité 2023-2025 (17 puis 7 Md F.CFP)",
+      "Déclin structurel : 503 exploitants vs 694 en 2019",
+      "Dépendance à Hong Kong",
+      "Quotas : 2 500 perles/ha",
+      "Leviers : traçabilité, débouchés, transformation, écloseries"
+    ],
+    "erreurs_frequentes": [
+      "Parler de déclin pour l'année 2025, qui est un rebond",
+      "Confondre perle de culture et perle fine"
+    ],
+    "relances": [
+      "Quelle part des exportations représente la perle, et pourquoi deux chiffres circulent-ils ?",
+      "Quel rôle de la statistique dans le suivi de la filière ?"
+    ],
+    "fiche": "eco-04",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "perliculture"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q018",
+    "theme": "economie-demographie",
+    "sous_theme": "thon",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle affirmation sur la pêche hauturière polynésienne est exacte (situation 2025) ?",
+    "propositions": [
+      "Elle repose sur des accords de pêche avec des flottes asiatiques",
+      "Elle relève de la compétence de l'État",
+      "Elle exporte la majorité de ses captures, surtout vers le Japon",
+      "Elle est pratiquée par une flotte locale d'environ 82 thoniers palangriers"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "La PF a fait le choix d'une pêche palangrière locale exclusive : 82 thoniers en 2025, sans accord avec des flottes étrangères. Environ 80 % de la production hauturière (6 987 t sur 8 777 t) va au marché local ; les exportations vont surtout vers les États-Unis (82 % en 2025). La pêche est une compétence du Pays (Direction des ressources marines).",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Calquer le modèle des États insulaires qui vendent des licences à des flottes étrangères"
+    ],
+    "fiche": "eco-05",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "pêche, flotte et production 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q019",
+    "theme": "economie-demographie",
+    "sous_theme": "exportations",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "La production de poisson est quasi stable en 2025 (11 149 t, -0,4 %), mais la valeur des exportations chute de 31 %. Expliquez.",
+    "explication": "Exportations : 1,6 Md F.CFP en 2025 contre 2,3 Md en 2024. Effet prix : prix moyen de 1 455 F.CFP/kg contre 1 817. Effet change et commerce : droits de douane américains de 10 % depuis avril 2025, dollar en baisse d'environ 12 %, alors que 82 % des exportations vont aux États-Unis ; concurrence d'Hawaii. Mix d'espèces défavorable (baisse des espèces prisées, germon mal valorisé) et report sur le marché local, lui-même limité (~4 000 t/an de thon blanc). Depuis mai 2026, suspension provisoire du label MSC.",
+    "points_cles": [
+      "Exportations 1,6 Md F.CFP (-31 %) vs production stable",
+      "Effet prix (1 455 vs 1 817 F.CFP/kg)",
+      "Droits de douane américains 10 % (avril 2025) et dollar faible",
+      "Dépendance au marché américain (82 %)",
+      "Mix d'espèces et marché local saturé",
+      "Label MSC suspendu en mai 2026"
+    ],
+    "erreurs_frequentes": [
+      "Attribuer la baisse à un effondrement de la production"
+    ],
+    "relances": [
+      "Quelles pistes de diversification ?"
+    ],
+    "fiche": "eco-05",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "pêche, exportations 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q020",
+    "theme": "economie-demographie",
+    "sous_theme": "tainui-atea",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle affirmation sur Tainui Atea est exacte (situation au 30/11/2026) ?",
+    "propositions": [
+      "Elle a été créée dès 2018 comme aire marine protégée en protection stricte sur 95 % de la ZEE",
+      "Elle ouvre l'exploitation minière des fonds marins sous conditions",
+      "Il s'agit d'un sanctuaire limité aux requins, créé en 2006",
+      "Aire marine gérée depuis 2018, elle a été transformée en aire marine protégée par l'arrêté n° 1828 CM du 25 septembre 2025, avec environ 1,07 million de km² de zones classées"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Tainui Atea est une aire marine gérée (catégorie VI) créée en 2018. Annoncée à l'UNOC-3 (juin 2025), sa transformation en AMP a été formalisée par l'arrêté n° 1828 CM du 25/09/2025 : plus de 1 068 000 km² classés (> 20 % de la ZEE), dont 900 000 km² en protection stricte. Le sanctuaire requins (2006) est un dispositif distinct ; le gouvernement refuse l'exploitation minière des fonds marins. Une extension aux Marquises et aux Australes a été annoncée en juin 2026.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Dater l'AMP de 2018",
+      "Dire que l'AMP couvre 95 % de la ZEE"
+    ],
+    "stabilite": "texte-evolutif",
+    "fiche": "eco-05",
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.16 Tainui Atea, arrêté 1828 CM du 25/09/2025"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "pêche, AMP Marquises et Australes (juin 2026)"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (corrigée : source IEOM ajoutée pour l'extension de juin 2026)"
+  },
+  {
+    "id": "eco-q021",
+    "theme": "economie-demographie",
+    "sous_theme": "economie-environnement",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le jury : « Comment concilier la protection océanique défendue par le Pays et le développement de la filière thonière ? »",
+    "explication": "Tension : les professionnels dénoncent un « protectionnisme côtier » qui réduit leurs zones de pêche (Marquises), alors que la filière souffre déjà (exportations -31 % en 2025, label MSC suspendu en mai 2026). Arguments pour la protection : ressource durable, image et label, refus de l'exploitation minière des fonds marins. Pistes : zonage concerté, suivi des captures (VMS, journaux de pêche électroniques), valorisation qualité/label, transformation locale (rillettes, panés), diversification des débouchés. La filière emploie environ 1 000 personnes.",
+    "points_cles": [
+      "AMP Tainui Atea (arrêté 1828 CM de 2025) et extensions 2026",
+      "Filière : 82 palangriers, ~1 000 emplois",
+      "Difficultés 2025-2026 : exportations, MSC",
+      "Zonage et données de suivi des captures",
+      "Valorisation et transformation locale"
+    ],
+    "erreurs_frequentes": [
+      "Opposer frontalement économie et environnement sans piste de conciliation"
+    ],
+    "relances": [
+      "Quel apport des systèmes d'information au suivi des pêches ?"
+    ],
+    "stabilite": "actualite",
+    "fiche": "eco-05",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "pêche, AMP et label MSC"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.16 Tainui Atea"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q022",
+    "theme": "economie-demographie",
+    "sous_theme": "autonomie-alimentaire",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Selon l'IEOM, quel était en 2023 le taux de couverture des besoins en fruits, légumes et viande par la production locale, et que mesure ce taux ?",
+    "propositions": [
+      "28 % ; rapport entre production locale et besoins",
+      "28 % ; rapport entre exportations et importations",
+      "62 % ; rapport entre production locale et besoins",
+      "4 % ; part de l'agriculture dans le PIB"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "L'ensemble fruits, légumes et viande est couvert à 28 % par la production locale en 2023 (31 % en 2022) : fruits 62 %, légumes et vivriers 33 %, viande 4 %. Ce « taux de couverture » alimentaire ne doit pas être confondu avec le taux de couverture commercial (exportations/importations).",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Confondre couverture alimentaire et couverture commerciale",
+      "Retenir le taux des fruits (62 %) pour l'ensemble"
+    ],
+    "fiche": "eco-06",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "agriculture, couverture des besoins 2023"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q023",
+    "theme": "economie-demographie",
+    "sous_theme": "coprah",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Pourquoi le Pays maintient-il un prix d'achat garanti et subventionné du coprah, alors que la production baisse tendanciellement ?",
+    "explication": "Le coprah est un outil d'aménagement du territoire et une politique sociale : il fait vivre les atolls (Tuamotu-Gambier : près des deux tiers de la récolte, environ 7 000 t en 2024) et limite l'exode vers Tahiti. Prix d'achat de la 1re qualité porté à 165 F.CFP/kg en janvier 2025. Coût : budget du Pays (caisse de soutien), pour une production en baisse (cocoteraies sénescentes, foncier en indivision, main-d'œuvre vieillissante, fret). Arbitrage entre efficacité économique et cohésion territoriale.",
+    "points_cles": [
+      "Politique sociale et d'aménagement des atolls",
+      "Prix garanti 165 F.CFP/kg (janvier 2025)",
+      "~7 000 t en 2024, surtout Tuamotu-Gambier",
+      "Freins : cocoteraies, indivision, fret",
+      "Arbitrage coût budgétaire / cohésion territoriale"
+    ],
+    "erreurs_frequentes": [
+      "Ne raisonner qu'en rentabilité économique"
+    ],
+    "relances": [
+      "Comment évalueriez-vous l'efficacité de ce dispositif ?"
+    ],
+    "fiche": "eco-06",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "coprah"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q024",
+    "theme": "economie-demographie",
+    "sous_theme": "souverainete-alimentaire",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le jury : « La souveraineté alimentaire de la Polynésie est-elle un objectif réaliste ? »",
+    "explication": "Constat : importations agroalimentaires de 62,3 Md F.CFP en 2025, production locale estimée à 10-15 % des besoins alimentaires totaux (20 % avec l'autoconsommation), production commercialisée de 7,8 Md F.CFP en 2023. Schéma directeur 2021-2030 : +35 % d'ici 2030, 100 Md F.CFP, mais la CTC relève -21 % en valeur entre 2020 et 2023 malgré 14,1 Md de subventions. Une souveraineté partielle (fruits, légumes, œufs) est atteignable ; viande et céréales non. Leviers : foncier, formation, circuits courts, statistique agricole (RGA 2023 : 4 080 exploitations, 9 600 actifs contre 15 000 en 2012).",
+    "points_cles": [
+      "Importations alimentaires 62,3 Md F.CFP (2025)",
+      "Production locale 10-15 % des besoins",
+      "Schéma directeur 2021-2030 : +35 %",
+      "Constat CTC : -21 % 2020-2023",
+      "Souveraineté partielle seulement",
+      "Lien avec la vie chère"
+    ],
+    "erreurs_frequentes": [
+      "Promettre une autosuffisance totale"
+    ],
+    "relances": [
+      "Quelles données manquent pour piloter cette politique ?"
+    ],
+    "fiche": "eco-06",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "agriculture, RGA 2023, Schéma directeur, observations CTC"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q025",
+    "theme": "economie-demographie",
+    "sous_theme": "commerce-exterieur",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "En 2025, quel est l'ordre de grandeur du rapport entre les importations de biens (environ 247 Md F.CFP) et les exportations de produits locaux (environ 14 Md F.CFP) de la Polynésie française ?",
+    "propositions": [
+      "Les importations sont environ 2 fois supérieures",
+      "Les importations sont environ 5 fois supérieures",
+      "Les importations sont environ 18 fois supérieures",
+      "Les exportations couvrent environ la moitié des importations"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "247 / 13,8 ≈ 18 : la PF importe environ 18 fois plus de biens qu'elle n'en exporte, soit un taux de couverture des biens d'environ 5 à 6 % en 2025 (5,6 % au chapitre II de l'IEOM, 6 % arrondi dans la synthèse). Le chiffre « environ la moitié » (55 % en 2023) correspond au taux de couverture biens ET services, qui intègre le tourisme.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Confondre le taux de couverture des biens et celui des biens et services"
+    ],
+    "fiche": "eco-07",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "commerce extérieur 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q026",
+    "theme": "economie-demographie",
+    "sous_theme": "balance-des-paiements",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Le déficit commercial de la Polynésie dépasse 220 Md F.CFP, et pourtant le compte des transactions courantes est proche de l'équilibre en 2024. Expliquez à l'aide de la balance des paiements.",
+    "explication": "Balance des paiements 2024 (IEOM, provisoire) : biens -222,3 Md F.CFP, compensés par les services +78,8 Md (recettes touristiques nettes d'environ 100 Md, moins le fret maritime payé aux armateurs non résidents), les revenus primaires +76,1 Md et secondaires +65,6 Md, alimentés par l'État (rémunérations des agents 77 Md, dotations et subventions 43 Md, pensions 30 Md). Solde des transactions courantes : -1,8 Md F.CFP. Sans les transferts de l'État, le compte courant serait lourdement déficitaire : c'est le cœur de la dépendance économique.",
+    "points_cles": [
+      "Biens : -222 Md F.CFP (2024)",
+      "Services : +79 Md (tourisme)",
+      "Revenus primaires et secondaires : +142 Md, issus de l'État",
+      "Transactions courantes : -1,8 Md",
+      "Dépendance aux transferts de l'État",
+      "BDP établie par l'IEOM"
+    ],
+    "erreurs_frequentes": [
+      "Penser que le tourisme suffit à compenser le déficit commercial"
+    ],
+    "relances": [
+      "Qui établit la balance des paiements de la PF ?"
+    ],
+    "fiche": "eco-07",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "balance des paiements 2024"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q027",
+    "theme": "economie-demographie",
+    "sous_theme": "taux-de-couverture",
+    "difficulte": "expert",
+    "niveau": "expliquer",
+    "type": "situation",
+    "enonce": "Un élu cite un taux de couverture de 5,6 % ; la synthèse de l'IEOM affiche 6 % ; un rapport parle de 9 % ; un autre de 55 %. On vous demande, en tant qu'agent de l'ISPF, de clarifier ces chiffres dans une note. Que répondez-vous ?",
+    "explication": "Ces chiffres ne mesurent pas la même chose. 5,6 % (2025) : biens au sens des douanes (exportations de produits locaux / importations) ; 6 % est l'arrondi de la synthèse IEOM. 9 % (2024) : biens au sens de la balance des paiements, périmètre plus large (21,8 Md F.CFP d'exportations). 55 % (2023) : biens et services, incluant le tourisme. Il faut systématiquement préciser le périmètre, l'année et la source, et documenter les métadonnées.",
+    "points_cles": [
+      "Douanes, biens : 5,6 % en 2025 (6 % arrondi)",
+      "BDP, biens : 9 % en 2024, périmètre plus large",
+      "Biens et services : 55 % en 2023",
+      "Préciser périmètre, année, source",
+      "Métadonnées associées aux indicateurs diffusés"
+    ],
+    "erreurs_frequentes": [
+      "Trancher pour un chiffre « juste » sans expliquer les périmètres"
+    ],
+    "relances": [
+      "Comment éviter ce type de confusion dans un portail de diffusion ?"
+    ],
+    "fiche": "eco-07",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "commerce extérieur et balance des paiements, chiffres clés"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q028",
+    "theme": "economie-demographie",
+    "sous_theme": "transferts",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon l'IEOM, quel est le montant des dépenses de l'État en Polynésie française en 2025, et à quoi correspond-il en proportion du PIB ?",
+    "propositions": [
+      "Environ 50 Md F.CFP, soit 7 % du PIB",
+      "Environ 110 Md F.CFP, soit 15 % du PIB",
+      "Environ 226 Md F.CFP, soit environ un tiers du PIB",
+      "Environ 450 Md F.CFP, soit plus de la moitié du PIB"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Les dépenses de l'État atteignent 226 Md F.CFP en 2025 (+1,3 %), soit « un tiers du PIB » selon l'IEOM (226 / 729,3 ≈ 31 %). 110,8 Md correspond seulement au bloc « participation aux compétences du Pays ». Attention : ce ratio rapporte une dépense au PIB, ce n'est pas une part de valeur ajoutée.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Confondre le total et le seul bloc de participation aux compétences du Pays"
+    ],
+    "fiche": "eco-08",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "dépenses de l'État 2025"
+      },
+      {
+        "titre": "La croissance reste positive en 2025 - Comptes économiques rapides 2025 (Points Référence n° 1530)",
+        "url": "https://www.cerom-outremer.fr/IMG/pdf/1530_comptes_rapides_2025.pdf",
+        "precision": "PIB 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q029",
+    "theme": "economie-demographie",
+    "sous_theme": "transferts",
+    "difficulte": "difficile",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Pourquoi l'éducation représente-t-elle environ deux tiers (76,4 Md F.CFP en 2025) de la « participation de l'État à l'exercice des compétences du Pays » ?",
+    "propositions": [
+      "Parce que l'éducation est une compétence régalienne de l'État",
+      "Parce que l'enseignement primaire et secondaire est une compétence du Pays, mais l'État en rémunère les personnels",
+      "Parce que l'État finance les écoles communales via la DGF",
+      "Parce que la DGA est intégralement affectée à l'éducation"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "L'enseignement relève de la compétence du Pays (loi organique n° 2004-192), mais l'État rémunère les enseignants : ce flux est donc classé en participation aux compétences du Pays (110,8 Md F.CFP, dont 76,4 Md pour l'éducation). La DGA (10,8 Md F.CFP/an, figée) est une dotation globale non affectée ; la DGF concerne les communes.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Classer l'éducation parmi les compétences régaliennes",
+      "Confondre DGA, DGF et FIP"
+    ],
+    "stabilite": "regle-institutionnelle",
+    "fiche": "eco-08",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "dépenses de l'État, participation aux compétences du Pays"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q030",
+    "theme": "economie-demographie",
+    "sous_theme": "dotations",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel instrument correspond à un financement paritaire État-Pays de 32 Md F.CFP sur la période 2024-2027 ?",
+    "propositions": [
+      "La dotation globale d'autonomie (DGA)",
+      "Le fonds intercommunal de péréquation (FIP)",
+      "Le 3e instrument financier (3IF)",
+      "Le contrat de développement et de transformation (CDT)"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Le CDT 2024-2027, signé en juin 2024, mobilise 32 Md F.CFP sur 4 ans en financement paritaire. La DGA est une dotation annuelle figée à 10,8 Md F.CFP ; le 3IF cofinance des investissements structurants (3,7 Md en 2025) ; le FIP finance les communes et est alimenté surtout par le Pays.",
+    "points_cles": [],
+    "erreurs_frequentes": [],
+    "fiche": "eco-08",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "CDT, DGA, 3IF"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q031",
+    "theme": "economie-demographie",
+    "sous_theme": "dependance",
+    "difficulte": "expert",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le jury : « Peut-on dire que la Polynésie française est « sous perfusion » de l'État ? »",
+    "explication": "Éléments factuels : 226 Md F.CFP de dépenses de l'État en 2025, environ un tiers du PIB ; ces flux financent l'essentiel du déficit commercial (biens -222 Md en 2024) et permettent l'équilibre du compte courant (-1,8 Md). Nuances : une large part rémunère des services publics rendus sur place (éducation 76,4 Md, régalien 99,7 Md dont pensions, défense, sécurité, justice) ; la fiscalité propre du Pays est significative ; le tourisme apporte environ 100 Md de recettes nettes. Héritage historique du CEP (1963-1996). Le sujet est politique (débat sur l'indépendance) : rester factuel et neutre.",
+    "points_cles": [
+      "226 Md F.CFP, environ un tiers du PIB (2025)",
+      "Financement du déficit commercial et équilibre du compte courant",
+      "Nuance : rémunération de services rendus localement",
+      "Fiscalité propre et tourisme comme ressources",
+      "Héritage du CEP",
+      "Neutralité sur le débat institutionnel"
+    ],
+    "erreurs_frequentes": [
+      "Prendre position politiquement",
+      "Assimiler tous les transferts à de l'aide"
+    ],
+    "relances": [
+      "Quels indicateurs l'ISPF publie-t-il pour objectiver ce débat ?",
+      "Que deviendrait le compte courant sans ces flux ?"
+    ],
+    "fiche": "eco-08",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "dépenses de l'État, balance des paiements"
+      },
+      {
+        "titre": "La croissance reste positive en 2025 - Comptes économiques rapides 2025 (Points Référence n° 1530)",
+        "url": "https://www.cerom-outremer.fr/IMG/pdf/1530_comptes_rapides_2025.pdf",
+        "precision": "PIB 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q032",
+    "theme": "economie-demographie",
+    "sous_theme": "inflation",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon le bilan des prix 2025 de l'ISPF, quelle est l'inflation moyenne annuelle en Polynésie française en 2025 ?",
+    "propositions": [
+      "+0,7 %",
+      "+6,4 %",
+      "+3,3 %",
+      "+1,3 %"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "L'IPC moyen passe de 111,00 (2024) à 112,41 (2025), soit +1,3 % en moyenne annuelle. +0,7 % est le glissement de décembre 2024 à décembre 2025 (un autre concept). +3,3 % est l'inflation 2023 et +6,4 % celle de 2022, au pic de la crise énergétique.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Confondre moyenne annuelle et glissement annuel"
+    ],
+    "fiche": "eco-09",
+    "sources": [
+      {
+        "titre": "Bilan des prix 2025 (Points Études et Bilans n° 1519)",
+        "url": "https://www.ispf.pf/content//uploads/1519_Bilan_prix_2025_0d4a3b7e16.pdf",
+        "precision": "synthèse 2025"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "prix, glissement annuel"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q033",
+    "theme": "economie-demographie",
+    "sous_theme": "vie-chere",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "L'enquête de comparaison spatiale des prix de l'ISPF (2022) donne à la fois +31 % et +44 % d'écart avec l'Hexagone. Que mesure le chiffre de 44 % ?",
+    "propositions": [
+      "L'écart moyen pondéré des prix entre la PF et l'Hexagone",
+      "Le surcoût pour un ménage hexagonal qui conserve son mode de consommation en PF",
+      "L'écart de prix sur les seuls produits alimentaires",
+      "L'écart mesuré en 2016"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "31 % est l'écart moyen pondéré (39 % en 2016). 44 % est le surcoût d'un ménage hexagonal qui garde son panier en PF ; à l'inverse, un ménage polynésien dépenserait 19 % de moins en France. L'enquête n'est pas annuelle (2010, 2016, 2022).",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Citer 44 % comme l'écart moyen des prix"
+    ],
+    "fiche": "eco-09",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "prix, comparaison spatiale ISPF 2022"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q034",
+    "theme": "economie-demographie",
+    "sous_theme": "vie-chere",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le jury : « La vie chère en Polynésie : fatalité géographique ou résultat de choix publics ? »",
+    "explication": "Constat : prix 31 % plus élevés que dans l'Hexagone (ISPF 2022), pour un PIB/hab inférieur de moitié. Causes structurelles : insularité et éloignement (fret), étroitesse des marchés et oligopoles d'importation, dépendance aux importations (62,3 Md F.CFP d'alimentaire en 2025). Causes liées aux choix publics : fiscalité indirecte élevée (droits, TVA, TDL), concurrence insuffisante, effet de vitrine des salaires publics sur-indexés. Réponses : PPN et PGC (LP n° 2022-44), prise en charge de 10 % du fret international de certains PPN (1er mars 2026), TVA à 1 % sur les ventes B2B vers les archipels éloignés (1er juillet 2026), suppression de la TDL sur 14 positions (2026), FRPH, Autorité polynésienne de la concurrence. Limites : coût budgétaire et effets d'aubaine.",
+    "points_cles": [
+      "+31 % par rapport à l'Hexagone (2022)",
+      "Causes structurelles : fret, petits marchés, oligopoles",
+      "Causes liées aux choix publics : fiscalité indirecte, concurrence",
+      "PPN/PGC (LP 2022-44)",
+      "Mesures 2026 : fret PPN, TVA 1 % archipels, TDL",
+      "Coût budgétaire et effets d'aubaine"
+    ],
+    "erreurs_frequentes": [
+      "Ne citer que l'insularité",
+      "Confondre inflation (faible) et niveau des prix (élevé)"
+    ],
+    "relances": [
+      "Pourquoi une inflation faible n'empêche-t-elle pas la vie chère ?",
+      "Comment évalueriez-vous l'effet de la TVA à 1 % ?"
+    ],
+    "stabilite": "actualite",
+    "fiche": "eco-09",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "prix et mesures 2025-2026"
+      },
+      {
+        "titre": "Rapport du Président à l'APF 2025 : 1.1.5 Bilan du ministère de l'Économie, du Budget et des Finances",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.1.5_Bilan_MEF.pdf",
+        "precision": "mesures vie chère"
+      },
+      {
+        "titre": "Bilan des prix 2025 (Points Études et Bilans n° 1519)",
+        "url": "https://www.ispf.pf/content//uploads/1519_Bilan_prix_2025_0d4a3b7e16.pdf",
+        "precision": "IPC 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q035",
+    "theme": "economie-demographie",
+    "sous_theme": "ipc",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Expliquez comment l'ISPF construit l'indice des prix à la consommation et la différence entre inflation en moyenne annuelle et en glissement annuel.",
+    "explication": "L'IPC est un indice de type Laspeyres, pondéré à partir de l'enquête budget des familles ; l'ISPF publie un Point Conjoncture mensuel et un bilan annuel. Moyenne annuelle : évolution de la moyenne des indices de l'année N par rapport à celle de N-1 (+1,3 % en 2025, IPC moyen 112,41 contre 111,00). Glissement annuel : évolution entre un mois de N et le même mois de N-1 (décembre 2025 / décembre 2024 : +0,7 %). Les deux concepts produisent des chiffres différents qu'il faut toujours préciser.",
+    "points_cles": [
+      "Indice de Laspeyres",
+      "Pondérations issues de l'enquête budget des familles",
+      "Publications mensuelles et bilan annuel",
+      "Moyenne annuelle : +1,3 % en 2025",
+      "Glissement décembre-décembre : +0,7 %"
+    ],
+    "erreurs_frequentes": [
+      "Mélanger les deux concepts dans une comparaison"
+    ],
+    "relances": [
+      "Pourquoi l'actualisation des pondérations est-elle un enjeu ?"
+    ],
+    "fiche": "eco-09",
+    "sources": [
+      {
+        "titre": "Bilan des prix 2025 (Points Études et Bilans n° 1519)",
+        "url": "https://www.ispf.pf/content//uploads/1519_Bilan_prix_2025_0d4a3b7e16.pdf",
+        "precision": "méthodologie et résultats 2025"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "prix, glissement annuel"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q036",
+    "theme": "economie-demographie",
+    "sous_theme": "monnaie",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle affirmation sur le franc Pacifique (XPF) est exacte ?",
+    "propositions": [
+      "Il est émis par l'IEDOM et utilisé dans les DROM",
+      "Il est géré par la BCEAO, comme le franc CFA",
+      "Il fait partie de la zone euro depuis 1999",
+      "Il est rattaché à l'euro par une parité fixe et émis par l'IEOM, banque centrale des trois collectivités françaises du Pacifique"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Le franc CFP (XPF), commun à la PF, à la Nouvelle-Calédonie et à Wallis-et-Futuna, est émis par l'Institut d'émission d'outre-mer (IEOM, créé en 1966). Il est rattaché à l'euro par une parité fixe, mais la PF, PTOM hors UE, n'est pas dans la zone euro. L'IEDOM concerne les DROM, qui utilisent l'euro ; la BCEAO émet le franc CFA d'Afrique de l'Ouest.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Confondre CFP et CFA",
+      "Confondre IEOM et IEDOM",
+      "Dire que la PF est dans la zone euro"
+    ],
+    "stabilite": "regle-institutionnelle",
+    "fiche": "eco-10",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "présentation de l'IEOM et du système monétaire"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q037",
+    "theme": "economie-demographie",
+    "sous_theme": "politique-monetaire",
+    "difficulte": "difficile",
+    "niveau": "comprendre",
+    "type": "ouverte",
+    "enonce": "Quelles sont les missions de l'IEOM et comment sa politique monétaire s'est-elle traduite en 2025 en Polynésie française ?",
+    "explication": "L'IEOM, établissement public créé en 1966, est la banque centrale des collectivités du Pacifique ayant le franc CFP : émission monétaire, politique monétaire (taux directeurs propres), refinancement des banques, stabilité financière, analyse économique (rapports annuels, conjoncture, balance des paiements). En 2025 : quatre baisses successives de 25 points de base des taux directeurs, refinancement des banques de 89 Md F.CFP au 31/12/2025 ; taux moyen des crédits à l'habitat passé à 2,9 % fin 2025 et production de crédits à l'habitat +20,5 %.",
+    "points_cles": [
+      "Émission du franc CFP",
+      "Taux directeurs propres : 4 baisses de 25 pb en 2025",
+      "Refinancement : 89 Md F.CFP fin 2025",
+      "Stabilité financière",
+      "Publications économiques, balance des paiements",
+      "Effet : crédit habitat à 2,9 %"
+    ],
+    "erreurs_frequentes": [
+      "Penser que la BCE fixe directement les taux en PF"
+    ],
+    "relances": [
+      "Pourquoi l'IEOM est-il un partenaire de l'ISPF ?"
+    ],
+    "fiche": "eco-10",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "monnaie et crédit, politique monétaire 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q038",
+    "theme": "economie-demographie",
+    "sous_theme": "euro",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le jury : « La Polynésie française devrait-elle passer à l'euro ? »",
+    "explication": "Présenter les arguments sans trancher. Pour : fin des coûts de conversion, intégration, attractivité touristique, transparence des prix. Contre : perte d'un symbole, risque d'arrondis inflationnistes, conditions européennes, rôle de l'IEOM ; pour le camp indépendantiste, la monnaie est un attribut de souveraineté. Contraintes : la monnaie est une compétence de l'État ; une décision française et européenne est requise, ainsi que l'accord des trois collectivités du Pacifique (la Nouvelle-Calédonie reste réticente). La parité fixe actuelle apporte déjà la stabilité vis-à-vis de l'Europe, mais la compétitivité dépend de l'euro face au dollar (dollar -12 % en 2025).",
+    "points_cles": [
+      "Arguments pour et contre, sans trancher",
+      "Monnaie = compétence de l'État",
+      "Accord des trois collectivités",
+      "Parité fixe déjà stabilisatrice",
+      "Exposition au dollar (tourisme américain, poisson)"
+    ],
+    "erreurs_frequentes": [
+      "Croire que le Pays peut décider seul",
+      "Prendre parti"
+    ],
+    "relances": [
+      "Quel effet a eu la baisse du dollar en 2025 sur l'économie polynésienne ?"
+    ],
+    "stabilite": "regle-institutionnelle",
+    "fiche": "eco-10",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "monnaie, change et exportations"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q039",
+    "theme": "economie-demographie",
+    "sous_theme": "fiscalite",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quels sont les trois principaux taux de TVA en vigueur en Polynésie française (situation au 30/11/2026) ?",
+    "propositions": [
+      "5,5 %, 10 % et 20 %",
+      "5 %, 13 % et 16 %",
+      "1 %, 5 % et 16 %, le taux de 1 % s'appliquant à toute la consommation des archipels",
+      "6 %, 11 % et 22 %"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Taux réduit 5 % (produits alimentaires, transport de voyageurs, électricité, hébergement hôtelier), intermédiaire 13 % (prestations de services), normal 16 % (biens). 5,5/10/20 % sont les taux hexagonaux. La TVA à 1 % (1er juillet 2026) ne vise que les ventes entre professionnels à destination des archipels éloignés, pas toute la consommation des îles.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Reprendre les taux hexagonaux",
+      "Mal interpréter la TVA à 1 %"
+    ],
+    "stabilite": "texte-evolutif",
+    "fiche": "eco-11",
+    "sources": [
+      {
+        "titre": "La taxe sur la valeur ajoutée (page DICP)",
+        "url": "https://www.service-public.pf/dicp/professionnels/vos-impots/taxe-sur-la-valeur-ajoutee/",
+        "precision": "taux de TVA"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "fiscalité, TVA à 1 % archipels"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q040",
+    "theme": "economie-demographie",
+    "sous_theme": "cps",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "La CPS supprimée au 1er octobre 2023 est la Caisse de prévoyance sociale, remplacée depuis par la Protection sociale généralisée.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La CPS supprimée au 1er octobre 2023 est la Contribution pour la solidarité, une « TVA sociale » de 1 % non déductible en vigueur depuis le 1er avril 2022. La Caisse de prévoyance sociale (même sigle) est l'organisme permanent qui gère la PSG, créée en 1995.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Confondre les deux CPS"
+    ],
+    "stabilite": "texte-evolutif",
+    "fiche": "eco-11",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "fiscalité et protection sociale"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q041",
+    "theme": "economie-demographie",
+    "sous_theme": "fiscalite",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Décrivez la structure des recettes fiscales du Pays en 2025 et ses conséquences économiques et sociales.",
+    "explication": "Recettes fiscales : 143,6 Md F.CFP en 2025 (+4,7 %). Fiscalité indirecte : 101,9 Md (plus de 70 %), dont TVA 66,0 Md et droits à l'importation 24,5 Md. Fiscalité directe : 41,8 Md (IS 15,8 Md, etc.). Pas d'impôt sur le revenu des personnes physiques, mais une contribution de solidarité territoriale (CST) sur les revenus, affectée à la protection sociale. Conséquences : système peu progressif, qui pèse proportionnellement plus sur les ménages modestes ; budget sensible à la consommation des ménages ; fiscalité à l'import qui contribue à la vie chère.",
+    "points_cles": [
+      "143,6 Md F.CFP en 2025",
+      "Indirecte > 70 % (TVA 66 Md, droits d'import 24,5 Md)",
+      "Pas d'IR, mais CST",
+      "Faible progressivité",
+      "Sensibilité à la consommation",
+      "Lien avec la vie chère"
+    ],
+    "erreurs_frequentes": [
+      "Dire qu'il n'existe aucun prélèvement sur les revenus",
+      "Confondre CST et CSG"
+    ],
+    "relances": [
+      "Faut-il créer un impôt sur le revenu ?"
+    ],
+    "fiche": "eco-11",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "recettes fiscales 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q042",
+    "theme": "economie-demographie",
+    "sous_theme": "reforme-fiscale",
+    "difficulte": "expert",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le jury : « Faut-il créer un impôt sur le revenu en Polynésie française ? »",
+    "explication": "Pour : progressivité et justice fiscale, stabilité des recettes (moins dépendantes de la consommation), réduction de la pression sur les prix. Contre : coût de perception, poids de l'informel, acceptabilité ; choix historique réaffirmé en 2021. Voie intermédiaire : élargir et rendre plus progressive la CST. Rappel des faits : fiscalité indirecte > 70 % des 143,6 Md F.CFP de recettes 2025 ; les lois du pays fiscales peuvent être annulées par le Conseil d'État (cas de la loi fiscale du budget 2024, réadoptée en avril 2024). Lien SI : dématérialisation des déclarations, croisement de données fiscales et sociales.",
+    "points_cles": [
+      "Arguments pour : progressivité, stabilité",
+      "Arguments contre : coût, informel, acceptabilité",
+      "Choix historique réaffirmé en 2021",
+      "Alternative : CST plus progressive",
+      "Contrôle des lois du pays fiscales par le Conseil d'État"
+    ],
+    "erreurs_frequentes": [
+      "Prendre position sans examiner la faisabilité"
+    ],
+    "relances": [
+      "Quels prérequis en systèmes d'information pour un tel impôt ?"
+    ],
+    "stabilite": "texte-evolutif",
+    "fiche": "eco-11",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "fiscalité"
+      },
+      {
+        "titre": "Fiscalité en Polynésie : cinq ans de réforme en une feuille de route",
+        "url": "https://outremers360.com/bassin-pacifique-appli/fiscalite-en-polynesie-cinq-ans-de-reforme-en-une-feuille-de-route",
+        "precision": "feuille de route fiscale"
+      },
+      {
+        "titre": "Polynésie : une nouvelle loi fiscale adoptée après l'annulation de la précédente par le Conseil d'État",
+        "url": "https://outremers360.com/bassin-pacifique-appli/polynesie-une-nouvelle-loi-fiscale-adoptee-apres-lannulation-de-la-precedente-par-le-conseil-detat",
+        "precision": "loi fiscale réadoptée en avril 2024"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q043",
+    "theme": "economie-demographie",
+    "sous_theme": "psg",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quels sont les trois régimes de la Protection sociale généralisée (PSG) gérée par la Caisse de prévoyance sociale ?",
+    "propositions": [
+      "Régime général des salariés, régime des non-salariés, régime de solidarité de la Polynésie française",
+      "Régime général, régime agricole, régime des fonctionnaires d'État",
+      "Assurance maladie, assurance chômage, assurance vieillesse",
+      "RGS, RSA et Sécurité sociale nationale"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "La PSG, créée en 1995, comprend le RGS (174 000 affiliés), le RNS et le RSPF (plus démunis, financé par le Pays via le FPSU). Les fonctionnaires d'État relèvent de la Sécurité sociale nationale ; il n'existe pas d'assurance chômage en PF ; le RSA n'y existe pas.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Inclure une assurance chômage",
+      "Assimiler RSPF et RSA"
+    ],
+    "stabilite": "regle-institutionnelle",
+    "fiche": "eco-12",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "protection sociale généralisée"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q044",
+    "theme": "economie-demographie",
+    "sous_theme": "psg",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Le jury : « La protection sociale polynésienne est-elle soutenable ? Quels leviers proposez-vous ? »",
+    "explication": "Constat : dépenses de la PSG de 166,7 Md F.CFP en 2025 (+3,2 %), dont maladie 74,9 Md (+8,1 %) et retraite 57,1 Md. Longue maladie : 17 % des assurés, 69 % des dépenses de santé (2023), tirée par diabète, maladies cardio-vasculaires, cancers. Évacuations sanitaires vers l'extérieur : 2 % du nombre, 58 % du coût. Recettes assises sur les salaires (plus de 70 % de cotisations), vieillissement. Réformes par à-coups : retraite à 62 ans (LP 2019-6), contribution pour la solidarité 2022-2023, cotisation exceptionnelle (1,05 % en 2025), réforme du RNS adoptée le 8 janvier 2026 puis abrogée le 7 mai 2026. Leviers : assiette des recettes, prévention des MNT (TVA sucre, plan prévention 2026-2036), maîtrise des évasans, pilotage par la donnée.",
+    "points_cles": [
+      "166,7 Md F.CFP de dépenses (2025)",
+      "Longue maladie : 17 % des assurés, 69 % des dépenses",
+      "Vieillissement et MNT",
+      "Réformes successives 2019-2026",
+      "Leviers : recettes, prévention, évasans, données"
+    ],
+    "erreurs_frequentes": [
+      "Oublier l'absence d'assurance chômage",
+      "Confondre Caisse de prévoyance sociale et contribution pour la solidarité"
+    ],
+    "relances": [
+      "Quelles précautions pour exploiter les données CPS à des fins statistiques ?"
+    ],
+    "stabilite": "texte-evolutif",
+    "fiche": "eco-12",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "protection sociale 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q045",
+    "theme": "economie-demographie",
+    "sous_theme": "chomage",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "La Polynésie française dispose d'une allocation chômage financée par le régime général des salariés.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Il n'existe pas d'allocation chômage en PF, seul territoire français dans ce cas. Explications avancées : coût, culture de solidarité familiale, faible chômage mesuré. Ce choix pèse sur le halo autour du chômage et sur la pauvreté.",
+    "points_cles": [],
+    "erreurs_frequentes": [],
+    "stabilite": "texte-evolutif",
+    "fiche": "eco-12",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "protection sociale, absence d'assurance chômage"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q046",
+    "theme": "economie-demographie",
+    "sous_theme": "retraites",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Que prévoit la loi du pays n° 2019-6 (février 2019) sur les retraites ?",
+    "propositions": [
+      "L'âge légal passe de 60 à 62 ans et la durée de cotisation de 35 à 38 ans",
+      "L'âge légal passe de 62 à 64 ans",
+      "La création d'un régime par points unique",
+      "La suppression de la tranche B"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "La LP n° 2019-6 porte l'âge légal de 60 à 62 ans et la durée de cotisation de 35 à 38 ans. Le système reste par répartition (1968), avec une tranche B par points (1996). 62 → 64 ans correspond à la réforme hexagonale de 2023.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Transposer la réforme hexagonale"
+    ],
+    "stabilite": "texte-evolutif",
+    "fiche": "eco-12",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "retraites"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q047",
+    "theme": "economie-demographie",
+    "sous_theme": "budget",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle note l'agence S&P a-t-elle attribuée à la Polynésie française en juin 2026 ?",
+    "propositions": [
+      "BBB-",
+      "A-",
+      "A+",
+      "AA"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "S&P a relevé la note du Pays à A+ en juin 2026, la meilleure depuis 2000, en lien avec la transparence financière et le Code des finances publiques. Contexte : dette ramenée à 144 Md F.CFP fin 2025 (154 Md fin 2023), épargne brute de 39,5 Md en 2025.",
+    "points_cles": [],
+    "erreurs_frequentes": [],
+    "stabilite": "actualite",
+    "fiche": "eco-13",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "finances publiques, notation"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q048",
+    "theme": "economie-demographie",
+    "sous_theme": "budget",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Décrivez le cycle budgétaire du Pays en prenant l'exemple du budget 2026 et du compte administratif 2025.",
+    "explication": "Le budget primitif de l'année N est voté par l'APF en N-1 après un débat d'orientation budgétaire : BP 2026 = 238,72 Md F.CFP (fonctionnement 185,7 Md, investissement 35,7 Md, dette 17,4 Md). Il est modifié en cours d'année par des collectifs (ex. mars 2026 face au choc pétrolier). Le compte administratif est approuvé en N+1 : CA 2025 approuvé par l'APF les 25-26 juin 2026 (résultat de l'exercice 28,2 Md, réserves disponibles 24,9 Md). Contrôles : Chambre territoriale des comptes, haut-commissaire (légalité, contrôle budgétaire). Réforme : Code des finances publiques, programmation triennale prévue avec le BP 2027.",
+    "points_cles": [
+      "BP voté en N-1 après DOB",
+      "BP 2026 : 238,72 Md F.CFP",
+      "Collectifs en cours d'année",
+      "CA approuvé en N+1 (CA 2025 en juin 2026)",
+      "Contrôles CTC et haut-commissaire",
+      "Code des finances publiques, pluriannualité"
+    ],
+    "erreurs_frequentes": [
+      "Confondre budget total et recettes réelles de fonctionnement (170,6 Md)"
+    ],
+    "relances": [
+      "Quel apport d'un système d'information financier pour la sincérité budgétaire ?"
+    ],
+    "fiche": "eco-13",
+    "sources": [
+      {
+        "titre": "Brochure d'information financière - Budget 2026 (Publication n° 05)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/02/brochure-dinfo-financiere-BP-2026.pdf",
+        "precision": "BP 2026"
+      },
+      {
+        "titre": "Présentation du compte administratif 2025 (Publication n° 06)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/08/Brochure-info-CA-2025_VF-1.pdf",
+        "precision": "CA 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q049",
+    "theme": "economie-demographie",
+    "sous_theme": "finances",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le jury : « La situation financière du Pays est-elle saine ? »",
+    "explication": "Points forts : épargne brute restaurée (23,1 Md F.CFP en 2024, 39,5 Md en 2025), recettes réelles de fonctionnement record (170,6 Md), dette en baisse (144 Md fin 2025 contre 154 Md fin 2023), note S&P A+ (juin 2026). Fragilités : recettes à 73 % issues d'impôts et taxes, surtout indirects, donc dépendantes de la consommation ; risques liés aux satellites (Air Tahiti Nui, CHPF, OPH), au soutien aux hydrocarbures (collectif de mars 2026, conflit au Moyen-Orient) et à la protection sociale. L'IEOM juge que le conflit pourrait conduire à reconsidérer la trajectoire de désendettement.",
+    "points_cles": [
+      "Épargne brute 39,5 Md (2025)",
+      "Dette 144 Md fin 2025",
+      "Note A+ (juin 2026)",
+      "Dépendance à la consommation",
+      "Risques : satellites, hydrocarbures, PSG"
+    ],
+    "erreurs_frequentes": [
+      "Confondre la dette (144 Md) et les recettes fiscales (143,6 Md)"
+    ],
+    "relances": [
+      "Que sont les satellites du Pays et pourquoi pèsent-ils sur le risque ?"
+    ],
+    "stabilite": "actualite",
+    "fiche": "eco-13",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "finances du Pays"
+      },
+      {
+        "titre": "Présentation du compte administratif 2025 (Publication n° 06)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/08/Brochure-info-CA-2025_VF-1.pdf",
+        "precision": "CA 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q050",
+    "theme": "economie-demographie",
+    "sous_theme": "recensement",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle affirmation sur le recensement de la population en Polynésie française est exacte ?",
+    "propositions": [
+      "Il est annuel par sondage, comme dans l'Hexagone et les DROM",
+      "Le RP 2022 dénombre environ 310 000 habitants",
+      "Il est décennal et conduit par le haut-commissariat seul",
+      "Il est exhaustif et quinquennal, réalisé par l'ISPF avec l'INSEE ; le dernier (août 2022) dénombre environ 279 000 habitants"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "En PF, le RP reste exhaustif et quinquennal (2002, 2007, 2012, 2017, 2022), réalisé conjointement par l'ISPF et l'INSEE, contrairement à l'Hexagone et aux DROM (enquêtes annuelles par sondage). Le RP d'août 2022 dénombre 278 786 habitants en population municipale (279 000 en arrondi INSEE).",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Transposer le recensement rénové hexagonal à la PF"
+    ],
+    "fiche": "demo-01",
+    "sources": [
+      {
+        "titre": "Le recensement de la population en Polynésie française en 2022 (Points Référence n° 1396)",
+        "url": "https://www.ispf.pf/content/uploads/1396_Resultats_RP_2022_a874a14e47.pdf",
+        "precision": "résultats RP 2022"
+      },
+      {
+        "titre": "En Polynésie française, la population augmente faiblement, de 1 % entre 2017 et 2022 (Insee Première n° 1990)",
+        "url": "https://www.insee.fr/fr/statistiques/7938439",
+        "precision": "méthode et chiffres arrondis"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q051",
+    "theme": "economie-demographie",
+    "sous_theme": "croissance-demographique",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Entre 2017 et 2022, la population polynésienne a augmenté d'environ 1 % par an.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La hausse est de +1,0 % sur cinq ans (2017-2022), soit environ +0,2 % par an (environ 570 habitants de plus par an). Elle était de +2,9 % sur 2012-2017 et +6,0 % sur 2002-2007. Le bilan démographique 2025 de l'ISPF estime ensuite une population stable (279 500 au 31/12/2025).",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Confondre croissance quinquennale et annuelle"
+    ],
+    "fiche": "demo-01",
+    "sources": [
+      {
+        "titre": "Le recensement de la population en Polynésie française en 2022 (Points Référence n° 1396)",
+        "url": "https://www.ispf.pf/content/uploads/1396_Resultats_RP_2022_a874a14e47.pdf",
+        "precision": "évolution 2017-2022"
+      },
+      {
+        "titre": "En Polynésie française, la population augmente faiblement, de 1 % entre 2017 et 2022 (Insee Première n° 1990)",
+        "url": "https://www.insee.fr/fr/statistiques/7938439",
+        "precision": "évolutions intercensitaires"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q052",
+    "theme": "economie-demographie",
+    "sous_theme": "croissance-demographique",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Le jury : « La population polynésienne a cessé de croître. Expliquez ce phénomène et ses conséquences. »",
+    "explication": "Bilan 2025 de l'ISPF : 279 500 habitants au 31/12/2025, variation nulle. Le solde naturel reste positif mais se réduit (+1 330 en 2025 : baisse des naissances, hausse des décès liée au vieillissement), et il est annulé par un solde migratoire négatif d'environ -1 300 à -1 400 par an selon les sources (départs des jeunes pour les études, l'emploi, l'armée). Fécondité sous le seuil de renouvellement depuis 2011 (ICF 1,6 en 2025). Conséquences : vieillissement, pression sur la PSG, baisse de la population active et des effectifs scolaires.",
+    "points_cles": [
+      "279 500 au 31/12/2025, variation nulle",
+      "Solde naturel +1 330 en 2025",
+      "Solde migratoire environ -1 300 à -1 400/an (selon la source)",
+      "Fécondité sous 2,1 depuis 2011",
+      "Conséquences : vieillissement, PSG, emploi, école"
+    ],
+    "erreurs_frequentes": [
+      "Donner un solde migratoire unique comme certain alors que les sources divergent"
+    ],
+    "relances": [
+      "Comment l'ISPF estime-t-il la population entre deux recensements ?",
+      "Quel rôle pour un développeur dans le prochain recensement ?"
+    ],
+    "fiche": "demo-01",
+    "sources": [
+      {
+        "titre": "Bilan démographique 2025 - Une population stable et vieillissante (Points Études et Bilans n° 1536)",
+        "url": "https://www.tntvnews.pf/tntv/wp-content/uploads/2026/07/1536_Bilan_demographique_2025_f586c2eb12.pdf",
+        "precision": "bilan démographique 2025"
+      },
+      {
+        "titre": "En Polynésie française, la population augmente faiblement, de 1 % entre 2017 et 2022 (Insee Première n° 1990)",
+        "url": "https://www.insee.fr/fr/statistiques/7938439",
+        "precision": "soldes 2017-2022"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q053",
+    "theme": "economie-demographie",
+    "sous_theme": "fecondite",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel est l'indice conjoncturel de fécondité (ICF) en Polynésie française en 2025, selon le bilan démographique de l'ISPF ?",
+    "propositions": [
+      "1,6 enfant par femme",
+      "2,1 enfants par femme",
+      "2,2 enfants par femme",
+      "4,2 enfants par femme"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "L'ICF tombe à 1,6 en 2025, le plus bas jamais observé (1,7 en 2024, 1,8 en 2022, 2,2 en 2005, 4,2 en 1977). Le seuil de renouvellement des générations (2,1) n'est plus atteint depuis 2011.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Confondre ICF, taux de natalité (11,3 ‰) et taux de fécondité"
+    ],
+    "fiche": "demo-02",
+    "sources": [
+      {
+        "titre": "Bilan démographique 2025 - Une population stable et vieillissante (Points Études et Bilans n° 1536)",
+        "url": "https://www.tntvnews.pf/tntv/wp-content/uploads/2026/07/1536_Bilan_demographique_2025_f586c2eb12.pdf",
+        "precision": "fécondité 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q054",
+    "theme": "economie-demographie",
+    "sous_theme": "esperance-de-vie",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle est l'espérance de vie à la naissance en Polynésie française en 2025 (ISPF) ?",
+    "propositions": [
+      "Femmes 86 ans, hommes 80 ans",
+      "Femmes 82 ans, hommes 78 ans",
+      "Femmes 74,7 ans, hommes 79,6 ans",
+      "Femmes 79,6 ans, hommes 74,7 ans"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "En 2025 : 79,6 ans pour les femmes et 74,7 ans pour les hommes, soit environ 5 à 6 ans de moins que dans l'Hexagone (86 et 80 ans). En 2021, le Covid avait fait reculer l'espérance de vie de 2,5 ans (femmes) et 3,0 ans (hommes). Le retard s'explique notamment par une mortalité prématurée liée aux maladies non transmissibles.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Inverser hommes et femmes",
+      "Reprendre les valeurs hexagonales"
+    ],
+    "fiche": "demo-02",
+    "sources": [
+      {
+        "titre": "Bilan démographique 2025 - Une population stable et vieillissante (Points Études et Bilans n° 1536)",
+        "url": "https://www.tntvnews.pf/tntv/wp-content/uploads/2026/07/1536_Bilan_demographique_2025_f586c2eb12.pdf",
+        "precision": "espérance de vie 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q055",
+    "theme": "economie-demographie",
+    "sous_theme": "vieillissement",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le jury : « La Polynésie française a-t-elle un problème démographique ? »",
+    "explication": "Oui, un vieillissement accéléré : 65 ans et plus = 11 % en 2025 (5 % en 2004), moins de 20 ans = 28 % (39 % en 2004) ; ICF 1,6 ; naissances 3 170 en 2025 ; moins de 65 ans passés de 254 400 fin 2017 à 248 000 en 2025 ; rapport de dépendance des âgés (16,4) plus que doublé depuis 2005. Causes : moins de femmes en âge de procréer, départ des jeunes adultes, mariages tardifs. Conséquences : retraites et santé (PSG), besoins en structures pour personnes âgées, baisse des effectifs scolaires et de la population active. Leviers : attractivité pour les jeunes diplômés, politique familiale, emploi qualifié. Nuance : la part des 65 ans et plus reste deux fois inférieure à celle de la France (22 %).",
+    "points_cles": [
+      "65 ans et plus : 11 % (2025) contre 5 % (2004)",
+      "ICF 1,6",
+      "Recul des moins de 65 ans depuis 2017",
+      "Rapport de dépendance des âgés en hausse",
+      "Effets sur PSG, école, emploi",
+      "Leviers : retours des diplômés, famille, emploi"
+    ],
+    "erreurs_frequentes": [
+      "Confondre la part des 60 ans et plus (16 %) et celle des 65 ans et plus (11 %)"
+    ],
+    "relances": [
+      "Comment calcule-t-on une espérance de vie ?",
+      "Quelles données mobiliser pour anticiper les besoins de prise en charge de la dépendance ?"
+    ],
+    "fiche": "demo-02",
+    "sources": [
+      {
+        "titre": "Bilan démographique 2025 - Une population stable et vieillissante (Points Études et Bilans n° 1536)",
+        "url": "https://www.tntvnews.pf/tntv/wp-content/uploads/2026/07/1536_Bilan_demographique_2025_f586c2eb12.pdf",
+        "precision": "structure par âge et dépendance 2025"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "démographie"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q056",
+    "theme": "economie-demographie",
+    "sous_theme": "communes",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon le recensement de 2022, quelle est la commune la plus peuplée de Polynésie française ?",
+    "propositions": [
+      "Papeete",
+      "Faa'a",
+      "Punaauia",
+      "Moorea-Maiao"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faa'a (29 830 habitants) est la commune la plus peuplée, talonnée par Punaauia (28 780, +2,4 %). Papeete perd des habitants (-1,0 % entre 2017 et 2022). Moorea compte 18 200 habitants.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Penser que la capitale est la commune la plus peuplée"
+    ],
+    "fiche": "demo-03",
+    "sources": [
+      {
+        "titre": "Le recensement de la population en Polynésie française en 2022 (Points Référence n° 1396)",
+        "url": "https://www.ispf.pf/content/uploads/1396_Resultats_RP_2022_a874a14e47.pdf",
+        "precision": "populations communales 2022"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q057",
+    "theme": "economie-demographie",
+    "sous_theme": "archipels",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Quelle affirmation sur la répartition de la population en 2022 est exacte ?",
+    "propositions": [
+      "Les îles du Vent rassemblent environ 75 % de la population",
+      "Les Tuamotu-Gambier sont l'archipel le plus peuplé après les îles du Vent",
+      "Les Australes ont gagné des habitants entre 2017 et 2022",
+      "La zone urbaine de Tahiti croît plus vite que sa zone rurale"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Îles du Vent : 75 % (209 980 habitants), puis îles Sous-le-Vent 13 %, Tuamotu-Gambier 6 %, Marquises 3 %, Australes 2 %. Les Australes perdent 5,4 % entre 2017 et 2022. La zone urbaine de Tahiti stagne (+0,4 %) quand la zone rurale croît (+2,6 %), effet de la périurbanisation.",
+    "points_cles": [],
+    "erreurs_frequentes": [],
+    "fiche": "demo-03",
+    "sources": [
+      {
+        "titre": "Le recensement de la population en Polynésie française en 2022 (Points Référence n° 1396)",
+        "url": "https://www.ispf.pf/content/uploads/1396_Resultats_RP_2022_a874a14e47.pdf",
+        "precision": "répartition par archipel et zones 2022"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q058",
+    "theme": "economie-demographie",
+    "sous_theme": "migrations",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le jury : « Un jeune de 18-25 ans sur cinq a quitté la Polynésie entre 2017 et 2022. Comment freiner cet exode ? Et comment le mesurer sans recensement annuel ? »",
+    "explication": "Constat : 20 500 départs entre 2017 et 2022 (7 % de la population) pour 14 000 arrivées (INSEE/ISPF) ; un jeune de 18-25 ans sur cinq parti ; solde migratoire négatif depuis 2007. Causes : études (offre universitaire incomplète), emploi, armée, salaires plus élevés dans l'Hexagone. Leviers : formation locale (UPF, BTS, numérique), emploi qualifié, télétravail permis par les câbles sous-marins, aides au retour. Mesure : question sur la résidence antérieure au RP, données aéroportuaires, fichiers administratifs (CPS, éducation), avec appariements encadrés.",
+    "points_cles": [
+      "20 500 départs, 14 000 arrivées (2017-2022)",
+      "1 jeune de 18-25 ans sur 5",
+      "Solde négatif depuis 2007",
+      "Causes : études, emploi, armée, salaires",
+      "Leviers : formation, emploi qualifié, retours",
+      "Mesure : RP rétrospectif, données aéroportuaires, fichiers administratifs"
+    ],
+    "erreurs_frequentes": [
+      "Citer un solde migratoire unique sans préciser la source"
+    ],
+    "relances": [
+      "Quelles précautions juridiques pour apparier des fichiers administratifs ?"
+    ],
+    "fiche": "demo-03",
+    "sources": [
+      {
+        "titre": "En Polynésie française, la population augmente faiblement, de 1 % entre 2017 et 2022 (Insee Première n° 1990)",
+        "url": "https://www.insee.fr/fr/statistiques/7938439",
+        "precision": "migrations 2017-2022"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "solde migratoire depuis 2007"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q059",
+    "theme": "economie-demographie",
+    "sous_theme": "chomage-bit",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon l'enquête emploi de l'ISPF, quel est le taux de chômage au sens du BIT en Polynésie française en 2025 ?",
+    "propositions": [
+      "6,7 %",
+      "15,1 %",
+      "18,6 %",
+      "21 %"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Taux de chômage BIT 2025 : 6,7 % (7,5 % en 2024), soit 7 600 chômeurs. 15,1 % est le chômage élargi au halo (11 200 personnes) ; 18,6 % le taux des 15-29 ans ; 21 % un chiffre 2017 vraisemblablement issu du recensement, non comparable.",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Comparer le 21 % de 2017 au 6,7 % de 2025"
+    ],
+    "fiche": "demo-04",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "emploi, enquête emploi 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q060",
+    "theme": "economie-demographie",
+    "sous_theme": "halo",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le jury : « Avec 6,7 % de chômage, la Polynésie fait mieux que l'Hexagone. Le chômage y est-il vraiment faible ? »",
+    "explication": "Au sens du BIT (sans emploi, disponible sous 2 semaines, recherche active), oui : 6,7 % en 2025. Mais : halo du chômage de 11 200 personnes (chômage élargi : 15,1 %) ; taux d'emploi des 15-64 ans de 57,5 % (69 % dans l'Hexagone) ; chômage des 15-29 ans à 18,6 % ; non-salariat souvent informel (28 300 non-salariés sur 107 400 personnes en emploi en 2024). L'absence d'allocation chômage pousse à accepter un emploi ou à sortir de la recherche (découragement dans les îles). Il faut lire plusieurs indicateurs et trois sources : enquête emploi (BIT), recensement (déclaratif), fichiers administratifs (CPS, SEFI).",
+    "points_cles": [
+      "Définition BIT",
+      "Halo 11 200, chômage élargi 15,1 %",
+      "Taux d'emploi 57,5 % (15-64 ans)",
+      "Jeunes 18,6 %",
+      "Informel et non-salariat",
+      "Pas d'allocation chômage",
+      "Trois sources, trois concepts"
+    ],
+    "erreurs_frequentes": [
+      "Confondre demandeurs inscrits au SEFI et chômeurs BIT"
+    ],
+    "relances": [
+      "Qu'est-ce que le halo du chômage ?",
+      "Pourquoi le recensement donne-t-il un chômage plus élevé ?"
+    ],
+    "fiche": "demo-04",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "enquête emploi 2025"
+      },
+      {
+        "titre": "Bilan de l'emploi en 2024 (Points Études et Bilans n° 1493)",
+        "url": "https://www.ispf.pf/content//uploads/1493_Bilan_emploi_2024_ac99c1994c.pdf",
+        "precision": "bilan de l'emploi 2024, définitions"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q061",
+    "theme": "economie-demographie",
+    "sous_theme": "sources-emploi",
+    "difficulte": "expert",
+    "niveau": "expliquer",
+    "type": "situation",
+    "enonce": "Un tableau de chiffres clés juxtapose « taux de chômage 2017 : 21 % » et « taux de chômage 2025 : 6,7 % ». Un journaliste titre sur une baisse de 14 points. Vous êtes à l'ISPF : que répondez-vous ?",
+    "explication": "Les deux chiffres ne sont pas comparables. Le 6,7 % provient de l'enquête emploi (chômage au sens du BIT, 2e trimestre). Le 21 % de 2017 provient vraisemblablement du recensement, qui mesure un chômage déclaratif, plus élevé par construction. On ne peut donc pas en déduire une baisse de 14 points. Réponse : rappeler les définitions, citer une série homogène (enquête emploi : 7,5 % en 2024, 6,7 % en 2025, en baisse depuis 2021), documenter les métadonnées dans les publications et tableaux.",
+    "points_cles": [
+      "Sources différentes : enquête emploi (BIT) vs recensement (déclaratif)",
+      "Pas de comparaison possible",
+      "Utiliser une série homogène",
+      "Documenter les métadonnées"
+    ],
+    "erreurs_frequentes": [
+      "Valider la baisse de 14 points"
+    ],
+    "relances": [
+      "Comment un portail de données peut-il prévenir ce type d'erreur ?"
+    ],
+    "fiche": "demo-04",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "chiffres clés et chapitre emploi"
+      },
+      {
+        "titre": "Bilan de l'emploi en 2024 (Points Études et Bilans n° 1493)",
+        "url": "https://www.ispf.pf/content//uploads/1493_Bilan_emploi_2024_ac99c1994c.pdf",
+        "precision": "définitions et méthode de l'enquête emploi"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q062",
+    "theme": "economie-demographie",
+    "sous_theme": "pauvrete",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "vrai_faux",
+    "enonce": "Les chiffres clés 2025 de l'IEOM fournissent un taux de pauvreté monétaire et un indice de Gini récents pour la Polynésie française.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. L'IEOM indique « nd » (non disponible) pour l'indice de Gini et le taux de pauvreté à 60 % de la PF, contre 0,297 et 15,4 % pour l'Hexagone. Aucune donnée récente n'existe : la dernière enquête budget des familles date de 2014-2015. L'IDH de la PF est estimé à 0,80 (2022).",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Citer un taux de pauvreté récent pour la PF"
+    ],
+    "fiche": "demo-05",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "chiffres clés, indicateurs sociaux"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q063",
+    "theme": "economie-demographie",
+    "sous_theme": "inegalites",
+    "difficulte": "expert",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le jury : « Comment mesurer la pauvreté et les inégalités en Polynésie, alors qu'aucun indicateur récent n'est disponible ? Quel rôle pour l'ISPF ? »",
+    "explication": "Constat : Gini et taux de pauvreté « non disponibles » pour la PF dans les chiffres clés IEOM 2025 ; la référence reste l'enquête budget des familles (EBF), dont la dernière date de 2014-2015 ; IDH 0,80 (2022) contre 0,920 pour la France. Facteurs d'inégalité : écart de salaire public/privé (+18 %), fiscalité peu progressive, absence d'assurance chômage et de revenu minimum, vie chère. Amortisseurs : solidarité familiale, autoconsommation, PPN. Mesure : nouvelle EBF (revenus, consommation, mise à jour des pondérations de l'IPC), indicateurs de privation matérielle, données administratives (RSPF). Contraintes : coût de l'enquête dans les archipels, informel, autoconsommation. Les anciens chiffres (EBF 2000-2001, 2015) sont à manier avec prudence.",
+    "points_cles": [
+      "Pas d'indicateur récent (IEOM 2025 : nd)",
+      "EBF : dernière en 2014-2015",
+      "IDH 0,80 (2022)",
+      "Facteurs d'inégalité et amortisseurs",
+      "Nouvelle EBF, privation matérielle, données administratives",
+      "Contraintes : archipels, informel, autoconsommation"
+    ],
+    "erreurs_frequentes": [
+      "Inventer un taux de pauvreté récent",
+      "Confondre seuils à 50 % et 60 % de la médiane"
+    ],
+    "relances": [
+      "Pourquoi l'EBF est-elle aussi nécessaire pour l'indice des prix ?"
+    ],
+    "fiche": "demo-05",
+    "sources": [
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "chiffres clés et indicateurs sociaux"
+      },
+      {
+        "titre": "Bilan des prix 2025 (Points Études et Bilans n° 1519)",
+        "url": "https://www.ispf.pf/content//uploads/1519_Bilan_prix_2025_0d4a3b7e16.pdf",
+        "precision": "IPC, pondérations"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q064",
+    "theme": "economie-demographie",
+    "sous_theme": "diabete",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon l'enquête Mataea (2021) reprise par l'ARASS, quelle part des adultes de 18-69 ans est diabétique en Polynésie française ?",
+    "propositions": [
+      "Environ 3 %",
+      "Environ 12 %, dont un quart l'ignorent",
+      "Environ 35 %",
+      "Environ 51 %"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Le diabète touche 12,2 % des 18-69 ans, dont un quart non diagnostiqués. 35,5 % correspond à l'hypertension, 51 % à l'obésité (Mataea 2021).",
+    "points_cles": [],
+    "erreurs_frequentes": [
+      "Confondre prévalence du diabète, de l'hypertension et de l'obésité"
+    ],
+    "fiche": "demo-06",
+    "sources": [
+      {
+        "titre": "Observation de la santé et ses déterminants - Polynésie française, données 2019-2025 (infographie)",
+        "url": "https://www.service-public.pf/arass/wp-content/uploads/sites/46/2026/08/Infographie-Observation-de-la-sante-2026.pdf",
+        "precision": "Mataea 2021, diabète"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q065",
+    "theme": "economie-demographie",
+    "sous_theme": "mnt",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "En quoi les maladies non transmissibles constituent-elles un enjeu économique, et pas seulement sanitaire, pour la Polynésie française ?",
+    "explication": "Prévalences élevées : obésité des adultes autour de la moitié (48 % STEPS 2019, 51 % Mataea 2021 : deux enquêtes différentes), diabète 12,2 %, hypertension 35,5 % (2021), obésité des 12-17 ans 24 % (2024). Effets économiques : la longue maladie concerne 17 % des assurés mais 69 % des dépenses de santé (2023) ; dépenses maladie de la PSG +8,1 % en 2025 (74,9 Md F.CFP) ; mortalité prématurée qui réduit la population active et l'espérance de vie. Réponses : fiscalité comportementale (TVA 16 % sur les produits sucrés depuis janvier 2025, TCP), plan de prévention 2026-2036, enquête STEPS 2025 pour actualiser les données.",
+    "points_cles": [
+      "Obésité ~ la moitié des adultes (48-51 % selon l'enquête)",
+      "Diabète 12,2 %, hypertension 35,5 %",
+      "Longue maladie : 17 % des assurés, 69 % des dépenses",
+      "Dépenses maladie +8,1 % en 2025",
+      "Fiscalité comportementale et prévention"
+    ],
+    "erreurs_frequentes": [
+      "Présenter 48 % et 51 % comme une série homogène"
+    ],
+    "relances": [
+      "Comment évaluer l'effet de la TVA à 16 % sur les produits sucrés ?"
+    ],
+    "fiche": "demo-06",
+    "sources": [
+      {
+        "titre": "Observation de la santé et ses déterminants - Polynésie française, données 2019-2025 (infographie)",
+        "url": "https://www.service-public.pf/arass/wp-content/uploads/sites/46/2026/08/Infographie-Observation-de-la-sante-2026.pdf",
+        "precision": "observation de la santé 2019-2025"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "protection sociale et santé"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "eco-q066",
+    "theme": "economie-demographie",
+    "sous_theme": "prevention",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le jury : « Quelle place pour le numérique et la donnée dans la lutte contre les maladies non transmissibles en Polynésie ? »",
+    "explication": "Contexte : MNT massives (diabète 12,2 %, hypertension 35,5 % des 18-69 ans en 2021), dépenses de longue maladie (69 % des dépenses de santé), plus de 40 000 évacuations sanitaires en 2025 pour 5,7 Md F.CFP. Apports : dossier patient partagé, télémédecine pour les archipels (réduire les évasans), entrepôts de données de santé pour piloter et évaluer les politiques (fiscalité comportementale, plan de prévention 2026-2036), exploitation des enquêtes (STEPS, Mataea) et des données CPS. Contraintes : protection des données de santé (RGPD), pseudonymisation, sécurité, interopérabilité, connectivité des îles.",
+    "points_cles": [
+      "Chiffres MNT et coût des évasans",
+      "Télémédecine, dossier patient",
+      "Entrepôt de données pour évaluer les politiques",
+      "Enquêtes STEPS / Mataea et données CPS",
+      "RGPD, pseudonymisation, sécurité"
+    ],
+    "erreurs_frequentes": [
+      "Proposer des solutions techniques sans cadre de protection des données"
+    ],
+    "relances": [
+      "Quelles garanties pour apparier données CPS et données d'enquête ?"
+    ],
+    "stabilite": "texte-evolutif",
+    "fiche": "demo-06",
+    "sources": [
+      {
+        "titre": "Observation de la santé et ses déterminants - Polynésie française, données 2019-2025 (infographie)",
+        "url": "https://www.service-public.pf/arass/wp-content/uploads/sites/46/2026/08/Infographie-Observation-de-la-sante-2026.pdf",
+        "precision": "observation de la santé"
+      },
+      {
+        "titre": "Rapport annuel économique 2025 - Polynésie française",
+        "url": "https://www.ieom.fr/IMG/pdf/ra_economique_de_polynesie_francaise_2025.pdf",
+        "precision": "évacuations sanitaires 2025"
+      }
+    ],
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  }
+]

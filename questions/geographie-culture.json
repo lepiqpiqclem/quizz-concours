@@ -1,0 +1,2204 @@
+[
+  {
+    "id": "geo-q001",
+    "theme": "geographie-culture",
+    "sous_theme": "iles-habitees",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon les sources institutionnelles polynésiennes (service-public.pf, DIREN), combien la Polynésie française compte-t-elle d'îles habitées ?",
+    "propositions": [
+      "67",
+      "118",
+      "76",
+      "48"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "76 îles habitées sur 118 (tableau DIREN : Société 11/14, Tuamotu 52/76, Marquises 6/12, Australes 5/7, Gambier 2/9). 67 est le chiffre des sources internationales (CIA Factbook, AFD, guides), probablement une inversion de chiffres. 118 est le nombre total d'îles et 48 le nombre de communes.",
+    "erreurs_frequentes": [
+      "Reprendre le 67 des sources internationales sans le signaler",
+      "Confondre îles habitées (76) et îles au total (118)"
+    ],
+    "sources": [
+      {
+        "titre": "État de l'environnement – Chapitre 1 : Présentation du territoire",
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-présentation-du-territoire.pdf",
+        "precision": "tableau p. 5 (îles habitées / total par archipel)"
+      },
+      {
+        "titre": "La Polynésie française en bref",
+        "url": "https://www.service-public.pf/ade/la-polynesie-francaise-en-bref/",
+        "precision": "chiffres généraux"
+      }
+    ],
+    "fiche": "geo-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q002",
+    "theme": "geographie-culture",
+    "sous_theme": "iles-habitees",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Un membre du jury affirme que la Polynésie française compte 67 îles habitées ; vous avez lu 76. Comment réagissez-vous ?",
+    "explication": "Les deux chiffres circulent. 76 est le chiffre des sources institutionnelles polynésiennes (service-public.pf, DIREN, sur données ISPF). 67 vient de sources internationales (CIA World Factbook, AFD, guides), peut-être par inversion des chiffres ; aucune source primaire ne l'étaye. Il faut citer 76 en précisant la source, signaler l'existence du 67 et son origine, et rappeler que tout décompte dépend de la définition retenue (île habitée en permanence, motu, date). Même logique pour le total : 118 îles, mais 121 dans un document ISPF de 2020 non vérifié.",
+    "points_cles": [
+      "76 = sources institutionnelles polynésiennes (DIREN, service-public.pf)",
+      "67 = sources internationales (CIA Factbook, AFD), probable inversion",
+      "Citer la source et l'année plutôt que trancher sans preuve",
+      "Le décompte dépend de la définition (île, motu, habitat permanent)",
+      "Posture de statisticien : remonter à la source primaire (ISPF)"
+    ],
+    "relances": [
+      "Comment l'ISPF pourrait-elle trancher ?",
+      "Le total de 118 îles est-il lui-même incontesté ?"
+    ],
+    "sources": [
+      {
+        "titre": "État de l'environnement – Chapitre 1 : Présentation du territoire",
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-présentation-du-territoire.pdf",
+        "precision": "tableau p. 5"
+      },
+      {
+        "titre": "La Polynésie française en bref",
+        "url": "https://www.service-public.pf/ade/la-polynesie-francaise-en-bref/",
+        "precision": "îles habitées"
+      },
+      {
+        "titre": "The World Factbook – French Polynesia",
+        "url": "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/french-polynesia",
+        "precision": "« 118 islands and atolls; 67 are inhabited » (extrait, non vérifié)"
+      }
+    ],
+    "fiche": "geo-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q003",
+    "theme": "geographie-culture",
+    "sous_theme": "archipels",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel archipel compte le plus grand nombre d'îles (et d'îles habitées) ?",
+    "propositions": [
+      "Les Tuamotu",
+      "Les îles de la Société",
+      "Les Marquises",
+      "Les Australes"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Les Tuamotu : 76 îles dont 52 habitées, presque toutes des atolls. La Société compte 14 îles (11 habitées), les Marquises 12 (6 habitées), les Australes 7 (5 habitées).",
+    "sources": [
+      {
+        "titre": "État de l'environnement – Chapitre 1 : Présentation du territoire",
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-présentation-du-territoire.pdf",
+        "precision": "tableau p. 5"
+      }
+    ],
+    "fiche": "geo-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (bonne réponse déplacée de B en A (équilibrage))"
+  },
+  {
+    "id": "geo-q004",
+    "theme": "geographie-culture",
+    "sous_theme": "archipels",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "« Îles de la Société » et « îles du Vent » désignent le même ensemble.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La Société regroupe les îles du Vent (Tahiti, Moorea, Maiao, Mehetia, Tetiaroa) et les îles Sous-le-Vent (Raiatea, Tahaa, Huahine, Bora Bora, Maupiti et les atolls Tupai, Maupihaa, Manuae, Motu One).",
+    "sources": [
+      {
+        "titre": "État de l'environnement – Chapitre 1 : Présentation du territoire",
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-présentation-du-territoire.pdf",
+        "precision": "présentation des archipels"
+      }
+    ],
+    "fiche": "geo-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q005",
+    "theme": "geographie-culture",
+    "sous_theme": "superficie",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Quelle est la superficie terrestre de la Polynésie française ? Pourquoi trouve-t-on plusieurs chiffres ?",
+    "explication": "Les terres émergées sont minuscules : 3 521 km² selon le tableau par archipel de la DIREN, « environ 4 000 km² » selon service-public.pf, 4 167 km² selon l'IEOM (2023). L'écart tient à la méthode (motu, lagons intérieurs, trait de côte), à la date et au référentiel cartographique ; il n'est pas tranché. Il ne faut pas confondre avec les lagons (≈ 15 000 km²) ni avec la ZEE (≈ 4,5 M km²). La bonne réponse donne un ordre de grandeur (3 500 à 4 200 km²) et cite sa source.",
+    "points_cles": [
+      "Ordre de grandeur 3 500 – 4 200 km²",
+      "Valeurs selon la source : 3 521 (DIREN), ~4 000 (service-public.pf), 4 167 (IEOM)",
+      "Écart de méthode et de référentiel",
+      "Distinguer terres, lagons (~15 000 km²) et ZEE (~4,5 M km²)",
+      "Toujours citer source et année"
+    ],
+    "relances": [
+      "Tahiti représente quelle part de ces terres ?",
+      "Quel organisme ferait référence ?"
+    ],
+    "sources": [
+      {
+        "titre": "État de l'environnement – Chapitre 1 : Présentation du territoire",
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-présentation-du-territoire.pdf",
+        "precision": "tableau des superficies par archipel"
+      },
+      {
+        "titre": "La Polynésie française en bref",
+        "url": "https://www.service-public.pf/ade/la-polynesie-francaise-en-bref/",
+        "precision": "« environ 4 000 km² »"
+      },
+      {
+        "titre": "Les chiffres clés de la Polynésie française 2023",
+        "url": "https://www.ieom.fr/IMG/pdf/polynesie_francaise_2023_chiffres_cles.pdf",
+        "precision": "superficie 4 167 km²"
+      }
+    ],
+    "fiche": "geo-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q006",
+    "theme": "geographie-culture",
+    "sous_theme": "insularite",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Vous êtes ingénieur à l'ISPF et devez préparer la collecte du prochain recensement. En quoi l'éclatement géographique de la Polynésie française pèse-t-il sur votre travail ?",
+    "explication": "118 îles dont 76 habitées, sur 7° à 28° S et 134° à 155° O ; jusqu'à plus de 1 500 km entre Tahiti et les Marquises ou les Gambier. Conséquences : logistique et coût de la collecte (agents recenseurs dans chaque île, transport aérien et maritime), délais, petits effectifs par île (secret statistique, faible précision des enquêtes par sondage), nécessité de référentiels géographiques fins (île, commune associée) et de publier par subdivision. Réponses : recrutement local d'agents, collecte numérique là où la connexion le permet, appui des communes, calendrier adapté.",
+    "points_cles": [
+      "Chiffres de cadrage : 118 îles, 76 habitées, distances > 1 500 km",
+      "Coûts et logistique de collecte",
+      "Petits effectifs : secret statistique et précision",
+      "Maille fine : île, commune associée, subdivision",
+      "Solutions : agents locaux, collecte numérique, communes"
+    ],
+    "relances": [
+      "Comment garantir la qualité de la collecte dans un atoll isolé ?",
+      "Quelle maille de diffusion choisir ?"
+    ],
+    "sources": [
+      {
+        "titre": "État de l'environnement – Chapitre 1 : Présentation du territoire",
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-présentation-du-territoire.pdf",
+        "precision": "extension en latitude/longitude, distances internes"
+      },
+      {
+        "titre": "La Polynésie française en bref",
+        "url": "https://www.service-public.pf/ade/la-polynesie-francaise-en-bref/",
+        "precision": "118 îles, 5 archipels, 76 habitées"
+      }
+    ],
+    "fiche": "geo-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q007",
+    "theme": "geographie-culture",
+    "sous_theme": "zee",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle est la superficie officielle de la zone économique exclusive (ZEE) de la Polynésie française (tableau SHOM / limitesmaritimes.gouv.fr, 2023) ?",
+    "propositions": [
+      "4 793 620 km²",
+      "5 500 000 km²",
+      "≈ 10 200 000 km²",
+      "4 541 204 km²"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "4 541 204 km² (mise à jour du 26 janvier 2023), repris par l'IEOM (4 541 milliers de km²). 4 793 620 km² correspond à l'ensemble des espaces maritimes (ZEE + mer territoriale + eaux intérieures). 5,5 M km² est un chiffre ancien encore affiché par certains sites locaux. Environ 10 M km² est l'ordre de grandeur de toute la ZEE française.",
+    "erreurs_frequentes": [
+      "Citer 5,5 M km² sans dire que le chiffre est obsolète",
+      "Confondre ZEE et total des espaces maritimes"
+    ],
+    "sources": [
+      {
+        "titre": "Superficies des espaces maritimes français (tableau)",
+        "url": "https://limitesmaritimes.gouv.fr/sites/default/files/2023-03/Superficies_espaces_maritimes_Fr_230126.pdf",
+        "precision": "tableau, ligne « Polynésie française »"
+      },
+      {
+        "titre": "Les chiffres clés de la Polynésie française 2023",
+        "url": "https://www.ieom.fr/IMG/pdf/polynesie_francaise_2023_chiffres_cles.pdf",
+        "precision": "ZEE 4 541 milliers de km²"
+      }
+    ],
+    "fiche": "geo-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q008",
+    "theme": "geographie-culture",
+    "sous_theme": "espaces-maritimes",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Les chiffres de 4,5 M km² et de 4,8 M km² attribués aux espaces maritimes de la Polynésie française sont contradictoires.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Ils mesurent deux choses différentes : 4 541 204 km² pour la ZEE seule, 4 793 620 km² pour l'ensemble des espaces maritimes, c'est-à-dire la ZEE plus la mer territoriale (237 526 km²) et les eaux intérieures (14 890 km²). 14 890 + 237 526 + 4 541 204 = 4 793 620.",
+    "sources": [
+      {
+        "titre": "Superficies des espaces maritimes français (tableau)",
+        "url": "https://limitesmaritimes.gouv.fr/sites/default/files/2023-03/Superficies_espaces_maritimes_Fr_230126.pdf",
+        "precision": "tableau, ligne « Polynésie française »"
+      }
+    ],
+    "fiche": "geo-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q009",
+    "theme": "geographie-culture",
+    "sous_theme": "mer-territoriale",
+    "difficulte": "difficile",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "La mer territoriale de la Polynésie française mesure 237 526 km². Pourquoi est-elle si vaste ?",
+    "propositions": [
+      "Parce qu'elle est mesurée autour de chacune des 118 îles",
+      "Parce qu'elle s'étend à 200 milles des côtes",
+      "Parce qu'elle inclut la ZEE",
+      "Parce que la PF bénéficie d'une largeur dérogatoire de 24 milles"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "La mer territoriale (12 milles) se mesure autour de chaque île : avec 118 îles dispersées, elle atteint 237 526 km², soit environ 67 fois les terres émergées. Elle ne comprend pas la ZEE (200 milles) et ne s'étend pas à 200 milles ; il n'existe pas de régime dérogatoire à la Convention de Montego Bay pour la PF.",
+    "sources": [
+      {
+        "titre": "Superficies des espaces maritimes français (tableau)",
+        "url": "https://limitesmaritimes.gouv.fr/sites/default/files/2023-03/Superficies_espaces_maritimes_Fr_230126.pdf",
+        "precision": "tableau, mer territoriale"
+      },
+      {
+        "titre": "État de l'environnement – Chapitre 1 : Présentation du territoire",
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-présentation-du-territoire.pdf",
+        "precision": "118 îles"
+      }
+    ],
+    "fiche": "geo-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q010",
+    "theme": "geographie-culture",
+    "sous_theme": "zee",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "« Quelle est la superficie de la ZEE polynésienne ? » Vous lisez 5,5 M km² sur un site public local. Que répondez-vous au jury ?",
+    "explication": "Répondre 4,54 M km² (4 541 204 km²) selon le tableau officiel des superficies des espaces maritimes français (SHOM / limitesmaritimes.gouv.fr, 26 janvier 2023), repris par l'IEOM ; environ 4,8 M km² si l'on compte tous les espaces maritimes. Le 5,5 M km² (service-public.pf / ADE, ISPF 2020) et le « environ 5 M km² » (DIREN) sont des chiffres anciens ou arrondis. La PF représente près de la moitié de la ZEE française. Montrer qu'on remonte à la source primaire et qu'on date le chiffre.",
+    "points_cles": [
+      "4 541 204 km² (SHOM 2023)",
+      "4 793 620 km² = tous espaces maritimes",
+      "5,5 M km² obsolète, encore affiché localement",
+      "Près de la moitié de la ZEE française",
+      "Réflexe : source primaire + date"
+    ],
+    "relances": [
+      "Quelles statistiques produire sur cet espace maritime ?",
+      "Qui exerce la police en mer ?"
+    ],
+    "sources": [
+      {
+        "titre": "Superficies des espaces maritimes français (tableau)",
+        "url": "https://limitesmaritimes.gouv.fr/sites/default/files/2023-03/Superficies_espaces_maritimes_Fr_230126.pdf",
+        "precision": "tableau 2023"
+      },
+      {
+        "titre": "Les chiffres clés de la Polynésie française 2023",
+        "url": "https://www.ieom.fr/IMG/pdf/polynesie_francaise_2023_chiffres_cles.pdf",
+        "precision": "chiffres clés 2023"
+      },
+      {
+        "titre": "La Polynésie française en bref",
+        "url": "https://www.service-public.pf/ade/la-polynesie-francaise-en-bref/",
+        "precision": "5,5 M km² (ancien chiffre)"
+      }
+    ],
+    "fiche": "geo-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q011",
+    "theme": "geographie-culture",
+    "sous_theme": "australes",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Entre les recensements de 2017 et 2022, quelle subdivision a perdu le plus d'habitants en proportion ?",
+    "propositions": [
+      "Les Tuamotu-Gambier",
+      "Les Marquises",
+      "Les îles Sous-le-Vent",
+      "Les Australes"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Les Australes : −5,4 % (Rurutu −12,3 %). Les Tuamotu-Gambier reculent aussi, mais moins (−0,9 %), tandis que les îles Sous-le-Vent (+1,7 %) et les Marquises (+1,4 %) progressent.",
+    "erreurs_frequentes": [
+      "Supposer que tous les archipels éloignés se dépeuplent (les Marquises progressent)"
+    ],
+    "sources": [
+      {
+        "titre": "En Polynésie française, la population augmente faiblement, de 1 % entre 2017 et 2022 (Insee Première n° 1990)",
+        "url": "https://www.insee.fr/fr/statistiques/7938439",
+        "precision": "évolution par archipel 2017-2022"
+      }
+    ],
+    "fiche": "geo-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q012",
+    "theme": "geographie-culture",
+    "sous_theme": "marquises",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Comme Tahiti ou Bora Bora, les îles Marquises sont entourées d'un lagon et d'un récif barrière.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Les Marquises sont des îles hautes aux côtes abruptes, sans récif barrière ni lagon ; leurs sommets volcaniques atteignent environ 1 100 m. Elles sont situées à environ 1 500 km au nord-est de Tahiti.",
+    "sources": [
+      {
+        "titre": "Les îles Marquises inscrites au patrimoine mondial de l'UNESCO",
+        "url": "https://www.culture.gouv.fr/fr/actualites/les-iles-marquises-inscrites-au-patrimoine-mondial-de-l-unesco",
+        "precision": "présentation du bien"
+      },
+      {
+        "titre": "État de l'environnement – Chapitre 1 : Présentation du territoire",
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-présentation-du-territoire.pdf",
+        "precision": "présentation des archipels"
+      }
+    ],
+    "fiche": "geo-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q013",
+    "theme": "geographie-culture",
+    "sous_theme": "tuamotu-gambier",
+    "difficulte": "difficile",
+    "niveau": "comprendre",
+    "type": "ouverte",
+    "enonce": "Le décret authentifiant le RP 2022 attribue 16 729 habitants (population municipale) à la subdivision « Tuamotu-Gambier ». Peut-on dire que les Tuamotu comptent 16 729 habitants ? Expliquez.",
+    "explication": "Non. La subdivision administrative réunit deux archipels : 16 communes aux Tuamotu et la commune des Gambier (1 570 habitants), soit 17 communes. Les Tuamotu seules comptent donc environ 15 159 habitants (calcul : 16 729 − 1 570). Par ailleurs 16 729 est une population municipale ; la population totale, doubles comptes inclus, est de 17 213. Leçon : la statistique officielle est publiée par subdivision de l'État, qui ne coïncide pas avec les archipels géographiques ; toujours préciser la maille et le concept de population.",
+    "points_cles": [
+      "Subdivision Tuamotu-Gambier = 2 archipels, 17 communes",
+      "Gambier : 1 570 habitants, Tuamotu ≈ 15 159 (calcul)",
+      "Population municipale (16 729) ≠ totale (17 213)",
+      "Subdivision administrative ≠ archipel géographique"
+    ],
+    "sources": [
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JOPF du 3 janvier 2023, tableaux I et II)",
+        "url": "https://www.ispf.pf/content//uploads/RP_2022_Decret_n_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_JOPF_778cd9be0e.pdf",
+        "precision": "tableau I (subdivisions) et tableau II (communes)"
+      },
+      {
+        "titre": "État de l'environnement – Chapitre 1 : Présentation du territoire",
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-présentation-du-territoire.pdf",
+        "precision": "archipels"
+      }
+    ],
+    "fiche": "geo-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q014",
+    "theme": "geographie-culture",
+    "sous_theme": "archipels",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Un élu des Australes vous demande des indicateurs pour suivre le « dépeuplement » de son archipel. Que proposez-vous ?",
+    "explication": "Partir du constat : −5,4 % aux Australes entre 2017 et 2022 (Rurutu −12,3 %), alors que les Marquises et les Sous-le-Vent progressent. Indicateurs : population par île et commune entre deux recensements, décomposition solde naturel / solde migratoire apparent, lieu de résidence antérieur (RP) pour mesurer les départs vers Tahiti, structure par âge et part des 60 ans et plus, jeunes scolarisés hors de l'île. Croiser avec l'emploi et la desserte. Limites : petits effectifs (précision, secret statistique), recensement seulement quinquennal.",
+    "points_cles": [
+      "Constat chiffré : Australes −5,4 %, Rurutu −12,3 %",
+      "Soldes naturel et migratoire",
+      "Résidence antérieure, structure par âge, jeunes partis étudier",
+      "Croisement emploi / desserte",
+      "Limites : petits effectifs, rythme quinquennal"
+    ],
+    "sources": [
+      {
+        "titre": "En Polynésie française, la population augmente faiblement, de 1 % entre 2017 et 2022 (Insee Première n° 1990)",
+        "url": "https://www.insee.fr/fr/statistiques/7938439",
+        "precision": "évolution par archipel, soldes"
+      },
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JOPF du 3 janvier 2023, tableaux I et II)",
+        "url": "https://www.ispf.pf/content//uploads/RP_2022_Decret_n_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_JOPF_778cd9be0e.pdf",
+        "precision": "populations légales par commune"
+      }
+    ],
+    "fiche": "geo-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q015",
+    "theme": "geographie-culture",
+    "sous_theme": "relief",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel est le point culminant de la Polynésie française ?",
+    "propositions": [
+      "Le mont Aorai, à Tahiti",
+      "Le volcan de Mehetia",
+      "Un sommet de Nuku Hiva, aux Marquises",
+      "Le mont Orohena, à Tahiti"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Le mont Orohena, 2 241 m, à Tahiti. L'Aorai, sommet le plus randonné de Tahiti, est moins élevé (son altitude n'est pas vérifiée dans le corpus) ; les sommets des Marquises plafonnent autour de 1 100 m ; Mehetia est une petite île volcanique des îles du Vent.",
+    "erreurs_frequentes": [
+      "Confondre Orohena et Aorai"
+    ],
+    "sources": [
+      {
+        "titre": "État de l'environnement – Chapitre 1 : Présentation du territoire",
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-présentation-du-territoire.pdf",
+        "precision": "relief de Tahiti"
+      },
+      {
+        "titre": "Les îles Marquises inscrites au patrimoine mondial de l'UNESCO",
+        "url": "https://www.culture.gouv.fr/fr/actualites/les-iles-marquises-inscrites-au-patrimoine-mondial-de-l-unesco",
+        "precision": "altitude des Marquises"
+      }
+    ],
+    "fiche": "geo-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (bonne réponse déplacée de B en D (équilibrage) ; altitude non sourcée de l'Aorai retirée)"
+  },
+  {
+    "id": "geo-q016",
+    "theme": "geographie-culture",
+    "sous_theme": "atolls",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Qu'est-ce qu'un atoll, forme dominante aux Tuamotu ?",
+    "propositions": [
+      "Une île haute volcanique jeune entourée d'un récif frangeant",
+      "Une île volcanique émergée sans lagon, aux côtes abruptes",
+      "Une étroite couronne corallienne sans relief entourant plus ou moins complètement un lagon",
+      "Un plateau calcaire soulevé de plusieurs centaines de mètres"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Une île basse corallienne : « une étroite couronne de corail, sans relief, entoure plus ou moins complètement un lagon », posée sur un ancien volcan immergé. Ce n'est pas une île volcanique émergée (Société, Marquises, Australes), ni une île haute à récif frangeant ; les atolls n'ont pas de relief.",
+    "sources": [
+      {
+        "titre": "État de l'environnement – Chapitre 1 : Présentation du territoire",
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-présentation-du-territoire.pdf",
+        "precision": "types d'îles"
+      }
+    ],
+    "fiche": "geo-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q017",
+    "theme": "geographie-culture",
+    "sous_theme": "risques",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Pourquoi les atolls des Tuamotu sont-ils particulièrement vulnérables au changement climatique, et quelles données l'ISPF peut-elle mobiliser ?",
+    "explication": "Les atolls sont des couronnes coralliennes sans relief (quelques mètres d'altitude) : exposés à la submersion par les houles et à la montée du niveau marin, avec une eau douce rare (lentille d'eau), une érosion des motu et un risque de blanchissement des coraux. Données utiles : population et logements géolocalisés du recensement, densités calculées sur les zones de peuplement (l'ISPF les délimite à moins de 200 m des habitations), structure par âge des populations exposées, croisement avec la topographie (Lidar) et les plans de prévention des risques.",
+    "points_cles": [
+      "Altitude de quelques mètres : submersion, montée des eaux",
+      "Eau douce rare, érosion, blanchissement",
+      "Données RP géolocalisées, zones de peuplement à < 200 m des habitations",
+      "Croisement avec topographie et PPR"
+    ],
+    "relances": [
+      "Quels archipels sont les plus exposés aux tsunamis ?"
+    ],
+    "sources": [
+      {
+        "titre": "État de l'environnement – Chapitre 1 : Présentation du territoire",
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-présentation-du-territoire.pdf",
+        "precision": "définition des atolls"
+      },
+      {
+        "titre": "La Polynésie française en cartes – Recensement 2022 (méthodologie)",
+        "url": "https://www.ispf.pf/content/uploads/La_polynesie_francaise_en_cartes_2022_96f40b014b.pdf",
+        "precision": "méthodologie des densités, zones de peuplement"
+      }
+    ],
+    "fiche": "geo-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q018",
+    "theme": "geographie-culture",
+    "sous_theme": "saisons",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle est la période de la saison cyclonique en Polynésie française ?",
+    "propositions": [
+      "De novembre à avril",
+      "De juin à octobre",
+      "De mai à octobre",
+      "Toute l'année, sans saisonnalité"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "De novembre à avril, c'est-à-dire pendant la saison chaude et humide (été austral). Les saisons sont inversées par rapport à l'hémisphère Nord : mai-octobre est la saison fraîche et sèche.",
+    "erreurs_frequentes": [
+      "Transposer le calendrier de l'Atlantique Nord (juin-novembre)"
+    ],
+    "sources": [
+      {
+        "titre": "En Polynésie française, Météo-France annonce « du jamais vu » pour la saison cyclonique",
+        "url": "https://www.lnc.nc/article/en-polynesie-francaise-meteo-france-annonce-du-jamais-vu-pour-la-saison-cyclonique",
+        "precision": "saison cyclonique novembre-avril"
+      }
+    ],
+    "fiche": "geo-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (bonne réponse déplacée de B en A (équilibrage))"
+  },
+  {
+    "id": "geo-q019",
+    "theme": "geographie-culture",
+    "sous_theme": "cyclones-2026",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon la prévision présentée par Météo-France le 27 octobre 2026, pour quels archipels le risque cyclonique de la saison 2026-2027 est-il jugé élevé ?",
+    "propositions": [
+      "Les Marquises et les Gambier",
+      "Les Australes seulement",
+      "Aucun : la saison s'annonce calme",
+      "La Société et les Tuamotu"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "La Société et les Tuamotu (au moins un phénomène nommé possible), dans un contexte d'El Niño qualifié de « très fort ». Le risque est modéré pour les Australes et faible pour les Marquises et les Gambier, où sont plutôt attendues des pluies très excédentaires (Marquises, nord des Tuamotu).",
+    "sources": [
+      {
+        "titre": "En Polynésie française, Météo-France annonce « du jamais vu » pour la saison cyclonique",
+        "url": "https://www.lnc.nc/article/en-polynesie-francaise-meteo-france-annonce-du-jamais-vu-pour-la-saison-cyclonique",
+        "precision": "prévision saisonnière du 27/10/2026"
+      }
+    ],
+    "fiche": "geo-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (bonne réponse déplacée de C en D (équilibrage))"
+  },
+  {
+    "id": "geo-q020",
+    "theme": "geographie-culture",
+    "sous_theme": "risques",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "La saison cyclonique 2026-2027 s'annonce exceptionnelle (El Niño « très fort »). Votre directeur vous demande quels indicateurs de l'ISPF pourraient en être affectés et comment l'institut peut aider à la gestion du risque.",
+    "explication": "Météo-France (27 octobre 2026) annonce un risque élevé sur la Société et les Tuamotu ; les références passées sont les saisons El Niño 1982-1983 et 1997-1998, très destructrices. Indicateurs exposés : fréquentation touristique, prix des produits frais et inflation alimentaire, production agricole, activité du BTP (reconstruction), finances publiques (secours). Contribution de l'ISPF : populations et logements par zone exposée (données géolocalisées du RP), densités, indicateurs de vulnérabilité (âge, type de logement, isolement), mesure ex post des dégâts. La sécurité civile relève de l'État (Haut-commissaire, plan ORSEC) avec Météo-France.",
+    "points_cles": [
+      "Risque élevé Société et Tuamotu (Météo-France, oct. 2026)",
+      "Indicateurs touchés : tourisme, prix, agriculture, BTP, finances publiques",
+      "Apport ISPF : population exposée, vulnérabilité, mesure des dégâts",
+      "Compétence État pour la sécurité civile (Haut-commissaire)"
+    ],
+    "relances": [
+      "Comment mesurer l'impact d'un cyclone sur l'inflation ?",
+      "Quel lien entre El Niño et le risque cyclonique en Polynésie centrale ?"
+    ],
+    "sources": [
+      {
+        "titre": "En Polynésie française, Météo-France annonce « du jamais vu » pour la saison cyclonique",
+        "url": "https://www.lnc.nc/article/en-polynesie-francaise-meteo-france-annonce-du-jamais-vu-pour-la-saison-cyclonique",
+        "precision": "prévision 2026-2027 et rappel 1982-83"
+      },
+      {
+        "titre": "La Polynésie française en cartes – Recensement 2022 (méthodologie)",
+        "url": "https://www.ispf.pf/content/uploads/La_polynesie_francaise_en_cartes_2022_96f40b014b.pdf",
+        "precision": "données géolocalisées du recensement"
+      }
+    ],
+    "fiche": "geo-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q021",
+    "theme": "geographie-culture",
+    "sous_theme": "population-legale",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle est la population municipale de la Polynésie française au recensement de 2022 (décret n° 2022-1592) ?",
+    "propositions": [
+      "278 786",
+      "283 147",
+      "268 207",
+      "295 000"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "278 786 habitants (population municipale) ; 283 147 en population totale, doubles comptes inclus. 268 207 était la population municipale de 2012. L'INSEE arrondit à « 279 000 habitants ».",
+    "erreurs_frequentes": [
+      "Confondre population municipale et population totale"
+    ],
+    "sources": [
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JOPF du 3 janvier 2023, tableaux I et II)",
+        "url": "https://www.ispf.pf/content//uploads/RP_2022_Decret_n_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_JOPF_778cd9be0e.pdf",
+        "precision": "art. 1er"
+      },
+      {
+        "titre": "En Polynésie française, la population augmente faiblement, de 1 % entre 2017 et 2022 (Insee Première n° 1990)",
+        "url": "https://www.insee.fr/fr/statistiques/7938439",
+        "precision": "≈ 279 000 habitants"
+      }
+    ],
+    "fiche": "geo-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (bonne réponse déplacée de C en A (équilibrage))"
+  },
+  {
+    "id": "geo-q022",
+    "theme": "geographie-culture",
+    "sous_theme": "population-legale",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Pourquoi la population totale (283 147) dépasse-t-elle la population municipale (278 786) ?",
+    "propositions": [
+      "Elle inclut les touristes présents le jour du recensement",
+      "Elle inclut la population comptée à part, d'où des doubles comptes",
+      "Elle est actualisée au 1er janvier 2023",
+      "Elle inclut les Polynésiens résidant en métropole"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "La population totale ajoute à la population municipale (résidents habituels) la population comptée à part : personnes ayant une résidence dans la commune mais résidant habituellement ailleurs (élèves internes, militaires…). À l'échelle de la PF, elle comporte donc des doubles comptes. Ce n'est ni une estimation actualisée, ni une prise en compte des touristes ou des expatriés.",
+    "sources": [
+      {
+        "titre": "La Polynésie française en cartes – Recensement 2022 (méthodologie)",
+        "url": "https://www.ispf.pf/content/uploads/La_polynesie_francaise_en_cartes_2022_96f40b014b.pdf",
+        "precision": "concepts de population"
+      },
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JOPF du 3 janvier 2023, tableaux I et II)",
+        "url": "https://www.ispf.pf/content//uploads/RP_2022_Decret_n_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_JOPF_778cd9be0e.pdf",
+        "precision": "tableau I"
+      }
+    ],
+    "fiche": "geo-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q023",
+    "theme": "geographie-culture",
+    "sous_theme": "communes",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle est la commune la plus peuplée de Polynésie française au RP 2022 ?",
+    "propositions": [
+      "Papeete",
+      "Punaauia",
+      "Moorea-Maiao",
+      "Faa'a"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Faa'a (29 826 habitants), devant Punaauia (28 781) et Papeete (26 654), qui n'est que troisième. Moorea-Maiao compte 18 201 habitants.",
+    "erreurs_frequentes": [
+      "Penser que la capitale est la commune la plus peuplée"
+    ],
+    "sources": [
+      {
+        "titre": "Populations légales des communes et des communes associées de Polynésie française en 2022",
+        "url": "https://www.insee.fr/fr/statistiques/6690032",
+        "precision": "classement des communes"
+      }
+    ],
+    "fiche": "geo-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q024",
+    "theme": "geographie-culture",
+    "sous_theme": "evolution",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Entre 2017 et 2022, la population de la Polynésie française a augmenté de 1 % par an.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux : +1,0 % sur cinq ans, soit environ +0,2 % par an (≈ 570 habitants de plus par an). Le solde naturel (≈ +0,7 point par an) est presque annulé par un solde migratoire apparent négatif (≈ −0,5 point par an) : 20 500 départs en cinq ans, dont 6 100 jeunes de 18 à 25 ans.",
+    "sources": [
+      {
+        "titre": "En Polynésie française, la population augmente faiblement, de 1 % entre 2017 et 2022 (Insee Première n° 1990)",
+        "url": "https://www.insee.fr/fr/statistiques/7938439",
+        "precision": "croissance 2017-2022, soldes"
+      }
+    ],
+    "fiche": "geo-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q025",
+    "theme": "geographie-culture",
+    "sous_theme": "repartition",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle part de la population municipale réside aux îles du Vent (RP 2022) ?",
+    "propositions": [
+      "Environ 50 %",
+      "Environ 60 %",
+      "Environ 75 %",
+      "Environ 90 %"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "75,3 % (209 980 habitants sur 278 786), dont environ 69 % pour la seule Tahiti. Les îles Sous-le-Vent pèsent 12,9 %, les Tuamotu-Gambier 6,0 %, les Marquises 3,4 % et les Australes 2,4 %.",
+    "sources": [
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JOPF du 3 janvier 2023, tableaux I et II)",
+        "url": "https://www.ispf.pf/content//uploads/RP_2022_Decret_n_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_JOPF_778cd9be0e.pdf",
+        "precision": "tableau I"
+      }
+    ],
+    "fiche": "geo-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q026",
+    "theme": "geographie-culture",
+    "sous_theme": "recensement",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Que retenez-vous du recensement de 2022 ? Quels enjeux en tirez-vous pour les politiques publiques ?",
+    "explication": "Collecte du 18 août au 17 septembre 2022 (ISPF avec l'INSEE), résultats authentifiés par le décret n° 2022-1592 du 20 décembre 2022, applicables au 1er janvier 2023 : 278 786 habitants. Constats : quasi-stagnation (+1 % en 5 ans), déficit migratoire inédit (20 500 départs, dont 6 100 jeunes de 18-25 ans), vieillissement (âge médian 34 ans contre 21 en 1988 ; 15 % de 60 ans et plus contre 12 % en 2017), ICF 1,8, macrocéphalie de Tahiti (75 % aux îles du Vent), recul des Australes. Enjeux : retraites et santé, logement, attractivité pour les jeunes, aménagement des archipels.",
+    "points_cles": [
+      "Chiffres et date de référence (278 786 ; décret 2022-1592 ; en vigueur au 1/01/2023)",
+      "Croissance quasi nulle et émigration des jeunes",
+      "Vieillissement : âge médian 34 ans, 60 ans et + à 15 %",
+      "Concentration à Tahiti, déclin des Australes",
+      "Enjeux : protection sociale, logement, attractivité"
+    ],
+    "relances": [
+      "Comment mesure-t-on le solde migratoire ?",
+      "Pourquoi un recensement exhaustif tous les cinq ans plutôt qu'une collecte annuelle tournante ?"
+    ],
+    "sources": [
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JOPF du 3 janvier 2023, tableaux I et II)",
+        "url": "https://www.ispf.pf/content//uploads/RP_2022_Decret_n_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_JOPF_778cd9be0e.pdf",
+        "precision": "art. 1er, art. 4, tableau I"
+      },
+      {
+        "titre": "En Polynésie française, la population augmente faiblement, de 1 % entre 2017 et 2022 (Insee Première n° 1990)",
+        "url": "https://www.insee.fr/fr/statistiques/7938439",
+        "precision": "soldes, âge, fécondité"
+      },
+      {
+        "titre": "La Polynésie française en cartes – Recensement 2022 (méthodologie)",
+        "url": "https://www.ispf.pf/content/uploads/La_polynesie_francaise_en_cartes_2022_96f40b014b.pdf",
+        "precision": "dates de collecte"
+      }
+    ],
+    "fiche": "geo-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q027",
+    "theme": "geographie-culture",
+    "sous_theme": "communes",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Combien la Polynésie française compte-t-elle de communes et de subdivisions administratives ?",
+    "propositions": [
+      "48 communes et 5 subdivisions",
+      "76 communes et 5 subdivisions",
+      "48 communes et 6 subdivisions",
+      "98 communes et 5 subdivisions"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "48 communes réparties en 5 subdivisions administratives de l'État : îles du Vent (13), îles Sous-le-Vent (7), Marquises (6), Australes (5), Tuamotu-Gambier (17). 98 est le nombre de communes associées ; 76 celui des îles habitées.",
+    "sources": [
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JOPF du 3 janvier 2023, tableaux I et II)",
+        "url": "https://www.ispf.pf/content//uploads/RP_2022_Decret_n_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_JOPF_778cd9be0e.pdf",
+        "precision": "tableau I"
+      }
+    ],
+    "fiche": "geo-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q028",
+    "theme": "geographie-culture",
+    "sous_theme": "subdivisions",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Les cinq subdivisions administratives correspondent exactement aux cinq archipels géographiques.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La subdivision Tuamotu-Gambier réunit deux archipels, tandis que la Société est découpée en deux subdivisions (îles du Vent et îles Sous-le-Vent). Les subdivisions sont des circonscriptions déconcentrées de l'État, à ne confondre ni avec les archipels ni avec les sections électorales de l'APF.",
+    "sources": [
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JOPF du 3 janvier 2023, tableaux I et II)",
+        "url": "https://www.ispf.pf/content//uploads/RP_2022_Decret_n_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_JOPF_778cd9be0e.pdf",
+        "precision": "tableau I"
+      },
+      {
+        "titre": "État de l'environnement – Chapitre 1 : Présentation du territoire",
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-présentation-du-territoire.pdf",
+        "precision": "archipels"
+      }
+    ],
+    "fiche": "geo-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q029",
+    "theme": "geographie-culture",
+    "sous_theme": "communes-associees",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "D'après le tableau II du décret authentifiant le RP 2022, combien de communes associées compte la Polynésie française ?",
+    "propositions": [
+      "48",
+      "76",
+      "98",
+      "118"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "98 communes associées, réparties dans 30 des 48 communes (décompte effectué sur le tableau II du décret 2022-1592). Les 18 autres communes, comme Papeete, Faa'a ou Punaauia, n'en ont pas. Exemples : Rangiroa (Makatea, Mataiva, Rangiroa, Tikehau), Moorea-Maiao (6), Huahine (8), Tahaa (8).",
+    "sources": [
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JOPF du 3 janvier 2023, tableaux I et II)",
+        "url": "https://www.ispf.pf/content//uploads/RP_2022_Decret_n_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_JOPF_778cd9be0e.pdf",
+        "precision": "tableau II (décompte)"
+      }
+    ],
+    "fiche": "geo-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q030",
+    "theme": "geographie-culture",
+    "sous_theme": "communes-associees",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "Pourquoi existe-t-il des communes associées en Polynésie française, et quel intérêt présentent-elles pour le statisticien ?",
+    "explication": "Une commune peut regrouper plusieurs îles ou atolls (ex. Rangiroa avec Makatea, Mataiva et Tikehau). La commune associée, héritière des anciens districts, permet de maintenir une représentation de chaque île ou village (maire délégué, mairie annexe, section électorale) : c'est une réponse à l'éclatement insulaire. On en compte 98 dans 30 communes. Pour l'ISPF, c'est une maille fine de diffusion : les populations légales des communes associées sont authentifiées par décret à chaque recensement.",
+    "points_cles": [
+      "Réponse à l'éclatement insulaire : une commune, plusieurs îles",
+      "Représentation : maire délégué, section électorale",
+      "98 communes associées dans 30 communes",
+      "Maille statistique fine, populations authentifiées par décret"
+    ],
+    "relances": [
+      "Qu'est-ce qu'une subdivision administrative et qui la dirige ?",
+      "Quel est le lien entre communes et Pays (FIP) ?"
+    ],
+    "sources": [
+      {
+        "titre": "Décret n° 2022-1592 du 20 décembre 2022 authentifiant les résultats du recensement de la population 2022 de Polynésie française (JOPF du 3 janvier 2023, tableaux I et II)",
+        "url": "https://www.ispf.pf/content//uploads/RP_2022_Decret_n_2022_1592_du_20_decembre_2022_authentifiant_les_resultats_du_recensement_de_la_population_2022_JOPF_778cd9be0e.pdf",
+        "precision": "art. 3 et tableau II"
+      }
+    ],
+    "fiche": "geo-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q031",
+    "theme": "geographie-culture",
+    "sous_theme": "cables-sous-marins",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Le câble domestique Natitua, mis en service en décembre 2018, a permis de connecter au haut débit :",
+    "propositions": [
+      "Tahiti à Hawaï",
+      "10 îles des Tuamotu et des Marquises par câble, 20 îles au total avec le relais hertzien",
+      "Tubuai et Rurutu aux Australes",
+      "Les 76 îles habitées"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "10 îles des Tuamotu et des Marquises par câble (≈ 2 600 km), et 10 autres îles par faisceaux hertziens en 2019, soit 20 îles. Maître d'ouvrage : l'OPT, avec un prêt AFD de 6 M€. Les Australes (Tubuai, Rurutu) relèvent du projet distinct Natitua Sud ; Hawaï est relié par Honotua (international), Samoa et les îles Cook par Manatua (régional).",
+    "erreurs_frequentes": [
+      "Dire « 20 îles câblées » : 10 seulement le sont par câble"
+    ],
+    "sources": [
+      {
+        "titre": "Natitua Sud : projet de réalisation d'un câble sous-marin reliant Tahiti à Tubuai et Rurutu",
+        "url": "https://www.service-public.pf/dgen/natitua-sud-projet-de-realisation-dun-cable-sous-marin-reliant-tahiti-a-tubuai-et-rurutu/",
+        "precision": "présentation du projet"
+      },
+      {
+        "titre": "Connecter les archipels polynésiens au haut débit avec le câble sous-marin Natitua",
+        "url": "https://www.afd.fr/fr/carte-des-projets/connecter-les-archipels-polynesiens-au-haut-debit-avec-le-cable-sous-marin-natitua",
+        "precision": "fiche projet AFD"
+      }
+    ],
+    "fiche": "geo-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q032",
+    "theme": "geographie-culture",
+    "sous_theme": "cables-sous-marins",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Quel est le rôle principal du câble Manatua, dont l'atterrage à Toahotu a eu lieu en janvier 2020 ?",
+    "propositions": [
+      "Relier les Marquises à Tahiti",
+      "Offrir une seconde route internationale qui sécurise Honotua, via Samoa, Niue et les îles Cook",
+      "Remplacer le câble Honotua, mis hors service",
+      "Raccorder Tubuai et Rurutu"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Manatua est un câble régional reliant la PF (Tahiti, Bora Bora) à Samoa, Niue et aux îles Cook (Rarotonga, Aitutaki) ; il sécurise le câble international Honotua en offrant une seconde route. Il ne dessert pas les Marquises (Natitua) ni les Australes (Natitua Sud) et ne remplace pas Honotua.",
+    "sources": [
+      {
+        "titre": "Cérémonie d'atterrage du câble sous-marin Manatua à Toahotu",
+        "url": "https://www.service-public.pf/dgen/ceremonie-datterrage-du-cable-sous-marin-manatua-a-toahotu/",
+        "precision": "cérémonie d'atterrage, tracé et objectifs"
+      }
+    ],
+    "fiche": "geo-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q033",
+    "theme": "geographie-culture",
+    "sous_theme": "natitua-sud",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelles îles le câble Natitua Sud (820 km) doit-il relier à Tahiti ?",
+    "propositions": [
+      "Rangiroa et Fakarava",
+      "Nuku Hiva et Hiva Oa",
+      "Tubuai et Rurutu",
+      "Mangareva et Hao"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Tubuai (765 km depuis Tahiti) et Rurutu (branche de 55 km), aux Australes, pour 10 Tbit/s ; financement ≈ 24 % État, 45 % Pays, le reste OPT, agence du numérique et emprunt. La mise en service était visée mi-2022 ; la date d'ouverture commerciale reste à vérifier.",
+    "sources": [
+      {
+        "titre": "Natitua Sud : projet de réalisation d'un câble sous-marin reliant Tahiti à Tubuai et Rurutu",
+        "url": "https://www.service-public.pf/dgen/natitua-sud-projet-de-realisation-dun-cable-sous-marin-reliant-tahiti-a-tubuai-et-rurutu/",
+        "precision": "caractéristiques et financement"
+      }
+    ],
+    "fiche": "geo-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q034",
+    "theme": "geographie-culture",
+    "sous_theme": "continuite-territoriale",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "La continuité territoriale est-elle assurée en Polynésie française ? Quels indicateurs proposeriez-vous pour piloter une politique de désenclavement ?",
+    "explication": "Constat : 76 îles habitées, un Marquisien ou un habitant des Gambier parcourt près de 3 000 km aller-retour pour rejoindre Papeete ; réseaux étoilés depuis Tahiti (aérien, maritime), coûts élevés, fréquences faibles vers les petites îles. Le numérique progresse (Natitua 2018 : 20 îles connectées ; Manatua 2020 ; Natitua Sud aux Australes) mais n'est pas universel. Compétence principalement du Pays (transport interinsulaire, télécoms via l'OPT). Indicateurs : temps et coût d'accès à Papeete, fréquence des dessertes, écarts de prix Tahiti/archipels, taux d'équipement internet des ménages par île (RP), migrations des jeunes.",
+    "points_cles": [
+      "Constat d'éloignement chiffré (≈ 3 000 km A/R)",
+      "Trois réseaux : aérien, maritime, numérique ; desserte en étoile depuis Tahiti",
+      "Progrès du câble mais fracture numérique persistante",
+      "Compétence du Pays (OPT, transport interinsulaire)",
+      "Indicateurs : coût, temps, fréquence, prix, internet, migrations"
+    ],
+    "relances": [
+      "Quel est l'apport du numérique à la collecte statistique ?",
+      "Faut-il subventionner les lignes non rentables ?"
+    ],
+    "sources": [
+      {
+        "titre": "État de l'environnement – Chapitre 1 : Présentation du territoire",
+        "url": "https://www.service-public.pf/diren/wp-content/uploads/sites/17/2019/05/CHAPITRE-01-présentation-du-territoire.pdf",
+        "precision": "distances internes"
+      },
+      {
+        "titre": "Natitua Sud : projet de réalisation d'un câble sous-marin reliant Tahiti à Tubuai et Rurutu",
+        "url": "https://www.service-public.pf/dgen/natitua-sud-projet-de-realisation-dun-cable-sous-marin-reliant-tahiti-a-tubuai-et-rurutu/",
+        "precision": "Natitua / Natitua Sud"
+      },
+      {
+        "titre": "Connecter les archipels polynésiens au haut débit avec le câble sous-marin Natitua",
+        "url": "https://www.afd.fr/fr/carte-des-projets/connecter-les-archipels-polynesiens-au-haut-debit-avec-le-cable-sous-marin-natitua",
+        "precision": "20 îles connectées"
+      },
+      {
+        "titre": "Cérémonie d'atterrage du câble sous-marin Manatua à Toahotu",
+        "url": "https://www.service-public.pf/dgen/ceremonie-datterrage-du-cable-sous-marin-manatua-a-toahotu/",
+        "precision": "Manatua"
+      }
+    ],
+    "fiche": "geo-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "texte-evolutif",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q035",
+    "theme": "geographie-culture",
+    "sous_theme": "langues",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Combien de langues autochtones l'Atlas linguistique de Polynésie française (Charpentier & François, 2015) distingue-t-il ?",
+    "propositions": [
+      "Une seule, le tahitien, avec des variantes dialectales",
+      "Cinq, une par archipel",
+      "Sept",
+      "Une vingtaine de langues distinctes"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Sept langues, toutes austronésiennes de la branche polynésienne : tahitien, pa'umotu, marquisien ('eo enata / 'eo enana), mangarevien, austral, ra'ivavae et rapa ; soit une vingtaine de parlers avec les dialectes. Ce n'est ni une langue unique avec des dialectes, ni une par archipel (5), ni une par île habitée.",
+    "erreurs_frequentes": [
+      "Assimiler « reo mā'ohi » au seul tahitien sans préciser"
+    ],
+    "sources": [
+      {
+        "titre": "Langues et cité n° 28 – Les langues de Polynésie française",
+        "url": "https://www.culture.gouv.fr/Media/Thematiques/Langue-francaise-et-langues-de-France/fichiers/publications_dglflf/Langues-et-cite/Langues-et-cite-n-29-Les-langues-de-Polynesie-francaise",
+        "precision": "présentation de l'Atlas linguistique"
+      }
+    ],
+    "fiche": "cult-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q036",
+    "theme": "geographie-culture",
+    "sous_theme": "pratiques",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "qcm",
+    "enonce": "Au recensement de 2012, quelle part des 15 ans et plus parlait le plus couramment une langue polynésienne en famille ?",
+    "propositions": [
+      "28 %",
+      "53 %",
+      "73 %",
+      "95 %"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "28 %, contre 70 % pour le français. Pourtant 73 % déclaraient comprendre, parler, lire et écrire une langue polynésienne : compétence déclarée et pratique familiale divergent. La transmission s'érode : 53 % des 75-79 ans, mais 17 % seulement des 15-19 ans. Le chiffre de 95 % correspond à la compétence en français.",
+    "erreurs_frequentes": [
+      "Confondre compétence déclarée (73 %) et langue parlée en famille (28 %)"
+    ],
+    "sources": [
+      {
+        "titre": "Langues et cité n° 28 – Les langues de Polynésie française",
+        "url": "https://www.culture.gouv.fr/Media/Thematiques/Langue-francaise-et-langues-de-France/fichiers/publications_dglflf/Langues-et-cite/Langues-et-cite-n-29-Les-langues-de-Polynesie-francaise",
+        "precision": "résultats du RP 2012"
+      }
+    ],
+    "fiche": "cult-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q037",
+    "theme": "geographie-culture",
+    "sous_theme": "transmission",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le tahitien est-il une langue en danger ? Quelles données mobiliser pour piloter une politique linguistique ?",
+    "explication": "Signes d'érosion : en 2012, une langue polynésienne était la langue familiale de 53 % des 75-79 ans mais de 17 % des 15-19 ans ; 28 % des 15 ans et plus la parlaient en famille contre 70 % pour le français. En 2005, plus de 83 % des enfants répondaient en français à des parents bilingues, alors que 97 % des familles voulaient que l'enfant apprenne le tahitien à l'école. Facteurs : urbanisation, prestige du français, école. Le tahitien, langue véhiculaire, menace aussi les langues des archipels. Leviers : enseignement depuis 1982 (2 h 30 par semaine ; 5 h expérimentées depuis 2016), Académie tahitienne (1972), médias, Heiva ; l'enseignement ne peut être obligatoire (CC 2004). Données : module langue du RP par âge et par île (atlas RP 2022 à exploiter), enquêtes sociolinguistiques, évaluation des dispositifs scolaires.",
+    "points_cles": [
+      "Chiffres d'érosion générationnelle (53 % vs 17 %)",
+      "Écart compétence déclarée / pratique familiale",
+      "Tahitien véhiculaire vs langues des archipels",
+      "Leviers : école (1982, sites 5 h), Académie, Heiva, médias ; enseignement non obligatoire",
+      "Données : module langue du RP, enquêtes, évaluations"
+    ],
+    "relances": [
+      "Quelles questions le recensement pose-t-il sur la langue ?",
+      "Quel rôle pour l'Académie tahitienne ?"
+    ],
+    "sources": [
+      {
+        "titre": "Langues et cité n° 28 – Les langues de Polynésie française",
+        "url": "https://www.culture.gouv.fr/Media/Thematiques/Langue-francaise-et-langues-de-France/fichiers/publications_dglflf/Langues-et-cite/Langues-et-cite-n-29-Les-langues-de-Polynesie-francaise",
+        "precision": "RP 2012, enquête 2005, enseignement"
+      },
+      {
+        "titre": "Statuts de l'Académie tahitienne – Fare Vāna'a",
+        "url": "https://www.farevanaa.pf/static/statuts.pdf",
+        "precision": "missions de l'Académie"
+      },
+      {
+        "titre": "Décision n° 2004-490 DC du 12 février 2004 – Loi organique portant statut d'autonomie de la Polynésie française",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2004/2004490DC.htm",
+        "precision": "cons. 70"
+      }
+    ],
+    "fiche": "cult-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "chiffre-date",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q038",
+    "theme": "geographie-culture",
+    "sous_theme": "identite",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2004 (n° 45, p. 3) : « L'identité polynésienne »",
+    "explication": "Sujet ouvert : construire une réponse structurée. Fondements : langues (sept langues autochtones, tahitien véhiculaire mais en recul dans la transmission familiale), patrimoine (marae, Taputapuātea 2017, Marquises 2024), expressions culturelles réhabilitées (Heiva issu du Tiurai de 1881, renommé en 1985), navigation et calendrier (Hōkūle'a 1976, Matari'i i ni'a férié depuis 2025). Identité plurielle : diversité des archipels, métissage, place du français et du christianisme. Tension entre tradition et modernité, rôle des institutions culturelles (Académie 1972, Maison de la culture, Musée). Conclure sur une identité vivante, que les politiques publiques peuvent documenter (données de langue du RP) et soutenir.",
+    "points_cles": [
+      "Plan structuré (fondements / pluralité / tensions)",
+      "Langues : diversité et érosion de la transmission",
+      "Patrimoine et renouveau culturel datés (1881, 1985, 2017, 2024, 2025)",
+      "Pluralité des archipels et métissage",
+      "Rôle des institutions et des données publiques"
+    ],
+    "relances": [
+      "L'identité polynésienne est-elle compatible avec le français comme seule langue officielle ?",
+      "Quel rôle pour les archipels dans cette identité ?"
+    ],
+    "sources": [
+      {
+        "titre": "Langues et cité n° 28 – Les langues de Polynésie française",
+        "url": "https://www.culture.gouv.fr/Media/Thematiques/Langue-francaise-et-langues-de-France/fichiers/publications_dglflf/Langues-et-cite/Langues-et-cite-n-29-Les-langues-de-Polynesie-francaise",
+        "precision": "langues et pratiques"
+      },
+      {
+        "titre": "Petite histoire du Heiva",
+        "url": "https://maisondelaculture.pf/petite-histoire-du-heiva",
+        "precision": "histoire du Heiva"
+      },
+      {
+        "titre": "« Te Henua Enata – Les îles Marquises » classées à l'Unesco (Hiro'a n° 201, septembre 2024)",
+        "url": "https://www.service-public.pf/dcp/2024/09/27/te-henua-enata-les-iles-marquises-classees-a-lunesco-hiroa-n-201-septembre-2024/",
+        "precision": "inscription des Marquises"
+      },
+      {
+        "titre": "En Polynésie, le 20 novembre devient férié tandis que le 29 juin sera travaillé",
+        "url": "https://outremers360.com/bassin-pacifique-appli/en-polynesie-le-20-novembre-devient-ferie-tandis-que-le-29-juin-sera-travaille",
+        "precision": "20 novembre férié"
+      }
+    ],
+    "fiche": "cult-01",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours d'attaché de la FPPF – interne / intégration, voie générale",
+      "annee": 2004,
+      "epreuve": "Entretien avec le jury (« Liste des questions – Entretien avec le jury »)",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/entretien_avec_le_jury_par_voie_generale_2004-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (annale_ref harmonisé d'après ann-03)"
+  },
+  {
+    "id": "geo-q039",
+    "theme": "geographie-culture",
+    "sous_theme": "langue-officielle",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Le tahitien est, avec le français, langue officielle de la Polynésie française.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Selon l'article 57, alinéa 1er, de la loi organique n° 2004-192, « le français est la langue officielle de la Polynésie française ». Le tahitien et les autres langues polynésiennes sont reconnus comme éléments de l'identité culturelle et enseignés, mais ne sont pas officiels.",
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – extraits dont l'art. 57 (reproduction)",
+        "url": "https://axl.cefan.ulaval.ca/pacifique/polfrloi-2004.htm",
+        "precision": "art. 57"
+      },
+      {
+        "titre": "Décision n° 2004-490 DC du 12 février 2004 – Loi organique portant statut d'autonomie de la Polynésie française",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2004/2004490DC.htm",
+        "precision": "cons. 68-69"
+      }
+    ],
+    "fiche": "cult-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q040",
+    "theme": "geographie-culture",
+    "sous_theme": "conseil-constitutionnel",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Quelle réserve le Conseil constitutionnel (décision n° 2004-490 DC du 12 février 2004) a-t-il émise sur l'enseignement du tahitien prévu à l'article 57 ?",
+    "propositions": [
+      "L'enseignement doit être réservé à l'école primaire",
+      "L'enseignement doit se faire exclusivement en français",
+      "L'article 57 est entièrement de nature organique",
+      "L'enseignement ne peut être obligatoire ni pour les élèves ni pour les enseignants"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Cet enseignement « ne saurait revêtir pour autant un caractère obligatoire ni pour les élèves ou étudiants, ni pour les enseignants » (cons. 70). Le Conseil n'a pas censuré l'article ; il a jugé que seul l'alinéa 1er (le français, langue officielle) avait valeur organique (cons. 68). Il n'a pas limité l'enseignement au primaire : l'article 57 le prévoit aussi dans le second degré et le supérieur.",
+    "sources": [
+      {
+        "titre": "Décision n° 2004-490 DC du 12 février 2004 – Loi organique portant statut d'autonomie de la Polynésie française",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2004/2004490DC.htm",
+        "precision": "cons. 68 et 70"
+      },
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – extraits dont l'art. 57 (reproduction)",
+        "url": "https://axl.cefan.ulaval.ca/pacifique/polfrloi-2004.htm",
+        "precision": "art. 57"
+      }
+    ],
+    "fiche": "cult-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (bonne réponse déplacée de B en D (équilibrage))"
+  },
+  {
+    "id": "geo-q041",
+    "theme": "geographie-culture",
+    "sous_theme": "conseil-etat",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "qcm",
+    "enonce": "Par un arrêt du 13 juin 2013 (n° 361767), le Conseil d'État a déclaré illégales deux lois du pays de 2012 sur la retraite. Pour quel motif ?",
+    "propositions": [
+      "Leur contenu méconnaissait le principe d'égalité",
+      "Les textes publiés au JOPF n'avaient pas été traduits",
+      "Les débats avaient été conduits en tahitien, ce qui entrave notamment le contrôle de légalité",
+      "Le quorum n'était pas atteint"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Lors de la séance d'adoption du 10 juillet 2012, les débats avaient été conduits en tahitien par le vice-président qui présidait, en méconnaissance de l'art. 57 al. 1er de la LO. Selon le CE, cela « a notamment pour conséquence d'entraver l'exercice du contrôle de légalité » et empêche les tiers de connaître les motifs et la portée des textes. Le motif est procédural : ni le contenu des lois, ni l'absence de traduction des textes publiés, ni un défaut de quorum. Les lois du pays n° 2012-10 et 2012-12 ne peuvent être promulguées (la 2012-11 n'est pas censurée).",
+    "sources": [
+      {
+        "titre": "Conseil d'État, 13 juin 2013, n° 361767 (et jointes)",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2013-06-13/361767",
+        "precision": "considérants sur la régularité de la séance du 10/07/2012"
+      }
+    ],
+    "fiche": "cult-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q042",
+    "theme": "geographie-culture",
+    "sous_theme": "usage-administration",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "situation",
+    "enonce": "Vous êtes ingénieur à l'ISPF. Votre directeur souhaite publier une synthèse du recensement en tahitien. Est-ce possible juridiquement, et à quelles conditions ?",
+    "explication": "Oui, en complément d'une version française. L'art. 57 de la LO 2004-192 impose l'usage du français aux personnes morales de droit public (l'ISPF est un EPA du Pays) et aux usagers dans leurs relations avec l'administration ; le Conseil d'État a sanctionné l'usage du tahitien dans les actes et débats délibératifs de l'APF (2006 pour le règlement intérieur, 2013 pour deux lois du pays). Mais le même article reconnaît les langues polynésiennes comme éléments de l'identité culturelle : une traduction, un support bilingue ou une diffusion orale en reo sont possibles, la version française faisant foi. Intérêt : accessibilité, promotion du reo.",
+    "points_cles": [
+      "Français obligatoire pour les personnes morales de droit public (art. 57 al. 1er)",
+      "Jurisprudence CE 2006 et 2013 sur l'APF",
+      "Traduction / bilinguisme possible en complément",
+      "La version française fait foi",
+      "Intérêt : accessibilité et promotion des langues"
+    ],
+    "sources": [
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – extraits dont l'art. 57 (reproduction)",
+        "url": "https://axl.cefan.ulaval.ca/pacifique/polfrloi-2004.htm",
+        "precision": "art. 57"
+      },
+      {
+        "titre": "Conseil d'État, 29 mars 2006, Haut-commissaire de la République en Polynésie française, n° 282335 (Lebon)",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2006-03-29/282335",
+        "precision": "annulation de l'art. 15 du règlement intérieur de l'APF"
+      },
+      {
+        "titre": "Conseil d'État, 13 juin 2013, n° 361767 (et jointes)",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2013-06-13/361767",
+        "precision": "lois du pays 2012"
+      }
+    ],
+    "fiche": "cult-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q043",
+    "theme": "geographie-culture",
+    "sous_theme": "langue-officielle",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Faut-il rendre le tahitien co-officiel en Polynésie française ?",
+    "explication": "Rappeler le droit positif : art. 2 de la Constitution (« La langue de la République est le français »), art. 57 al. 1er de la LO 2004-192 (seul alinéa organique selon la décision 2004-490 DC), enseignement du tahitien non obligatoire ; jurisprudence du CE (2006, règlement intérieur de l'APF ; 2013, lois du pays illégales car débats conduits en tahitien). Une co-officialité exigerait au moins une révision de la LO, voire de la Constitution. Arguments pour : identité, reconnaissance, revitalisation d'une langue dont la transmission familiale recule. Arguments contre : unité, égalité d'accès, intelligibilité du droit et contrôle de légalité (motif du CE en 2013), diversité des autres langues polynésiennes. Position nuancée : bilinguisme pratique (traduction simultanée, supports bilingues, enseignement renforcé) sans remettre en cause le cadre constitutionnel actuel.",
+    "points_cles": [
+      "Cadre : art. 2 Constitution, art. 57 LO, décision 2004-490 DC",
+      "Jurisprudence CE 2006 et 2013",
+      "Révision nécessaire (LO, voire Constitution)",
+      "Arguments pour / contre équilibrés",
+      "Position personnelle nuancée et respectueuse du droit"
+    ],
+    "relances": [
+      "Que dit l'article 75-1 de la Constitution ?",
+      "Quelle place pour les autres langues polynésiennes ?"
+    ],
+    "sources": [
+      {
+        "titre": "Décision n° 2004-490 DC du 12 février 2004 – Loi organique portant statut d'autonomie de la Polynésie française",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2004/2004490DC.htm",
+        "precision": "cons. 68-70"
+      },
+      {
+        "titre": "Loi organique n° 2004-192 du 27 février 2004 portant statut d'autonomie de la Polynésie française – extraits dont l'art. 57 (reproduction)",
+        "url": "https://axl.cefan.ulaval.ca/pacifique/polfrloi-2004.htm",
+        "precision": "art. 57"
+      },
+      {
+        "titre": "Conseil d'État, 29 mars 2006, Haut-commissaire de la République en Polynésie française, n° 282335 (Lebon)",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2006-03-29/282335",
+        "precision": "arrêt de 2006"
+      },
+      {
+        "titre": "Conseil d'État, 13 juin 2013, n° 361767 (et jointes)",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2013-06-13/361767",
+        "precision": "arrêt de 2013"
+      },
+      {
+        "titre": "Langues et cité n° 28 – Les langues de Polynésie française",
+        "url": "https://www.culture.gouv.fr/Media/Thematiques/Langue-francaise-et-langues-de-France/fichiers/publications_dglflf/Langues-et-cite/Langues-et-cite-n-29-Les-langues-de-Polynesie-francaise",
+        "precision": "pratiques linguistiques"
+      }
+    ],
+    "fiche": "cult-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q044",
+    "theme": "geographie-culture",
+    "sous_theme": "taputapuatea",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Le premier site polynésien inscrit au patrimoine mondial de l'UNESCO, Taputapuātea, se trouve :",
+    "propositions": [
+      "À Tahiti, inscrit en 2017",
+      "À Raiatea, inscrit en 2017",
+      "À Raiatea, inscrit en 2024",
+      "À Nuku Hiva, inscrit en 2017"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "À Raiatea (îles Sous-le-Vent), inscrit le 9 juillet 2017 lors de la 41e session du Comité (Cracovie). C'est un paysage sacré terrestre et marin centré sur le marae de Taputapuātea, qui témoigne de l'expansion polynésienne. Il n'est ni à Tahiti, ni aux Marquises (inscrites en 2024) ; Taputapuātea est aussi le nom d'une commune de Raiatea.",
+    "sources": [
+      {
+        "titre": "Françoise Nyssen se félicite de l'inscription sur la liste du patrimoine mondial de Taputapuātea et de Strasbourg",
+        "url": "https://www.culture.gouv.fr/presse/archives-presse/archives-communiques-de-presse-2012-2018/annee-2017/Francoise-Nyssen-se-felicite-de-l-inscription-sur-la-liste-du-patrimoine-mondial-de-l-UNESCO-du-site-Taputapuatea-et-de-Strasbourg-Grande-I",
+        "precision": "inscription du 9/07/2017"
+      },
+      {
+        "titre": "« Te Henua Enata – Les îles Marquises » classées à l'Unesco (Hiro'a n° 201, septembre 2024)",
+        "url": "https://www.service-public.pf/dcp/2024/09/27/te-henua-enata-les-iles-marquises-classees-a-lunesco-hiroa-n-201-septembre-2024/",
+        "precision": "« premier site polynésien »"
+      }
+    ],
+    "fiche": "cult-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q045",
+    "theme": "geographie-culture",
+    "sous_theme": "marquises",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Le bien « Te Henua Enata – Les îles Marquises » a été inscrit au patrimoine mondial :",
+    "propositions": [
+      "En 2017, comme bien naturel",
+      "En 2024, comme bien culturel uniquement",
+      "En 2025, comme bien mixte",
+      "En 2024, comme bien mixte (culturel et naturel)"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Le 26 juillet 2024 (46e session, New Delhi), à l'unanimité des 21 États du Comité, comme bien mixte en série (critères culturels iii et vi, naturels vii, ix et x) de 7 composantes couvrant 345 749 ha, dont 315 069 ha marins. Ce n'est pas un bien seulement naturel, ni seulement culturel ; 2017 est l'année de Taputapuātea.",
+    "erreurs_frequentes": [
+      "Dater l'inscription de 2023 ou 2025",
+      "Présenter le bien comme seulement naturel"
+    ],
+    "sources": [
+      {
+        "titre": "« Te Henua Enata – Les îles Marquises » classées à l'Unesco (Hiro'a n° 201, septembre 2024)",
+        "url": "https://www.service-public.pf/dcp/2024/09/27/te-henua-enata-les-iles-marquises-classees-a-lunesco-hiroa-n-201-septembre-2024/",
+        "precision": "date, vote, superficie"
+      },
+      {
+        "titre": "Les îles Marquises inscrites au patrimoine mondial de l'UNESCO",
+        "url": "https://www.culture.gouv.fr/fr/actualites/les-iles-marquises-inscrites-au-patrimoine-mondial-de-l-unesco",
+        "precision": "critères, bien mixte"
+      }
+    ],
+    "fiche": "cult-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (bonne réponse déplacée de C en D (équilibrage))"
+  },
+  {
+    "id": "geo-q046",
+    "theme": "geographie-culture",
+    "sous_theme": "marquises",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Que signifie l'expression « bien mixte en série » appliquée aux îles Marquises ?",
+    "explication": "« Mixte » : le bien est inscrit à la fois sur des critères culturels (iii, vi : sculpture monumentale, sites lithiques, tradition orale, peuplement depuis près de 1 000 ans) et naturels (vii, ix, x : paysages, écosystèmes terrestres et marins, biodiversité). Il fait partie des 40 biens mixtes du monde. « En série » : il est formé de 7 composantes géographiquement séparées (Eiao et Hatutu, Ua Huka, Nuku Hiva, Ua Pou, Hiva Oa et Tahuata, Fatu Uku, Fatu Iva), chacune avec une zone marine de 3 milles nautiques. Surface : 345 749 ha, dont 30 680 ha terrestres (≈ 29 % des terres de l'archipel).",
+    "points_cles": [
+      "Mixte = critères culturels et naturels",
+      "En série = 7 composantes séparées",
+      "Zone marine de 3 milles par composante",
+      "Chiffres : 345 749 ha, inscription du 26/07/2024"
+    ],
+    "sources": [
+      {
+        "titre": "Les îles Marquises inscrites au patrimoine mondial de l'UNESCO",
+        "url": "https://www.culture.gouv.fr/fr/actualites/les-iles-marquises-inscrites-au-patrimoine-mondial-de-l-unesco",
+        "precision": "critères, biens mixtes, zones marines"
+      },
+      {
+        "titre": "« Te Henua Enata – Les îles Marquises » classées à l'Unesco (Hiro'a n° 201, septembre 2024)",
+        "url": "https://www.service-public.pf/dcp/2024/09/27/te-henua-enata-les-iles-marquises-classees-a-lunesco-hiroa-n-201-septembre-2024/",
+        "precision": "composantes et superficies"
+      }
+    ],
+    "fiche": "cult-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q047",
+    "theme": "geographie-culture",
+    "sous_theme": "patrimoine",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Quels effets attendez-vous de l'inscription des Marquises au patrimoine mondial, et comment les mesurer ?",
+    "explication": "Effets positifs : notoriété, tourisme culturel et de nature, fierté identitaire, mobilisation pour la protection (candidature portée depuis la proposition de Lucien Kimitete en 1993). Risques et contraintes : capacité d'accueil et desserte limitées (archipel à ≈ 1 500 km de Tahiti), pression sur les sites, retombées locales à garantir, obligations de gestion (plan de gestion associant l'État, partie à la Convention de 1972, le Pays et les communes ; rapports périodiques). Mesure : fréquentation touristique par archipel, capacité et occupation de l'hébergement, emplois, dépenses des visiteurs, état de conservation des sites.",
+    "points_cles": [
+      "Retombées : notoriété, tourisme, identité",
+      "Contraintes : desserte, capacité d'accueil, préservation",
+      "Obligations de gestion (État, Pays, communes)",
+      "Indicateurs : fréquentation, hébergement, emploi, dépenses, conservation"
+    ],
+    "relances": [
+      "Qui est compétent en matière de patrimoine en Polynésie ?",
+      "Qu'est-ce qu'un marae ?"
+    ],
+    "sources": [
+      {
+        "titre": "« Te Henua Enata – Les îles Marquises » classées à l'Unesco (Hiro'a n° 201, septembre 2024)",
+        "url": "https://www.service-public.pf/dcp/2024/09/27/te-henua-enata-les-iles-marquises-classees-a-lunesco-hiroa-n-201-septembre-2024/",
+        "precision": "historique de la candidature"
+      },
+      {
+        "titre": "Les îles Marquises inscrites au patrimoine mondial de l'UNESCO",
+        "url": "https://www.culture.gouv.fr/fr/actualites/les-iles-marquises-inscrites-au-patrimoine-mondial-de-l-unesco",
+        "precision": "description du bien, situation"
+      }
+    ],
+    "fiche": "cult-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q048",
+    "theme": "geographie-culture",
+    "sous_theme": "heiva",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle affirmation sur l'histoire du Heiva i Tahiti est exacte ?",
+    "propositions": [
+      "Il a été créé en 1985 pour célébrer l'autonomie interne",
+      "Il descend du Tiurai, fête du 14 juillet apparue en 1881, et a pris son nom actuel en 1985",
+      "Il a été créé par Madeleine Moua en 1956",
+      "Il est organisé par l'Académie tahitienne depuis 1972"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Le Heiva descend du Tiurai, fêtes du 14 juillet organisées à partir de 1881, qui ont permis le retour des danses traditionnelles interdites par le code Pōmare de 1819. En 1956, Madeleine Moua et sa troupe « Heiva » renouvellent le Tiurai. Le nom « Heiva i Tahiti » date de 1985 (Gaston Flosse, pour marquer l'autonomie) : seul le nom date de 1985, pas la fête. L'organisateur actuel est Te Fare Tauhiti Nui – Maison de la culture.",
+    "erreurs_frequentes": [
+      "Dater la création du Heiva de 1985"
+    ],
+    "sources": [
+      {
+        "titre": "Petite histoire du Heiva",
+        "url": "https://maisondelaculture.pf/petite-histoire-du-heiva",
+        "precision": "repères 1819, 1881, 1956, 1985"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée – année 2025, fiches 3.6.1.11 (MTI) et 3.6.1.12 (TFTN)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6.1.11_EPA_MTI_Musee_Tahiti_iles.pdf",
+        "precision": "fiche TFTN : organisation du Heiva"
+      }
+    ],
+    "fiche": "cult-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q049",
+    "theme": "geographie-culture",
+    "sous_theme": "heiva",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Que dit le Heiva de la société polynésienne contemporaine ?",
+    "explication": "Histoire de répression puis de renaissance : danses interdites par le code Pōmare (1819), autorisées seulement à certains jours sous le protectorat (1847), upa upa interdite (1849), puis retour avec le Tiurai (1881), renouveau avec Madeleine Moua (1956) et nouveau nom en 1985, après l'autonomie de 1984. Le Heiva est aujourd'hui un vecteur d'affirmation identitaire et de transmission (textes en reo, chants tarava de chaque archipel), un lieu de création, un fait social (groupes de quartiers et de communes) et une activité économique et touristique, produite par un EPA du Pays (TFTN). Tension entre tradition et création, dimension mesurable (fréquentation, emploi culturel, dépenses).",
+    "points_cles": [
+      "Répression (1819, 1847, 1849) puis renaissance (1881, 1956, 1985)",
+      "Affirmation identitaire et transmission de la langue",
+      "Dimension sociale (groupes, communes) et économique",
+      "Tradition vs création",
+      "Organisateur : TFTN (EPA du Pays)"
+    ],
+    "sources": [
+      {
+        "titre": "Petite histoire du Heiva",
+        "url": "https://maisondelaculture.pf/petite-histoire-du-heiva",
+        "precision": "histoire et catégories du Heiva"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée – année 2025, fiches 3.6.1.11 (MTI) et 3.6.1.12 (TFTN)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6.1.11_EPA_MTI_Musee_Tahiti_iles.pdf",
+        "precision": "rôle de TFTN"
+      },
+      {
+        "titre": "Langues et cité n° 28 – Les langues de Polynésie française",
+        "url": "https://www.culture.gouv.fr/Media/Thematiques/Langue-francaise-et-langues-de-France/fichiers/publications_dglflf/Langues-et-cite/Langues-et-cite-n-29-Les-langues-de-Polynesie-francaise",
+        "precision": "Heiva et transmission de la langue"
+      }
+    ],
+    "fiche": "cult-04",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q050",
+    "theme": "geographie-culture",
+    "sous_theme": "culture-tradition",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2004 (n° 9, p. 1) : « Culture et tradition sont elles synonymes ? »",
+    "explication": "Définir : la tradition est ce qui est transmis du passé (savoirs, rites, pratiques) ; la culture est l'ensemble vivant des pratiques, langues, arts et représentations d'une société, qui intègre la tradition mais aussi l'innovation et les apports extérieurs. Illustration polynésienne : le Heiva, héritier des danses anciennes interdites en 1819, s'est reconstruit à partir du Tiurai colonial de 1881 et du travail de création de Madeleine Moua (1956) ; ses catégories de concours mêlent formes anciennes et créations. Le tahitien, langue de tradition, se renouvelle (lexique de l'Académie) mais recule dans la transmission familiale. Conclusion : non synonymes ; une culture vivante réinterprète sa tradition, ce qui suppose une transmission active.",
+    "points_cles": [
+      "Définitions distinctes (transmission du passé vs ensemble vivant)",
+      "Exemple du Heiva : interdiction, réinvention, création",
+      "Exemple de la langue : tradition et renouvellement",
+      "Conclusion nuancée : la culture réinterprète la tradition"
+    ],
+    "relances": [
+      "Une tradition réinventée est-elle moins authentique ?",
+      "Quel rôle des pouvoirs publics dans la transmission ?"
+    ],
+    "sources": [
+      {
+        "titre": "Petite histoire du Heiva",
+        "url": "https://maisondelaculture.pf/petite-histoire-du-heiva",
+        "precision": "histoire du Heiva"
+      },
+      {
+        "titre": "Langues et cité n° 28 – Les langues de Polynésie française",
+        "url": "https://www.culture.gouv.fr/Media/Thematiques/Langue-francaise-et-langues-de-France/fichiers/publications_dglflf/Langues-et-cite/Langues-et-cite-n-29-Les-langues-de-Polynesie-francaise",
+        "precision": "transmission des langues"
+      },
+      {
+        "titre": "Statuts de l'Académie tahitienne – Fare Vāna'a",
+        "url": "https://www.farevanaa.pf/static/statuts.pdf",
+        "precision": "missions de l'Académie"
+      }
+    ],
+    "fiche": "cult-04",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours d'attaché de la FPPF – interne / intégration, voie générale",
+      "annee": 2004,
+      "epreuve": "Entretien avec le jury (« Liste des questions – Entretien avec le jury »)",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/entretien_avec_le_jury_par_voie_generale_2004-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (annale_ref harmonisé d'après ann-03)"
+  },
+  {
+    "id": "geo-q051",
+    "theme": "geographie-culture",
+    "sous_theme": "mondialisation",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2004 (n° 40, p. 3) : « La mondialisation : risque ou chance pour la culture polynésienne ? »",
+    "explication": "Risques : uniformisation, recul des langues polynésiennes devant le français et l'anglais (en 2012, 17 % des 15-19 ans parlaient surtout une langue polynésienne en famille contre 53 % des 75-79 ans), folklorisation touristique, perte des savoirs. Chances : rayonnement (Taputapuātea 2017, Marquises 2024 au patrimoine mondial), circulation océanienne (accueil de Hōkūle'a en 1976 et 2025), économie culturelle (Heiva, artisanat), numérique pour la transmission, prêts d'objets de musées européens. Conclusion : la mondialisation est ambivalente ; tout dépend des politiques de transmission (école, institutions culturelles) et de la capacité à mesurer et suivre la vitalité culturelle.",
+    "points_cles": [
+      "Risques : uniformisation, recul des langues, folklorisation",
+      "Chances : rayonnement UNESCO, réseaux océaniens, économie culturelle, numérique",
+      "Exemples polynésiens datés",
+      "Rôle des politiques publiques de transmission"
+    ],
+    "relances": [
+      "Le tourisme protège-t-il ou menace-t-il la culture ?"
+    ],
+    "sources": [
+      {
+        "titre": "Langues et cité n° 28 – Les langues de Polynésie française",
+        "url": "https://www.culture.gouv.fr/Media/Thematiques/Langue-francaise-et-langues-de-France/fichiers/publications_dglflf/Langues-et-cite/Langues-et-cite-n-29-Les-langues-de-Polynesie-francaise",
+        "precision": "pratiques linguistiques RP 2012"
+      },
+      {
+        "titre": "Françoise Nyssen se félicite de l'inscription sur la liste du patrimoine mondial de Taputapuātea et de Strasbourg",
+        "url": "https://www.culture.gouv.fr/presse/archives-presse/archives-communiques-de-presse-2012-2018/annee-2017/Francoise-Nyssen-se-felicite-de-l-inscription-sur-la-liste-du-patrimoine-mondial-de-l-UNESCO-du-site-Taputapuatea-et-de-Strasbourg-Grande-I",
+        "precision": "Taputapuātea"
+      },
+      {
+        "titre": "« Te Henua Enata – Les îles Marquises » classées à l'Unesco (Hiro'a n° 201, septembre 2024)",
+        "url": "https://www.service-public.pf/dcp/2024/09/27/te-henua-enata-les-iles-marquises-classees-a-lunesco-hiroa-n-201-septembre-2024/",
+        "precision": "Marquises"
+      },
+      {
+        "titre": "Cinquantenaire de Hōkūle'a : les pirogues traditionnelles accueillies à Taputapuātea puis à Pā'ofa'i (Hiro'a n° 212, août 2025)",
+        "url": "https://www.service-public.pf/dcp/2025/08/18/cinquantenairedehokulealespiroguestraditionnellesaccueillisataputapuateapuispaofai-aout-2025/",
+        "precision": "accueil de Hōkūle'a"
+      },
+      {
+        "titre": "Petite histoire du Heiva",
+        "url": "https://maisondelaculture.pf/petite-histoire-du-heiva",
+        "precision": "Heiva"
+      }
+    ],
+    "fiche": "cult-04",
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours d'attaché de la FPPF – interne / intégration, voie générale",
+      "annee": 2004,
+      "epreuve": "Entretien avec le jury (« Liste des questions – Entretien avec le jury »)",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/entretien_avec_le_jury_par_voie_generale_2004-2.pdf"
+    },
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (annale_ref harmonisé d'après ann-03)"
+  },
+  {
+    "id": "geo-q052",
+    "theme": "geographie-culture",
+    "sous_theme": "matarii",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Depuis 2025, quel jour férié célèbre Matari'i i ni'a en Polynésie française, et quel jour a-t-il remplacé ?",
+    "propositions": [
+      "Le 20 mai, en remplacement du 14 juillet",
+      "Le 20 novembre, en remplacement du 29 juin",
+      "Le 29 juin, en remplacement du 20 novembre",
+      "Le 20 novembre, en remplacement du 5 mars"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Le 20 novembre (Matari'i i ni'a, « jour de l'an polynésien ») est férié à partir de 2025, en remplacement du 29 juin (fête de l'Autonomie, créée en 1985), qui redevient un jour travaillé. Le 14 juillet et le 5 mars (arrivée de l'Évangile) ne sont pas concernés.",
+    "sources": [
+      {
+        "titre": "En Polynésie, le 20 novembre devient férié tandis que le 29 juin sera travaillé",
+        "url": "https://outremers360.com/bassin-pacifique-appli/en-polynesie-le-20-novembre-devient-ferie-tandis-que-le-29-juin-sera-travaille",
+        "precision": "décision du conseil des ministres"
+      }
+    ],
+    "fiche": "cult-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q053",
+    "theme": "geographie-culture",
+    "sous_theme": "navigation",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Pourquoi l'arrivée de la pirogue Hōkūle'a à Tahiti en 1976 est-elle un moment fondateur, et comment son cinquantenaire a-t-il été célébré ?",
+    "explication": "Hōkūle'a, pirogue double hawaïenne, a relié Hawaï à Tahiti en 1976 en navigation traditionnelle sans instruments : elle a démontré la faisabilité des voyages des ancêtres et lancé la renaissance culturelle polynésienne. Environ 17 000 personnes l'ont accueillie sur la plage Sigogne à Papeete, rebaptisée plage Hōkūle'a. En 2025, dans le cadre du voyage Moananuiākea, Hōkūle'a, accompagnée de Hikianalia et de la pirogue tahitienne Fa'afaite, a été accueillie à Taputapuātea (24 juin) puis à Pā'ofa'i, Papeete (28 juin), lors de cérémonies organisées par la DCP avec Tainui – Friends of Hokule'a, le Conservatoire et l'association Fa'afaite i te ao mā'ohi. Nuance : Hōkūle'a est hawaïenne, pas tahitienne.",
+    "points_cles": [
+      "Démonstration de la navigation traditionnelle sans instruments",
+      "17 000 personnes en 1976, plage Hōkūle'a",
+      "Renaissance culturelle polynésienne",
+      "Cinquantenaire : Taputapuātea 24/06/2025, Pā'ofa'i 28/06/2025, avec Fa'afaite",
+      "Pirogue hawaïenne, et non tahitienne"
+    ],
+    "sources": [
+      {
+        "titre": "Cinquantenaire de Hōkūle'a : les pirogues traditionnelles accueillies à Taputapuātea puis à Pā'ofa'i (Hiro'a n° 212, août 2025)",
+        "url": "https://www.service-public.pf/dcp/2025/08/18/cinquantenairedehokulealespiroguestraditionnellesaccueillisataputapuateapuispaofai-aout-2025/",
+        "precision": "accueil de 1976 et cérémonies de juin 2025"
+      }
+    ],
+    "fiche": "cult-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "stable",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q054",
+    "theme": "geographie-culture",
+    "sous_theme": "matarii",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Que représente, selon vous, le remplacement du jour férié du 29 juin par celui du 20 novembre ?",
+    "explication": "Le 29 juin (fête de l'Autonomie, créée en 1985) renvoyait à une date politico-institutionnelle, également date de la cession du royaume par Pōmare V en 1880. Le 20 novembre (Matari'i i ni'a, lever des Pléiades ouvrant la saison d'abondance dans le calendrier traditionnel, « jour de l'an polynésien ») est une date culturelle ancestrale. Le changement, décidé en conseil des ministres et effectif à partir de 2025, traduit une affirmation identitaire, dans la continuité de la renaissance culturelle (navigation, Heiva). Effet économique a priori neutre : un férié en remplace un autre. Rester mesuré sur la portée politique ; signaler que les dates de Matari'i sont astronomiques et approximatives.",
+    "points_cles": [
+      "29 juin : fête de l'Autonomie (1985), date de 1880",
+      "20 novembre : Matari'i i ni'a, calendrier ancestral",
+      "Effectif à partir de 2025, décision du conseil des ministres",
+      "Affirmation identitaire, renaissance culturelle",
+      "Neutralité économique, posture mesurée"
+    ],
+    "relances": [
+      "Qu'est-ce que Matari'i i raro ?",
+      "Quel lien avec les saisons climatiques ?"
+    ],
+    "sources": [
+      {
+        "titre": "En Polynésie, le 20 novembre devient férié tandis que le 29 juin sera travaillé",
+        "url": "https://outremers360.com/bassin-pacifique-appli/en-polynesie-le-20-novembre-devient-ferie-tandis-que-le-29-juin-sera-travaille",
+        "precision": "décision du conseil des ministres"
+      },
+      {
+        "titre": "Articles sur Matari'i i ni'a / i raro (Outremers360, Tahiti Tourisme)",
+        "url": "https://outremers360.com/bassin-pacifique-appli/histoires-et-cultures-doceanie-en-polynesie-francaise-quand-un-lever-detoiles-devient-un-jour-ferie-par-alexandre-juster",
+        "precision": "Pléiades, saisons d'abondance (extraits, non vérifié)"
+      }
+    ],
+    "fiche": "cult-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "actualite",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q055",
+    "theme": "geographie-culture",
+    "sous_theme": "etablissements",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel établissement public du Pays organise le Heiva i Tahiti, le Hura Tapairu et le Heiva des écoles ?",
+    "propositions": [
+      "Te Fare Tauhiti Nui – Maison de la culture",
+      "Fare Vāna'a – Académie tahitienne",
+      "Te Fare Iamanaha – Musée de Tahiti et des îles",
+      "La Direction de la culture et du patrimoine (DCP)"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Te Fare Tauhiti Nui – Maison de la culture (TFTN), EPA installé boulevard Pomare à Papeete. Te Fare Iamanaha est le Musée de Tahiti et des îles (Punaauia) ; Fare Vāna'a est l'Académie tahitienne ; la DCP est une direction de l'administration du Pays (cérémonies patrimoniales, magazine Hiro'a), pas un EPA.",
+    "erreurs_frequentes": [
+      "Confondre Te Fare Iamanaha (musée), Te Fare Tauhiti Nui (Maison de la culture) et Fare Vāna'a (Académie)"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée – année 2025, fiches 3.6.1.11 (MTI) et 3.6.1.12 (TFTN)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6.1.11_EPA_MTI_Musee_Tahiti_iles.pdf",
+        "precision": "fiche 3.6.1.12 (TFTN) et fiche 3.6.1.11 (MTI)"
+      }
+    ],
+    "fiche": "cult-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (bonne réponse déplacée de C en A (équilibrage))"
+  },
+  {
+    "id": "geo-q056",
+    "theme": "geographie-culture",
+    "sous_theme": "academie",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle affirmation sur l'Académie tahitienne – Fare Vāna'a est exacte ?",
+    "propositions": [
+      "Elle a été créée par la loi organique de 2004",
+      "Elle a été créée en 1972 et compte 20 membres",
+      "Elle organise le Heiva i Tahiti",
+      "Elle est un service du Musée de Tahiti et des îles"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Créée par la délibération n° 72-92 du 2 août 1972 de l'Assemblée territoriale, elle compte 20 membres et un bureau, le To'ohitu, de 7 membres élus pour 3 ans. Sa mission est de sauvegarder et enrichir la langue (vocabulaire, grammaire, orthographe, promotion de l'enseignement). Elle n'organise pas le Heiva (TFTN), ne date pas de la loi organique de 2004 et n'est pas installée au musée.",
+    "sources": [
+      {
+        "titre": "Statuts de l'Académie tahitienne – Fare Vāna'a",
+        "url": "https://www.farevanaa.pf/static/statuts.pdf",
+        "precision": "statuts"
+      }
+    ],
+    "fiche": "cult-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "geo-q057",
+    "theme": "geographie-culture",
+    "sous_theme": "politique-culturelle",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Le ministre de la Culture vous demande de proposer un tableau de bord pour évaluer la politique culturelle du Pays. Que proposez-vous ?",
+    "explication": "Partir des acteurs : la DCP et les EPA du Pays (TFTN – Maison de la culture, Te Fare Iamanaha – Musée de Tahiti et des îles, Conservatoire), dont le rapport annuel du Président à l'APF publie l'activité, les comptes et les effectifs. Indicateurs : fréquentation (entrées au musée, spectateurs du Heiva et des manifestations), publics scolaires, coût par visiteur et part de la culture dans le budget du Pays, emploi culturel, retombées touristiques, vitalité linguistique (module langue du RP). Méthode : définitions stables, séries dans le temps, ventilation par archipel, sources administratives croisées avec des enquêtes. Parallèle : l'ISPF est lui aussi un EPA du Pays soumis au même reporting.",
+    "points_cles": [
+      "Acteurs : DCP, TFTN, Musée, Conservatoire (EPA)",
+      "Source : rapport annuel du Président à l'APF",
+      "Indicateurs de fréquentation, coût, emploi, tourisme, langue",
+      "Méthode : séries, définitions, ventilation géographique",
+      "Parallèle avec le statut d'EPA de l'ISPF"
+    ],
+    "relances": [
+      "Comment mesurer l'impact de la réouverture de la salle permanente du musée ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée – année 2025, fiches 3.6.1.11 (MTI) et 3.6.1.12 (TFTN)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/03.6.1.11_EPA_MTI_Musee_Tahiti_iles.pdf",
+        "precision": "rapport du Président 2025, fiches EPA culturels"
+      },
+      {
+        "titre": "Langues et cité n° 28 – Les langues de Polynésie française",
+        "url": "https://www.culture.gouv.fr/Media/Thematiques/Langue-francaise-et-langues-de-France/fichiers/publications_dglflf/Langues-et-cite/Langues-et-cite-n-29-Les-langues-de-Polynesie-francaise",
+        "precision": "données de langue"
+      }
+    ],
+    "fiche": "cult-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "stabilite": "regle-institutionnelle",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  }
+]

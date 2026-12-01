@@ -1,0 +1,1629 @@
+[
+  {
+    "id": "env-q001",
+    "theme": "environnement",
+    "sous_theme": "projections-tracc",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon la note Météo-France (DRIAS) de mars 2026, quels niveaux de réchauffement la TRACC retient-elle pour la Polynésie française aux horizons 2030, 2050 et 2100, par rapport à l'ère préindustrielle ?",
+    "propositions": [
+      "+1,5 °C / +2 °C / +3 °C",
+      "+0,5 °C / +0,9 °C / +1,6 °C",
+      "+1,2 °C / +1,6 °C / +2,3 °C",
+      "+2 °C / +3 °C / +4 °C"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "La TRACC déclinée pour la Polynésie donne +1,2 / +1,6 / +2,3 °C par rapport au préindustriel. +1,5 / +2 / +3 °C, c'est la TRACC mondiale. +0,5 / +0,9 / +1,6 °C, ce sont les mêmes niveaux polynésiens mais mesurés par rapport à 1991-2020. +2 / +3 / +4 °C ne correspond à aucune trajectoire de la note.",
+    "erreurs_frequentes": [
+      "Confondre la TRACC mondiale et sa déclinaison polynésienne",
+      "Oublier la période de référence (préindustriel ou 1991-2020)"
+    ],
+    "sources": [
+      {
+        "titre": "Évolution du climat en Polynésie française selon la TRACC - Archipel des Tuamotu (note d'accompagnement)",
+        "url": "https://www.drias-climat.fr/document/Note_accompagnement_Tuamotu_2026-05-21.pdf",
+        "precision": "tableau 3 (TRACC Polynésie)"
+      },
+      {
+        "titre": "Communiqué de presse : Météo-France met progressivement à disposition de nouvelles projections climatiques pour les outre-mer",
+        "url": "https://meteofrance.fr/sites/meteofrance.fr/files/files/editorial/2025.10_cp_climat_outremer.pdf",
+        "precision": "TRACC"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q002",
+    "theme": "environnement",
+    "sous_theme": "projections-tracc",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "« D'après Météo-France, la température en Polynésie française aura augmenté de 2,3 °C en 2100 : c'est une prévision. »",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. +2,3 °C (par rapport au préindustriel) est le niveau de réchauffement polynésien associé à l'horizon 2100 de la TRACC : une cible d'adaptation, pas une prévision datée. La TRACC traduit les engagements actuels des États sans mesure additionnelle. Rapporté à 1991-2020, ce niveau ne vaut que +1,6 °C.",
+    "erreurs_frequentes": [
+      "Lire une trajectoire d'adaptation comme une prévision"
+    ],
+    "sources": [
+      {
+        "titre": "Évolution du climat en Polynésie française selon la TRACC - Archipel des Tuamotu (note d'accompagnement)",
+        "url": "https://www.drias-climat.fr/document/Note_accompagnement_Tuamotu_2026-05-21.pdf",
+        "precision": "présentation de la TRACC, tableau 3"
+      },
+      {
+        "titre": "Communiqué de presse : Météo-France met progressivement à disposition de nouvelles projections climatiques pour les outre-mer",
+        "url": "https://meteofrance.fr/sites/meteofrance.fr/files/files/editorial/2025.10_cp_climat_outremer.pdf",
+        "precision": "TRACC"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q003",
+    "theme": "environnement",
+    "sous_theme": "constats-observes",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "À la station de Takaroa (Tuamotu), comment a évolué le nombre annuel de nuits chaudes (température minimale ≥ 26 °C) selon Météo-France ?",
+    "propositions": [
+      "D'environ 140 par an dans les années 1960-70 à environ 75 aujourd'hui",
+      "Il est resté stable, autour de 75 par an",
+      "D'environ 20 par an à environ 40 par an",
+      "D'environ 75 par an dans les années 1960-70 à près de 140 par an sur les dix dernières années"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "La note DRIAS Tuamotu relève environ 75 nuits chaudes par an dans les années 1960-70 et près de 140 par an sur les dix dernières années, soit presque un doublement. La première proposition inverse la tendance, la deuxième nie le réchauffement observé (+0,9 °C sur 1964-2024 à Takaroa), la troisième donne des ordres de grandeur faux.",
+    "sources": [
+      {
+        "titre": "Évolution du climat en Polynésie française selon la TRACC - Archipel des Tuamotu (note d'accompagnement)",
+        "url": "https://www.drias-climat.fr/document/Note_accompagnement_Tuamotu_2026-05-21.pdf",
+        "precision": "constats observés, station de Takaroa"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q004",
+    "theme": "environnement",
+    "sous_theme": "precipitations",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "« Aux Tuamotu, les précipitations ont nettement diminué depuis 1964. »",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Météo-France ne relève pas de tendance significative des pluies aux Tuamotu depuis 1964, et n'en projette pas non plus (moins de 5 %). En revanche, les modèles s'accordent sur un allongement des périodes sèches à partir de +1,6 °C. La variabilité naturelle (ENSO, position de la ZCPS) reste dominante.",
+    "erreurs_frequentes": [
+      "Affirmer « il pleut moins » sans donnée",
+      "Confondre cumul de pluie et durée des périodes sèches"
+    ],
+    "sources": [
+      {
+        "titre": "Évolution du climat en Polynésie française selon la TRACC - Archipel des Tuamotu (note d'accompagnement)",
+        "url": "https://www.drias-climat.fr/document/Note_accompagnement_Tuamotu_2026-05-21.pdf",
+        "precision": "précipitations : constats et projections"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q005",
+    "theme": "environnement",
+    "sous_theme": "variabilite-naturelle",
+    "difficulte": "difficile",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Selon la note Météo-France sur les Tuamotu, à quel risque un épisode La Niña est-il surtout associé ?",
+    "propositions": [
+      "Un risque accru de sécheresse, surtout au nord des Tuamotu",
+      "Un risque accru de fortes pluies",
+      "Aucun effet notable sur les pluies",
+      "Une baisse durable des températures nocturnes"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "La note associe La Niña à un risque de sécheresse, surtout au nord des Tuamotu, et El Niño à un risque accru de fortes pluies (deuxième proposition, qui inverse les rôles). L'ENSO et la position de la ZCPS sont présentés comme les principaux facteurs de variabilité naturelle, d'où la troisième proposition fausse. La note ne relie pas La Niña à une baisse durable des nuits chaudes.",
+    "sources": [
+      {
+        "titre": "Évolution du climat en Polynésie française selon la TRACC - Archipel des Tuamotu (note d'accompagnement)",
+        "url": "https://www.drias-climat.fr/document/Note_accompagnement_Tuamotu_2026-05-21.pdf",
+        "precision": "variabilité naturelle (ENSO, ZCPS)"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q006",
+    "theme": "environnement",
+    "sous_theme": "projections-tracc",
+    "difficulte": "difficile",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Expliquez ce que sont les projections climatiques mises à disposition par Météo-France pour la Polynésie française et comment les lire correctement.",
+    "explication": "Depuis le 16 septembre 2025, Météo-France met en ligne sur le portail DRIAS des projections à fine échelle pour les outre-mer. Pour la Polynésie, le jeu « SocleOM-climat-2025 » réunit 22 simulations à 3 km de résolution. Les résultats sont exprimés selon la TRACC (trajectoire de réchauffement de référence pour l'adaptation) : +1,5 / +2 / +3 °C au niveau mondial, soit +1,2 / +1,6 / +2,3 °C en Polynésie aux horizons 2030 / 2050 / 2100. Il faut les lire comme des niveaux de réchauffement et des cibles d'adaptation, pas comme des prévisions datées, avec une fourchette d'incertitude issue des 22 simulations. Exemple : jours très chauds (≥ 32 °C) au nord-ouest des Tuamotu, moins de 10 par an en 1991-2020, environ 55 à +1,6 °C et environ 130 à +2,3 °C.",
+    "points_cles": [
+      "Portail DRIAS, en ligne depuis septembre 2025",
+      "22 simulations, 3 km de résolution",
+      "TRACC : des niveaux de réchauffement, pas des dates",
+      "Préciser la référence (préindustriel ou 1991-2020)",
+      "Lire une fourchette d'incertitude, pas une valeur unique",
+      "Un exemple d'indicateur (jours ou nuits très chauds)"
+    ],
+    "erreurs_frequentes": [
+      "Présenter une valeur comme certaine",
+      "Confondre résultat mondial et résultat polynésien"
+    ],
+    "relances": [
+      "Pourquoi la Polynésie se réchauffe-t-elle moins que la moyenne mondiale ?",
+      "Quelle différence entre un scénario d'émissions et un niveau de réchauffement ?"
+    ],
+    "sources": [
+      {
+        "titre": "Communiqué de presse : Météo-France met progressivement à disposition de nouvelles projections climatiques pour les outre-mer",
+        "url": "https://meteofrance.fr/sites/meteofrance.fr/files/files/editorial/2025.10_cp_climat_outremer.pdf",
+        "precision": "mise en ligne du 16/09/2025, TRACC"
+      },
+      {
+        "titre": "Évolution du climat en Polynésie française selon la TRACC - Archipel des Tuamotu (note d'accompagnement)",
+        "url": "https://www.drias-climat.fr/document/Note_accompagnement_Tuamotu_2026-05-21.pdf",
+        "precision": "jeu SocleOM-climat-2025, tableau 3, jours très chauds"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q007",
+    "theme": "environnement",
+    "sous_theme": "donnees-climat-ispf",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "En tant qu'ingénieur à l'ISPF, comment pourriez-vous valoriser les projections climatiques de Météo-France pour éclairer les décideurs polynésiens ?",
+    "explication": "Partir de la donnée : projections DRIAS (22 simulations, 3 km, niveaux TRACC +1,2 / +1,6 / +2,3 °C) et constats observés (à Takaroa, les nuits chaudes sont passées d'environ 75 à près de 140 par an). Proposer de les croiser avec les données de l'ISPF (population par île et par atoll, logement) pour estimer qui est exposé : chaleur nocturne, périodes sèches plus longues aux Tuamotu à partir de +1,6 °C, donc tension sur l'eau de pluie. Insister sur la communication de l'incertitude (fourchettes, pas de dates) et sur des indicateurs de suivi utiles au Plan climat. Météo-France prévoyait d'étendre Climadiag Commune à la Polynésie début 2026 : une base possible pour des indicateurs communaux.",
+    "points_cles": [
+      "Connaître la source (DRIAS, TRACC, 22 simulations)",
+      "Croiser climat et données démographiques (exposition)",
+      "Un exemple chiffré sourcé (nuits chaudes, périodes sèches)",
+      "Communiquer l'incertitude",
+      "Indicateurs de suivi pour le Plan climat",
+      "Échelle communale (Climadiag Commune)"
+    ],
+    "erreurs_frequentes": [
+      "Rester général sans citer de donnée",
+      "Promettre des prévisions précises par île"
+    ],
+    "relances": [
+      "Quel indicateur produiriez-vous en premier ?",
+      "Comment présenter une fourchette d'incertitude à un ministre ?"
+    ],
+    "sources": [
+      {
+        "titre": "Évolution du climat en Polynésie française selon la TRACC - Archipel des Tuamotu (note d'accompagnement)",
+        "url": "https://www.drias-climat.fr/document/Note_accompagnement_Tuamotu_2026-05-21.pdf",
+        "precision": "constats Takaroa, projections, périodes sèches"
+      },
+      {
+        "titre": "Communiqué de presse : Météo-France met progressivement à disposition de nouvelles projections climatiques pour les outre-mer",
+        "url": "https://meteofrance.fr/sites/meteofrance.fr/files/files/editorial/2025.10_cp_climat_outremer.pdf",
+        "precision": "Climadiag Commune, calendrier Polynésie"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-01",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q008",
+    "theme": "environnement",
+    "sous_theme": "eau-atolls",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "« Le second plan d'actions de la Politique de l'eau (2026-2030) prévoit des études sur les lentilles d'eau douce des atolls. »",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. Selon le rapport du Président à l'APF (année 2025), le 2e plan d'actions 2026-2030 de la Politique de l'eau (71 actions, 10,6 milliards FCFP) comprend notamment des citernes individuelles, des stations d'épuration, des études sur les aquifères, sur les lentilles d'eau douce des atolls et sur les zones humides. C'est un enjeu d'adaptation : Météo-France projette un allongement des périodes sèches aux Tuamotu à partir de +1,6 °C.",
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.18 Politique de l'eau"
+      },
+      {
+        "titre": "Évolution du climat en Polynésie française selon la TRACC - Archipel des Tuamotu (note d'accompagnement)",
+        "url": "https://www.drias-climat.fr/document/Note_accompagnement_Tuamotu_2026-05-21.pdf",
+        "precision": "périodes sèches"
+      }
+    ],
+    "stabilite": "texte-evolutif",
+    "fiche": "env-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q009",
+    "theme": "environnement",
+    "sous_theme": "vulnerabilite-atolls",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Les atolls des Tuamotu sont-ils condamnés par le changement climatique ? Argumentez.",
+    "explication": "Éviter le catastrophisme comme le déni, et s'en tenir aux faits sourcés. Exposition réelle : altitude maximale de quelques mètres seulement (Météo-France), réchauffement observé (+0,9 °C à Takaroa sur 1964-2024), nuits chaudes quasi doublées, périodes sèches plus longues projetées à partir de +1,6 °C, alors que l'eau des atolls dépend de la pluie et des lentilles d'eau douce. Mais « condamnés » n'est pas un constat scientifique : la réponse dépend du niveau de réchauffement atteint et de l'adaptation. Leviers existants : études sur les lentilles d'eau douce et citernes dans le plan d'actions eau 2026-2030, axe « territoires de proximité résilients » du Plan climat. Conclure sur la nécessité de données fines (population exposée, ressource en eau par atoll) pour arbitrer entre protéger, adapter et, en dernier recours, relocaliser. Ne pas avancer de chiffre de montée des eaux sans source vérifiée.",
+    "points_cles": [
+      "Problématique nuancée (ni catastrophisme ni déni)",
+      "Faits sourcés : altitude de quelques mètres, réchauffement observé, périodes sèches projetées",
+      "Enjeu de l'eau douce (pluie, lentilles)",
+      "Leviers : Politique de l'eau 2026-2030, Plan climat",
+      "Rôle des données pour arbitrer",
+      "Prudence sur les chiffres non vérifiés"
+    ],
+    "erreurs_frequentes": [
+      "Dire que les atolls « coulent »",
+      "Citer un chiffre de montée des eaux sans source",
+      "Oublier la question de l'eau douce"
+    ],
+    "relances": [
+      "Faut-il construire des digues autour des atolls ?",
+      "Quels indicateurs suivriez-vous ?",
+      "Que pensez-vous de la relocalisation de populations ?"
+    ],
+    "sources": [
+      {
+        "titre": "Évolution du climat en Polynésie française selon la TRACC - Archipel des Tuamotu (note d'accompagnement)",
+        "url": "https://www.drias-climat.fr/document/Note_accompagnement_Tuamotu_2026-05-21.pdf",
+        "precision": "altitude des atolls, constats Takaroa, périodes sèches"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.18 Politique de l'eau ; §1.2.9 PCPF (axes)"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-02",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q010",
+    "theme": "environnement",
+    "sous_theme": "plan-climat",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Par quel acte le Plan climat de la Polynésie française (PCPF) a-t-il été adopté ?",
+    "propositions": [
+      "Un arrêté en conseil des ministres de juillet 2022",
+      "La délibération n° 2024-116 APF du 12 décembre 2024",
+      "La délibération adoptant la programmation pluriannuelle de l'énergie (PPE)",
+      "Une loi du pays de 2015"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Le PCPF a été adopté par la délibération n° 2024-116 APF du 12 décembre 2024. Juillet 2022 est la date de son lancement (élaboration), pas de son adoption. La PPE est une délibération distincte (volet énergie-transports du plan). 2015 renvoie à l'ancien Plan climat énergie (PCE 2015-2020), pas au PCPF.",
+    "erreurs_frequentes": [
+      "Dire que le PCPF a été adopté en 2022",
+      "Confondre PCPF et PCE, ou PCPF et PPE"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.9 PCPF"
+      },
+      {
+        "titre": "Le Plan Climat de la Polynésie française",
+        "url": "https://www.service-public.pf/sde/2022/07/04/le-plan-climat-de-la-polynesie-francaise/",
+        "precision": "lancement en juillet 2022"
+      }
+    ],
+    "stabilite": "texte-evolutif",
+    "fiche": "env-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q011",
+    "theme": "environnement",
+    "sous_theme": "plan-climat",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle trajectoire d'empreinte carbone par habitant le PCPF vise-t-il ?",
+    "propositions": [
+      "De 11 t CO2e/hab/an à 8,5 t en 2030",
+      "De 5,5 t CO2e/hab/an à 2 t en 2050",
+      "De 11 t CO2e/hab/an à 5,5 t en 2030 puis 2 t en 2050",
+      "De 11 t CO2e/hab/an à 0 t en 2050"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Le PCPF vise -50 % d'émissions de GES d'ici 2030 : de 11 t CO2e par habitant et par an à 5,5 t en 2030, puis 2 t en 2050. 8,5 t est la trajectoire prévisionnelle obtenue avec les quelque 200 actions prévues, donc un résultat projeté, pas l'objectif. La deuxième proposition part du mauvais point de départ. La neutralité (0 t) n'est pas l'objectif chiffré du plan.",
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.9 PCPF, objectifs"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q012",
+    "theme": "environnement",
+    "sous_theme": "plan-climat",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "« Si toutes les actions prévues par le PCPF sont réalisées, l'objectif de -50 % d'émissions en 2030 sera atteint. »",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Selon le rapport du Président (2025), la trajectoire prévisionnelle avec les quelque 200 actions aboutit à 8,5 t CO2e par habitant en 2030, au-dessus de l'objectif de 5,5 t. Le plan, en l'état, ne suffit donc pas à atteindre son propre objectif.",
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.9 PCPF, trajectoire prévisionnelle"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q013",
+    "theme": "environnement",
+    "sous_theme": "suivi-plan-climat",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon le comité de suivi n° 5 du PCPF, quel est le taux d'avancement global du plan ?",
+    "propositions": [
+      "5 %",
+      "57 %",
+      "83 %",
+      "14 %"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Le taux d'avancement global est passé de 5 % (comité de suivi n° 4) à 14 % (comité n° 5). 57 % est le taux d'atteinte de l'objectif de démarrage des actions (83 actions démarrées sur 145 attendues). 83 est le nombre d'actions démarrées (sur 214), pas un pourcentage.",
+    "erreurs_frequentes": [
+      "Confondre taux d'avancement et taux de démarrage des actions"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.9 PCPF, comité de suivi n° 5"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q014",
+    "theme": "environnement",
+    "sous_theme": "suivi-plan-climat",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Le Plan climat polynésien affiche un taux d'avancement de 14 %. Comment analysez-vous ce chiffre ?",
+    "explication": "Situer d'abord : PCPF adopté le 12/12/2024 (délib. 2024-116 APF), objectif -50 % de GES en 2030. Le comité de suivi n° 5 donne 14 % d'avancement global (5 % au CS n° 4), 83 actions démarrées sur 214, alors que 146 auraient dû l'être. Ensuite, nuancer : le gouvernement reconnaît lui-même un défaut de renseignement de la plateforme de suivi, donc le chiffre mesure en partie la qualité du reporting, pas seulement l'action réelle. Les axes progressent inégalement (par exemple « vivre et consommer durable » 1 % → 11 %, « richesses naturelles » 3 % → 6 %). Enfin, même réalisé, le plan mène à 8,5 t CO2e/hab au lieu de 5,5 t. Pistes : fiabiliser les indicateurs, responsabiliser les coordinateurs d'action, s'appuyer sur la statistique publique.",
+    "points_cles": [
+      "Rappel du cadre (adoption, objectif -50 %)",
+      "Chiffres précis : 14 %, 83/214 actions",
+      "Limite de la mesure : défaut de renseignement de la plateforme",
+      "Avancement inégal selon les axes",
+      "Écart structurel : 8,5 t contre 5,5 t visées",
+      "Propositions sur la qualité des données"
+    ],
+    "erreurs_frequentes": [
+      "Conclure à l'échec sans interroger la mesure",
+      "Ignorer que l'objectif n'est pas atteignable même si tout est réalisé"
+    ],
+    "relances": [
+      "Quel rôle pour l'ISPF dans ce suivi ?",
+      "Quelles actions prioriser d'ici 2030 ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.9 PCPF, comité de suivi n° 5"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q015",
+    "theme": "environnement",
+    "sous_theme": "suivi-plan-climat",
+    "difficulte": "expert",
+    "niveau": "argumenter",
+    "type": "situation",
+    "enonce": "Le ministre vous demande de proposer un dispositif fiable de suivi du Plan climat, dont la plateforme est aujourd'hui mal renseignée. Que proposez-vous ?",
+    "explication": "Constat de départ sourcé : 214 actions réparties en 5 axes (territoires de proximité résilients ; richesses naturelles ; vivre et consommer durable ; produire local et décarboné ; gouvernance transversale), une plateforme numérique de suivi dont le gouvernement reconnaît le défaut de renseignement. Propositions : un référentiel d'indicateurs par action (définition, source, fréquence, responsable) ; des indicateurs de résultat, pas seulement d'avancement (émissions par habitant, en lien avec la cible de 5,5 t en 2030) ; des contrôles de complétude et un calendrier aligné sur les comités de suivi ; la réutilisation des données existantes (statistique publique, énergie, déchets) plutôt que de nouvelles saisies ; un tableau de bord publié pour la transparence. Prévoir l'accompagnement des coordinateurs d'action (formation, ergonomie).",
+    "points_cles": [
+      "Diagnostic sourcé (214 actions, 5 axes, défaut de renseignement)",
+      "Référentiel d'indicateurs (définition, source, fréquence, responsable)",
+      "Indicateurs de résultat liés à l'objectif GES",
+      "Contrôle qualité et calendrier des comités",
+      "Réutilisation des données existantes",
+      "Accompagnement des contributeurs, publication"
+    ],
+    "erreurs_frequentes": [
+      "Proposer uniquement un nouvel outil informatique",
+      "Oublier les contributeurs qui saisissent les données"
+    ],
+    "relances": [
+      "Comment mesurer l'empreinte carbone par habitant ?",
+      "Quel calendrier de mise en œuvre ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.9 PCPF (axes, plateforme de suivi)"
+      }
+    ],
+    "stabilite": "texte-evolutif",
+    "fiche": "env-03",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q016",
+    "theme": "environnement",
+    "sous_theme": "especes-envahissantes",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Où et quand la petite fourmi de feu (Wasmannia auropunctata) a-t-elle été signalée officiellement pour la première fois en Polynésie française ?",
+    "propositions": [
+      "À Papeete, en 1999",
+      "À Mahina (Tahiti), en juillet 2004",
+      "À Moorea, en 2010",
+      "À Rurutu, en juillet 2004"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "La DIREN date le premier signalement officiel de juillet 2004, à Mahina (Tahiti). Certaines sources évoquent une entrée vers 1999, mais il s'agit d'une date d'introduction probable, pas du premier signalement officiel. Moorea et Rurutu font partie des îles aujourd'hui infestées, mais ne sont pas le lieu du premier signalement.",
+    "erreurs_frequentes": [
+      "Confondre date d'introduction probable et date de détection officielle"
+    ],
+    "sources": [
+      {
+        "titre": "La petite fourmi de feu",
+        "url": "https://www.service-public.pf/diren/prevenir/especes-envahissantes/pff/",
+        "precision": "historique de l'introduction"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q017",
+    "theme": "environnement",
+    "sous_theme": "especes-envahissantes",
+    "difficulte": "facile",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Selon la DIREN, comment la petite fourmi de feu se propage-t-elle principalement d'une île à l'autre ?",
+    "propositions": [
+      "Par le vent, lors des épisodes cycloniques",
+      "Par les oiseaux marins migrateurs",
+      "Par l'homme : transport de plantes, terre, déchets verts, matériaux et fret",
+      "Par flottaison naturelle de colonies entre les îles"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "La DIREN souligne que la dispersion inter-îles se fait par l'homme, via les plantes, la terre, les déchets verts, les matériaux et le fret. C'est pourquoi la biosécurité encadre le transport inter-îles des végétaux, terres, substrats et marchandises à risque. Les autres modes ne sont pas ceux mis en avant par la DIREN.",
+    "sources": [
+      {
+        "titre": "La petite fourmi de feu",
+        "url": "https://www.service-public.pf/diren/prevenir/especes-envahissantes/pff/",
+        "precision": "dispersion, biosécurité"
+      }
+    ],
+    "stabilite": "stable",
+    "fiche": "env-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q018",
+    "theme": "environnement",
+    "sous_theme": "especes-envahissantes",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "« Pour lutter contre la petite fourmi de feu, la DIREN préconise de traiter seulement les nids visibles avec un insecticide à effet immédiat. »",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La DIREN préconise d'abord la prévention, puis des appâts insecticides à action différée appliqués sur toute la zone infestée (l'action différée permet aux ouvrières de rapporter l'appât à la colonie). Toute nouvelle infestation doit être signalée à la DIREN.",
+    "sources": [
+      {
+        "titre": "La petite fourmi de feu",
+        "url": "https://www.service-public.pf/diren/prevenir/especes-envahissantes/pff/",
+        "precision": "méthodes de lutte"
+      }
+    ],
+    "stabilite": "stable",
+    "fiche": "env-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q019",
+    "theme": "environnement",
+    "sous_theme": "biosecurite",
+    "difficulte": "intermediaire",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Un proche installé dans une île où la DIREN ne signale pas la petite fourmi de feu vous demande s'il peut y rapporter des plantes en pot achetées à Tahiti. Que lui répondez-vous ?",
+    "explication": "Tahiti fait partie des îles infestées (avec Moorea, Bora Bora, Huahine, Raiatea, Taha'a et Rurutu selon la DIREN) et la fourmi se propage d'île en île par l'homme, notamment via les plantes et la terre. Il faut donc respecter les conditions de transport inter-îles des végétaux, terres et substrats prévues par la biosécurité, voire renoncer au transport de terre. Rappeler les impacts (biodiversité, animaux, habitants, agriculture, tourisme ; espèce classée parmi les 100 plus envahissantes au monde) et qu'il faut signaler à la DIREN toute fourmi suspecte. Insister sur le fait que la prévention coûte bien moins cher que la lutte une fois l'île infestée.",
+    "points_cles": [
+      "Tahiti est infestée ; liste des îles touchées",
+      "Propagation par les plantes et la terre transportées",
+      "Conditions de transport inter-îles (biosécurité)",
+      "Impacts de l'espèce",
+      "Signalement à la DIREN",
+      "Priorité à la prévention"
+    ],
+    "erreurs_frequentes": [
+      "Penser que des plantes achetées en jardinerie sont sans risque"
+    ],
+    "relances": [
+      "Que faire si l'on découvre des fourmis suspectes chez soi ?"
+    ],
+    "sources": [
+      {
+        "titre": "La petite fourmi de feu",
+        "url": "https://www.service-public.pf/diren/prevenir/especes-envahissantes/pff/",
+        "precision": "îles infestées, dispersion, biosécurité, signalement"
+      }
+    ],
+    "stabilite": "actualite",
+    "fiche": "env-05",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q020",
+    "theme": "environnement",
+    "sous_theme": "enjeux-ecologie",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2006 (question 2) : « Ecologie en Polynésie : enjeux pour l'environnement, le tourisme, l'économie et les perspectives à court terme. »",
+    "explication": "Sujet transversal à structurer autour d'exemples sourcés. Environnement : espèces envahissantes comme la petite fourmi de feu (7 îles infestées, impacts sur la biodiversité, l'agriculture, le tourisme et les habitants) ; changement climatique (réchauffement observé de +0,9 °C à Takaroa sur 1964-2024). Tourisme et économie : la ZEE classée en aire marine gérée Tainui Atea depuis 2018, avec en 2025 un classement de plus de 1 068 000 km² dont 900 000 km² en protection stricte, mais une pêche palangrière durable reconnue. Perspectives : Plan climat (-50 % de GES en 2030), STPGD pour les déchets (arrêté 1744 CM du 12/09/2025), part des renouvelables dans l'électricité (36 % en PF en 2025). Conclure : l'écologie est une condition du développement (tourisme, pêche, qualité de vie), pas un frein.",
+    "points_cles": [
+      "Plan en trois temps : environnement, tourisme, économie",
+      "Au moins un exemple de biodiversité (espèces envahissantes)",
+      "Au moins un exemple marin (Tainui Atea, classement 2025)",
+      "Politiques publiques en cours (Plan climat, STPGD, énergie)",
+      "Perspectives et conclusion argumentée"
+    ],
+    "erreurs_frequentes": [
+      "Opposer écologie et économie sans nuance",
+      "Énumérer sans problématique",
+      "Citer des chiffres non sourcés"
+    ],
+    "relances": [
+      "Le tourisme est-il un risque ou une chance pour l'environnement polynésien ?",
+      "Quelle mesure prioritaire pour les cinq ans à venir ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Interne et intégration (attachés 2001-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/interne-integration-sp91/",
+        "precision": "Entretien avec le jury attachés 2006, p. 1, question 2"
+      },
+      {
+        "titre": "La petite fourmi de feu",
+        "url": "https://www.service-public.pf/diren/prevenir/especes-envahissantes/pff/",
+        "precision": "impacts de la petite fourmi de feu"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.9 PCPF, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.8 PPE"
+      },
+      {
+        "titre": "Évolution du climat en Polynésie française selon la TRACC - Archipel des Tuamotu (note d'accompagnement)",
+        "url": "https://www.drias-climat.fr/document/Note_accompagnement_Tuamotu_2026-05-21.pdf",
+        "precision": "constats Takaroa"
+      }
+    ],
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours d'attaché de la FPPF (session de février-mars 2006 ; sujets classés par la DTI dans « Sujets antérieurs – Interne et intégration »)",
+      "annee": 2006,
+      "epreuve": "Oral – « Sujets pour l'oral du concours d'Attaché – Session de février mars 2006 » (question tirée au sort portant sur les problèmes politiques, économiques, financiers et sociaux du monde contemporain)",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/Entretien_avec_le_jury_Attache_2006-2.pdf"
+    },
+    "stabilite": "chiffre-date",
+    "fiche": "env-05",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (annale_ref corrigé d'après ann-03 : libellés concours/épreuve)"
+  },
+  {
+    "id": "env-q021",
+    "theme": "environnement",
+    "sous_theme": "tainui-atea",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Depuis quand l'espace maritime polynésien est-il classé en aire marine gérée « Tainui Atea », et dans quelle catégorie du code de l'environnement ?",
+    "propositions": [
+      "Depuis 2025, catégorie I (réserve intégrale)",
+      "Depuis 2018, catégorie VI (utilisation durable des ressources)",
+      "Depuis 2006, catégorie VI",
+      "Depuis 2018, catégorie II (parc)"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Tainui Atea est une aire marine gérée créée en 2018, classée en catégorie VI (gestion durable des ressources). 2025 ne marque pas sa création mais un changement de classement (arrêté n° 1828 CM du 25/09/2025, avec des zones de protection stricte). 2006 renvoie au sanctuaire des requins, sans rapport avec Tainui Atea.",
+    "erreurs_frequentes": [
+      "Croire que Tainui Atea a été créée en 2025, à l'UNOC-3"
+    ],
+    "sources": [
+      {
+        "titre": "Tainui Atea : le plan de gestion 2023-2037 de l'aire marine gérée",
+        "url": "https://www.service-public.pf/diren/2024/11/28/tainui-atea-le-plan-de-gestion-2023-2037-de-laire-marine-geree/",
+        "precision": "classement depuis 2018, catégorie VI"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.16 Tainui Atea"
+      }
+    ],
+    "stabilite": "actualite",
+    "fiche": "env-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q022",
+    "theme": "environnement",
+    "sous_theme": "aire-marine-protegee",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Parmi les mesures suivantes, lesquelles figurent dans l'arrêté n° 1828 CM du 25 septembre 2025 portant classement de la ZEE en espaces naturels protégés ? (plusieurs réponses)",
+    "propositions": [
+      "L'interdiction de l'exploitation minière des fonds marins",
+      "L'interdiction de toute pêche palangrière dans la ZEE",
+      "L'interdiction des dispositifs de concentration de poissons (DCP) dérivants",
+      "La suppression du conseil de gestion de l'aire marine"
+    ],
+    "reponses": [
+      0,
+      2
+    ],
+    "explication": "L'arrêté interdit l'exploitation minière des fonds marins et les DCP dérivants ; il impose aussi la transmission de données scientifiques et renforce la biosécurité et la lutte contre la pollution. La pêche palangrière n'est pas interdite : elle est reconnue comme pêche durable, encadrée par un plan de gestion. La gouvernance n'est pas supprimée mais renforcée (conseil de gestion élargi, comité technique, comités consultatifs locaux).",
+    "erreurs_frequentes": [
+      "Penser qu'aire protégée veut dire interdiction de toute pêche"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.16 Tainui Atea, arrêté 1828 CM"
+      }
+    ],
+    "stabilite": "actualite",
+    "fiche": "env-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q023",
+    "theme": "environnement",
+    "sous_theme": "aire-marine-protegee",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon le rapport du Président à l'APF (année 2025), quelles zones composent les 900 000 km² placés en protection stricte par l'arrêté n° 1828 CM de 2025 ?",
+    "propositions": [
+      "Les zones côtières de 15 milles autour de la Société et des Australes",
+      "Une réserve intégrale à l'ouest de la Société (220 000 km²) et le parc marin des Gambier (680 000 km²)",
+      "Les eaux des Marquises et des Australes",
+      "L'ensemble de la ZEE au-delà de 12 milles"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Les 900 000 km² stricts correspondent à la réserve intégrale Ouest Société (220 000 km²) et au parc marin des Gambier (680 000 km²). Les zones côtières (15 milles autour de la Société et des Australes, 12 aux Gambier pour la pêche artisanale) forment 168 000 km² supplémentaires, soit plus de 1 068 000 km² classés. Les Marquises et les Australes relèvent de l'extension annoncée en juin 2026 (presse, texte non vérifié). L'ensemble de la ZEE correspond à l'aire marine gérée Tainui Atea.",
+    "erreurs_frequentes": [
+      "Mélanger les surfaces de 2025 et l'extension annoncée en 2026"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.16 Tainui Atea, zonage"
+      }
+    ],
+    "stabilite": "actualite",
+    "fiche": "env-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q024",
+    "theme": "environnement",
+    "sous_theme": "tainui-atea",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Présentez le plan de gestion de l'aire marine gérée Tainui Atea : durée, déclinaison et objectifs de long terme.",
+    "explication": "Après un premier plan de gestion 2020-2023, un plan de gestion 2023-2037 (15 ans) a été adopté. Il se décline en plans d'action quinquennaux, le premier couvrant 2023-2027 (19 fiches actions), avec une mise à jour prévue en 2027. Gouvernance : conseil de gestion et instance de concertation de la société civile. Quatre objectifs de long terme : protéger les espèces emblématiques ; protéger les écosystèmes profonds en mobilisant science et savoirs traditionnels ; maintenir en bon état les espèces ciblées par la pêche hauturière ; organiser une gestion spatiale et partenariale. L'aire couvre environ 4,55 millions de km² (de 12 à 200 milles nautiques).",
+    "points_cles": [
+      "Plan 2023-2037 (15 ans), après 2020-2023",
+      "Plans d'action quinquennaux (2023-2027, 19 fiches)",
+      "Conseil de gestion et concertation de la société civile",
+      "Les 4 objectifs de long terme",
+      "Surface et périmètre (12-200 milles)"
+    ],
+    "erreurs_frequentes": [
+      "Confondre plan de gestion et arrêté de classement de 2025"
+    ],
+    "relances": [
+      "Quelle place pour les savoirs traditionnels ?",
+      "Comment évaluer ce plan ?"
+    ],
+    "sources": [
+      {
+        "titre": "Tainui Atea : le plan de gestion 2023-2037 de l'aire marine gérée",
+        "url": "https://www.service-public.pf/diren/2024/11/28/tainui-atea-le-plan-de-gestion-2023-2037-de-laire-marine-geree/",
+        "precision": "plan de gestion 2023-2037"
+      }
+    ],
+    "stabilite": "texte-evolutif",
+    "fiche": "env-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q025",
+    "theme": "environnement",
+    "sous_theme": "aire-marine-protegee",
+    "difficulte": "expert",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "La Polynésie a classé plus de 20 % de sa ZEE en espaces protégés en 2025. Comment concilier protection de l'océan et activités économiques ?",
+    "explication": "S'appuyer sur le dispositif lui-même, qui est un compromis. L'arrêté n° 1828 CM du 25/09/2025 classe plus de 1 068 000 km² : 900 000 km² en protection stricte (Ouest Société, Gambier) et 168 000 km² de zones côtières réservées notamment à la pêche artisanale. Il exclut les activités jugées incompatibles (mines des fonds marins, DCP dérivants) mais reconnaît la pêche palangrière durable encadrée par un plan de gestion. Il impose la transmission de données scientifiques. La gouvernance associe les territoires : comités consultatifs locaux, 6 missions de concertation en 2025. Limites à discuter : l'UICN France a demandé une révision de l'arrêté pour respecter ses standards ; la question des moyens de surveillance d'un espace aussi vaste. Conclure : la protection peut sécuriser à long terme les ressources dont dépendent pêche et tourisme, à condition de concertation et de contrôle.",
+    "points_cles": [
+      "Chiffres de 2025 sourcés (1 068 000 km², 900 000 stricts)",
+      "Zonage : strict / côtier",
+      "Activités interdites et activités reconnues",
+      "Concertation et gouvernance locale",
+      "Limites : standards UICN, surveillance",
+      "Conclusion argumentée"
+    ],
+    "erreurs_frequentes": [
+      "Présenter l'aire protégée comme une interdiction totale de pêche",
+      "Citer les surfaces de 2026 annoncées par la presse comme acquises"
+    ],
+    "relances": [
+      "Qui surveille cet espace maritime ?",
+      "Quels indicateurs pour évaluer l'efficacité de l'aire protégée ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.16 Tainui Atea, arrêté 1828 CM"
+      },
+      {
+        "titre": "Communiqué : bilan de l'UNOC-3",
+        "url": "https://uicn.fr/wp-content/uploads/2026/01/CP_20250613_BilanUNOC3.pdf",
+        "precision": "position de l'UICN France"
+      }
+    ],
+    "stabilite": "actualite",
+    "fiche": "env-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q026",
+    "theme": "environnement",
+    "sous_theme": "donnees-surfaces",
+    "difficulte": "expert",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "On lit pour l'espace maritime polynésien des surfaces différentes : 4,8 ou 4,55 millions de km² ; 900 000 ou 1,6 million de km² en protection stricte. Comment expliquer ces écarts et quelle règle appliquer avant de citer un chiffre ?",
+    "explication": "Ces écarts ne sont pas forcément des contradictions. 4,8 M km² est la ZEE citée par le rapport du Président ; 4,55 M km² est la surface de l'aire marine gérée de 12 à 200 milles, hors mer territoriale (DIREN) : c'est une différence de périmètre. Le tableau officiel SHOM / limitesmaritimes.gouv.fr (2023) donne 4 541 204 km² pour la ZEE stricte et 4 793 620 km² pour l'ensemble des espaces maritimes (ZEE + mer territoriale + eaux intérieures) : les 4,8 M km² du rapport correspondent donc à ce total, pas à la ZEE au sens strict. 900 000 km² stricts résultent de l'arrêté n° 1828 CM de 2025 (source officielle) ; 1,6 M km² est un chiffre de presse (AFP) après l'extension annoncée en juin 2026, dont le texte réglementaire n'a pas été vérifié, et dont le périmètre de départ (1,1 M km²) ne se réconcilie pas avec les 900 000 km². Règle : toujours citer la source, la date et le périmètre ; préférer le texte officiel ; signaler l'incertitude plutôt que trancher arbitrairement. C'est exactement la démarche attendue d'un ingénieur de l'institut statistique.",
+    "points_cles": [
+      "Différence de périmètre (ZEE / 12-200 milles)",
+      "Différence de date (arrêté 2025 / annonce 2026)",
+      "Différence de nature de source (officielle / presse)",
+      "Citer source, date et périmètre",
+      "Signaler l'incertitude sans trancher arbitrairement"
+    ],
+    "erreurs_frequentes": [
+      "Retenir le plus gros chiffre",
+      "Mélanger annonce politique et texte en vigueur"
+    ],
+    "relances": [
+      "Comment documenter un indicateur dans une publication statistique ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.16 Tainui Atea (ZEE 4,8 M km², 900 000 km² stricts)"
+      },
+      {
+        "titre": "Tainui Atea : le plan de gestion 2023-2037 de l'aire marine gérée",
+        "url": "https://www.service-public.pf/diren/2024/11/28/tainui-atea-le-plan-de-gestion-2023-2037-de-laire-marine-geree/",
+        "precision": "4,55 M km², 12 à 200 milles"
+      },
+      {
+        "titre": "La Polynésie va renforcer la protection de la plus grande aire marine protégée du monde (AFP) ; En Polynésie, le défi de surveiller la plus vaste aire marine protégée du monde (AFP)",
+        "url": "https://www.lnc.nc/article/la-polynesie-va-renforcer-la-protection-de-la-plus-grande-aire-marine-protegee-du-monde",
+        "precision": "chiffres AFP 2026 (source de presse non vérifiée)"
+      },
+      {
+        "titre": "Superficies des espaces maritimes français (tableau)",
+        "url": "https://limitesmaritimes.gouv.fr/sites/default/files/2023-03/Superficies_espaces_maritimes_Fr_230126.pdf",
+        "precision": "ligne Polynésie française : ZEE 4 541 204 km², total 4 793 620 km²"
+      }
+    ],
+    "stabilite": "actualite",
+    "fiche": "env-06",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (ajout de l'arbitrage ZEE 4 541 204 km² / 4 793 620 km², source SHOM)"
+  },
+  {
+    "id": "env-q027",
+    "theme": "environnement",
+    "sous_theme": "developpement-durable",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2004 (n° 37) : « Développement économique et préservation de l'environnement peuvent-ils être conciliés ? »",
+    "explication": "Problématique : la conciliation est possible mais suppose des arbitrages explicites et des outils. Exemples polynésiens sourcés : l'aire marine protégée de 2025 (arrêté n° 1828 CM) interdit mines des fonds marins et DCP dérivants mais reconnaît la pêche palangrière durable et réserve des zones côtières à la pêche artisanale ; le STPGD (arrêté n° 1744 CM du 12/09/2025) prévoit valorisation, recyclage et fiscalité incitative ; la PPE vise plus de renouvelables alors que 93 % de l'énergie primaire est importée sous forme d'hydrocarbures, ce qui pèse sur l'économie. Limites : coûts (41 à 53 milliards FCFP sur 10 ans pour les déchets), retard du Plan climat (14 % d'avancement). Conclure : l'environnement est un capital (pêche, tourisme, autonomie énergétique) ; la conciliation passe par la planification, la concertation et le suivi par des indicateurs.",
+    "points_cles": [
+      "Problématique et plan clairs",
+      "Exemple marin : zonage et activités autorisées",
+      "Exemple énergie : dépendance aux hydrocarbures",
+      "Exemple déchets : STPGD et ses coûts",
+      "Limites et conditions de réussite",
+      "Conclusion personnelle argumentée"
+    ],
+    "erreurs_frequentes": [
+      "Réponse de principe sans exemple polynésien",
+      "Opposer frontalement économie et environnement"
+    ],
+    "relances": [
+      "Citez une politique où l'arbitrage a été fait en faveur de l'économie.",
+      "Le principe pollueur-payeur est-il applicable en Polynésie ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Interne et intégration (attachés 2001-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/interne-integration-sp91/",
+        "precision": "Entretien avec le jury attachés 2004, voie générale, p. 3, n° 37"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.8 PPE, §1.2.9 PCPF"
+      }
+    ],
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours d'attaché de la FPPF – interne / intégration, voie générale",
+      "annee": 2004,
+      "epreuve": "Entretien avec le jury (« Liste des questions – Entretien avec le jury »)",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/entretien_avec_le_jury_par_voie_generale_2004-2.pdf"
+    },
+    "stabilite": "chiffre-date",
+    "fiche": "env-06",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (annale_ref corrigé d'après ann-03 : libellés concours/épreuve)"
+  },
+  {
+    "id": "env-q028",
+    "theme": "environnement",
+    "sous_theme": "dechets-stpgd",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Par quel acte le Schéma territorial de prévention et de gestion des déchets (STPGD) a-t-il été adopté ?",
+    "propositions": [
+      "L'arrêté n° 1828 CM du 25 septembre 2025",
+      "La délibération n° 2024-116 APF du 12 décembre 2024",
+      "L'arrêté n° 1744 CM du 12 septembre 2025",
+      "Une loi du pays de 2017"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Le STPGD a été adopté par l'arrêté n° 1744 CM du 12 septembre 2025, pour l'ensemble des archipels. L'arrêté n° 1828 CM du 25/09/2025 porte classement de la ZEE en espaces protégés (aire marine). La délibération n° 2024-116 APF adopte le Plan climat. Le schéma déchets n'est pas une loi du pays.",
+    "erreurs_frequentes": [
+      "Confondre les deux arrêtés de septembre 2025 (déchets et aire marine)"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.17 STPGD"
+      }
+    ],
+    "stabilite": "texte-evolutif",
+    "fiche": "env-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q029",
+    "theme": "environnement",
+    "sous_theme": "dechets-stpgd",
+    "difficulte": "difficile",
+    "niveau": "comprendre",
+    "type": "ouverte",
+    "enonce": "Présentez les axes du STPGD et quelques actions engagées en 2025.",
+    "explication": "Le STPGD (arrêté n° 1744 CM du 12/09/2025) s'organise en cinq axes : gouvernance et coordination ; réduction à la source ; valorisation (recyclage, compostage, valorisation énergétique) ; sécurisation du stockage et de l'enfouissement ; gestion des déchets dangereux. Investissement estimé : 41 à 53 milliards FCFP sur 10 ans. Actions 2025 : étude d'impact d'une interdiction des bouteilles plastiques de moins de 1,5 L ; étude sur la reprise par le Pays de la compétence de traitement des déchets ménagers ; communication sur les plastiques à usage unique ; soutien aux ressourceries (Mahina) ; préparation d'une fiscalité incitative et dissuasive.",
+    "points_cles": [
+      "Acte d'adoption (arrêté 1744 CM, 2025)",
+      "Les cinq axes",
+      "Coût : 41 à 53 Mds FCFP sur 10 ans",
+      "Au moins deux actions 2025",
+      "Logique de hiérarchie : réduire, valoriser, puis stocker"
+    ],
+    "relances": [
+      "Pourquoi la gestion des déchets est-elle plus difficile dans les îles éloignées ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.17 STPGD"
+      }
+    ],
+    "stabilite": "texte-evolutif",
+    "fiche": "env-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q030",
+    "theme": "environnement",
+    "sous_theme": "politique-eau",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelles sont les caractéristiques du second plan d'actions (2026-2030) de la Politique de l'eau ?",
+    "propositions": [
+      "63 actions pour 1,22 milliard FCFP",
+      "71 actions pour 10,6 milliards FCFP",
+      "71 actions pour 3,7 milliards FCFP",
+      "63 actions pour 10,6 milliards FCFP"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Le 2e plan d'actions 2026-2030 compte 71 actions pour 10,6 milliards FCFP. 63 actions, c'était le 1er plan 2021-2025 ; 1,22 milliard FCFP est le montant consacré à l'eau potable en 2025 ; 3,7 milliards FCFP est l'appui budgétaire de l'Union européenne 2022-2027.",
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.18 Politique de l'eau"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q031",
+    "theme": "environnement",
+    "sous_theme": "politique-eau",
+    "difficulte": "expert",
+    "niveau": "argumenter",
+    "type": "situation",
+    "enonce": "L'Union européenne soutient la Politique de l'eau par un appui budgétaire (3,7 milliards FCFP sur 2022-2027), dont une tranche variable a été partiellement retenue faute d'atteinte d'un indicateur. Ingénieur chargé des données, que proposez-vous ?",
+    "explication": "Comprendre le mécanisme : dans un appui budgétaire, une partie des versements dépend d'indicateurs ; un indicateur non atteint ou mal mesuré coûte directement de l'argent au Pays. Proposer : analyser l'indicateur en cause (définition, source, mode de calcul, valeur cible) ; distinguer un vrai retard de l'action d'un problème de mesure ; fiabiliser la chaîne de collecte avec les communes et les services (eau potable, assainissement, stations de suivi) ; documenter les métadonnées ; anticiper les prochaines échéances par un tableau de bord. Rester factuel : la Politique de l'eau 2021-2030 (adoptée en 2021) structure l'action, avec un 1er plan de 63 actions et un 2e plan 2026-2030 de 71 actions (10,6 Mds FCFP).",
+    "points_cles": [
+      "Comprendre la conditionnalité d'un appui budgétaire",
+      "Analyser la définition et la source de l'indicateur",
+      "Distinguer retard réel et défaut de mesure",
+      "Fiabiliser la collecte avec les acteurs",
+      "Tableau de bord et anticipation",
+      "Faits sourcés sur la Politique de l'eau"
+    ],
+    "erreurs_frequentes": [
+      "Proposer de modifier la cible sans analyse",
+      "Oublier les communes, productrices de données"
+    ],
+    "relances": [
+      "Quel indicateur d'accès à l'eau potable proposeriez-vous ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.18 Politique de l'eau, appui budgétaire UE"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q032",
+    "theme": "environnement",
+    "sous_theme": "dechets-gouvernance",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Le Pays a lancé en 2025 une étude sur la reprise de la compétence de traitement des déchets ménagers. Qu'en pensez-vous ?",
+    "explication": "Situer : le STPGD (arrêté n° 1744 CM du 12/09/2025) couvre tous les archipels, prévoit 41 à 53 milliards FCFP d'investissements sur 10 ans, et l'une des actions 2025 est l'étude de reprise par le Pays du traitement des déchets ménagers. Arguments pour : mutualisation et économies d'échelle, cohérence avec le schéma territorial, capacité d'investissement, traitement des déchets dangereux. Arguments contre ou points de vigilance : libre administration des communes, proximité du service, financement durable (fiscalité incitative en préparation), situation très différente selon les îles. Position nuancée : décider au vu de l'étude, sur la base de coûts et de données de tonnage fiables.",
+    "points_cles": [
+      "Cadre sourcé : STPGD, coût, étude 2025",
+      "Arguments pour (mutualisation, cohérence, investissement)",
+      "Arguments contre (libre administration, proximité)",
+      "Question du financement",
+      "Conclusion nuancée appuyée sur les données"
+    ],
+    "erreurs_frequentes": [
+      "Trancher sans argument",
+      "Ignorer la diversité des archipels"
+    ],
+    "relances": [
+      "Quelles données faudrait-il pour éclairer cette décision ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.17 STPGD, actions 2025"
+      }
+    ],
+    "stabilite": "texte-evolutif",
+    "fiche": "env-07",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q033",
+    "theme": "environnement",
+    "sous_theme": "pollueur-payeur",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2006 (n° 36) : « En matière de mise en œuvre des politiques environnementales, que pensez-vous du « Principe pollueur payeur » ? »",
+    "explication": "Définir : celui qui cause une pollution doit en supporter le coût (prévention, réparation), ce qui incite à polluer moins. Illustration polynésienne sourcée : le STPGD (arrêté n° 1744 CM du 12/09/2025) prévoit la préparation d'une fiscalité incitative et dissuasive, une étude d'impact sur l'interdiction des bouteilles plastiques de moins de 1,5 L, et la réduction des déchets à la source. Avantages : responsabilisation, financement des politiques (41 à 53 Mds FCFP sur 10 ans pour les déchets). Limites : effets sur le pouvoir d'achat dans un contexte de vie chère, pollueurs difficiles à identifier (pollutions diffuses), risque de « droit à polluer », coût de contrôle dans des îles dispersées. Conclure : principe utile s'il est combiné à des alternatives accessibles et à une fiscalité lisible.",
+    "points_cles": [
+      "Définition du principe",
+      "Exemple polynésien sourcé (fiscalité du STPGD, plastiques)",
+      "Avantages : incitation, financement",
+      "Limites : vie chère, pollutions diffuses, contrôle",
+      "Conclusion personnelle"
+    ],
+    "erreurs_frequentes": [
+      "Réduire le principe à une taxe",
+      "Oublier l'effet social"
+    ],
+    "relances": [
+      "Faut-il interdire ou taxer les bouteilles plastiques ?",
+      "Comment mesurer l'effet d'une taxe environnementale ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Interne et intégration (attachés 2001-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/interne-integration-sp91/",
+        "precision": "Entretien avec le jury attachés 2006, p. 5, n° 36"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.17 STPGD"
+      }
+    ],
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours d'attaché de la FPPF (session de février-mars 2006 ; sujets classés par la DTI dans « Sujets antérieurs – Interne et intégration »)",
+      "annee": 2006,
+      "epreuve": "Oral – « Sujets pour l'oral du concours d'Attaché – Session de février mars 2006 » (question tirée au sort portant sur les problèmes politiques, économiques, financiers et sociaux du monde contemporain)",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/Entretien_avec_le_jury_Attache_2006-2.pdf"
+    },
+    "stabilite": "texte-evolutif",
+    "fiche": "env-07",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (annale_ref corrigé d'après ann-03 : libellés concours/épreuve)"
+  },
+  {
+    "id": "env-q034",
+    "theme": "environnement",
+    "sous_theme": "dependance-energetique",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Selon le rapport du Président à l'APF (année 2025), quelle part de l'énergie primaire de la Polynésie provient d'hydrocarbures importés ?",
+    "propositions": [
+      "Environ 36 %",
+      "Environ 50 %",
+      "Environ 75 %",
+      "Près de 93 %"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Près de 93 % de l'énergie primaire provient d'hydrocarbures importés, consommés surtout par les transports et la production d'électricité. 36 % et 50 % sont les parts d'électricité renouvelable en 2025 (Polynésie entière et Tahiti) ; 75 % est l'objectif d'électricité renouvelable en 2030.",
+    "erreurs_frequentes": [
+      "Confondre énergie primaire et électricité"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.8 PPE"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q035",
+    "theme": "environnement",
+    "sous_theme": "renouvelables",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "En 2025, quelle était la part de l'électricité d'origine renouvelable à Tahiti et dans l'ensemble de la Polynésie française ?",
+    "propositions": [
+      "36 % à Tahiti, 50 % en Polynésie",
+      "50 % à Tahiti, 36 % en Polynésie",
+      "75 % à Tahiti, 50 % en Polynésie",
+      "55 % à Tahiti, 60 % en Polynésie"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Le rapport du Président indique 50 % d'électricité renouvelable à Tahiti et 36 % pour l'ensemble de la Polynésie en 2025. La première proposition inverse les deux. 75 % est l'objectif 2030. 55 à 60 % est ce que les experts jugent atteignable en 2030, pas la situation de 2025.",
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.8 PPE"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q036",
+    "theme": "environnement",
+    "sous_theme": "renouvelables",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "« L'objectif de 75 % d'énergies renouvelables en 2030 porte sur l'ensemble de la consommation d'énergie, transports compris. »",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. L'objectif de 75 % porte sur la production d'électricité. Les transports, qui avec l'électricité représentent l'essentiel de la consommation, restent très majoritairement dépendants des hydrocarbures importés (près de 93 % de l'énergie primaire).",
+    "erreurs_frequentes": [
+      "Étendre l'objectif électrique à toute l'énergie"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.8 PPE"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q037",
+    "theme": "environnement",
+    "sous_theme": "transition-energetique",
+    "difficulte": "expert",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "L'objectif de 75 % d'électricité renouvelable en 2030 vous paraît-il tenable ? Que proposeriez-vous ?",
+    "explication": "Constat sourcé : 36 % d'électricité renouvelable en Polynésie et 50 % à Tahiti en 2025 ; les experts estiment atteignables 55 à 60 % en 2030 ; l'objectif de 75 % est donc hors de portée en l'état. La PPE 2022-2030, volet énergie-transports du Plan climat, mise sur la sobriété, l'efficacité des bâtiments et des transports, les renouvelables, la modernisation de la production et de la distribution, le stockage, tout en préservant le pouvoir d'achat. Propositions : prioriser le stockage pour intégrer davantage de solaire, agir sur la demande, ne pas oublier les îles (36 % contre 50 % à Tahiti), suivre des indicateurs par île. Rappeler l'enjeu macroéconomique : 93 % d'énergie primaire importée. Conclure : objectif mobilisateur, à assortir d'une trajectoire réaliste et suivie.",
+    "points_cles": [
+      "Chiffres 2025 (36 % / 50 %) et projection 55-60 %",
+      "Contenu de la PPE (leviers)",
+      "Lien avec le Plan climat",
+      "Disparités Tahiti / îles",
+      "Propositions concrètes et indicateurs",
+      "Conclusion nuancée"
+    ],
+    "erreurs_frequentes": [
+      "Répondre oui ou non sans chiffres",
+      "Oublier le stockage et la stabilité des réseaux"
+    ],
+    "relances": [
+      "Quels indicateurs l'ISPF pourrait-il produire sur l'énergie ?",
+      "Énergie et vie chère : quel lien ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.8 PPE"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-08",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q038",
+    "theme": "environnement",
+    "sous_theme": "transition-energetique",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2006 (n° 51) : « Certains annoncent que dans plusieurs décennies les ressources pétrolières seront épuisées, quelles solutions trouver pour la Polynésie ? »",
+    "explication": "Actualiser le sujet avec les données de 2025 : près de 93 % de l'énergie primaire provient d'hydrocarbures importés, surtout pour les transports et l'électricité. Solutions : la PPE 2022-2030 (sobriété, efficacité, renouvelables, stockage, modernisation des réseaux), l'objectif de 75 % d'électricité renouvelable en 2030 (36 % en 2025 en Polynésie, 50 % à Tahiti), le Plan climat (-50 % de GES en 2030). Ajouter la question des transports, peu couverts par l'objectif électrique. Au-delà de l'épuisement, insister sur la vulnérabilité au prix du pétrole et sur l'enjeu climatique. Conclure sur la souveraineté énergétique comme objectif de long terme.",
+    "points_cles": [
+      "Diagnostic chiffré de la dépendance (93 %)",
+      "Solutions : PPE, objectif 75 %, Plan climat",
+      "Les transports, angle mort",
+      "Vulnérabilité aux prix, enjeu climat",
+      "Conclusion : souveraineté énergétique"
+    ],
+    "erreurs_frequentes": [
+      "Traiter le sujet de façon générale sans données polynésiennes",
+      "Oublier les transports"
+    ],
+    "relances": [
+      "Quelle énergie renouvelable vous semble la plus adaptée aux atolls ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Interne et intégration (attachés 2001-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/interne-integration-sp91/",
+        "precision": "Entretien avec le jury attachés 2006, p. 6, n° 51"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.8 PPE, §1.2.9 PCPF"
+      }
+    ],
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours d'attaché de la FPPF (session de février-mars 2006 ; sujets classés par la DTI dans « Sujets antérieurs – Interne et intégration »)",
+      "annee": 2006,
+      "epreuve": "Oral – « Sujets pour l'oral du concours d'Attaché – Session de février mars 2006 » (question tirée au sort portant sur les problèmes politiques, économiques, financiers et sociaux du monde contemporain)",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/Entretien_avec_le_jury_Attache_2006-2.pdf"
+    },
+    "stabilite": "chiffre-date",
+    "fiche": "env-08",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (annale_ref corrigé d'après ann-03 : libellés concours/épreuve)"
+  },
+  {
+    "id": "env-q039",
+    "theme": "environnement",
+    "sous_theme": "diren",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quels textes ont créé puis organisé la Direction de l'environnement (DIREN) de la Polynésie française ?",
+    "propositions": [
+      "Créée par la délibération n° 2003-35 APF du 27 février 2003, organisée par l'arrêté n° 242 CM du 16 février 2012",
+      "Créée par la loi du pays n° 2017-25, organisée par l'arrêté n° 466 CM de 2018",
+      "Créée par un décret de l'État de 2003, organisée par le Haut-commissaire",
+      "Créée par l'arrêté n° 242 CM de 2012, organisée par la délibération n° 2003-35 APF"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "La DIREN a été créée par la délibération n° 2003-35 APF du 27/02/2003 et organisée par l'arrêté n° 242 CM du 16/02/2012. C'est un service du Pays, pas de l'État (troisième proposition fausse). La loi du pays n° 2017-25 et l'arrêté n° 466 CM de 2018 se rapportent au code de l'environnement, pas à la DIREN. La quatrième proposition inverse les deux textes.",
+    "erreurs_frequentes": [
+      "Prendre la DIREN pour un service de l'État"
+    ],
+    "sources": [
+      {
+        "titre": "Fiche 7.2.23 Direction de l'environnement (DIREN) - rapport sur l'activité des services 2024",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/02/7.2.23-DIRECTION-DE-L_ENVIRONNEMENT-_DIREN_.pdf",
+        "precision": "textes de création et d'organisation"
+      }
+    ],
+    "stabilite": "regle-institutionnelle",
+    "fiche": "env-09",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q040",
+    "theme": "environnement",
+    "sous_theme": "diren",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "« Fin 2024, la DIREN comptait 29 agents, dont une majorité de catégorie A. »",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. Selon le rapport sur l'activité des services 2024, la DIREN comptait 29 agents, dont 19 de catégorie A (65,5 %). C'est une petite équipe très qualifiée au regard de son champ (espèces protégées et envahissantes, aires protégées dont Tainui Atea, déchets, eau…).",
+    "sources": [
+      {
+        "titre": "Fiche 7.2.23 Direction de l'environnement (DIREN) - rapport sur l'activité des services 2024",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/02/7.2.23-DIRECTION-DE-L_ENVIRONNEMENT-_DIREN_.pdf",
+        "precision": "effectifs au 31/12/2024"
+      }
+    ],
+    "stabilite": "chiffre-date",
+    "fiche": "env-09",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "env-q041",
+    "theme": "environnement",
+    "sous_theme": "politique-environnementale",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Annale attaché 2006 (n° 49) : « Pourquoi et comment protéger l'environnement en Polynésie ? »",
+    "explication": "Pourquoi : un patrimoine naturel fragile (espèces envahissantes comme la petite fourmi de feu, présente dans 7 îles), une exposition forte au changement climatique (atolls de quelques mètres d'altitude, nuits chaudes quasi doublées à Takaroa), une économie qui en dépend (pêche, tourisme) et une forte dépendance énergétique (93 % d'hydrocarbures importés). Comment : un service dédié du Pays, la DIREN (créée en 2003, 29 agents en 2024) ; des outils de planification : Plan climat (délib. 2024-116 APF, -50 % de GES en 2030), STPGD pour les déchets (2025), Politique de l'eau 2021-2030, aire marine protégée (arrêté 1828 CM de 2025) ; la biosécurité et la lutte contre les espèces envahissantes ; et le suivi par des indicateurs fiables. Conclure sur la mise en œuvre : le Plan climat n'est avancé qu'à 14 %.",
+    "points_cles": [
+      "Deux parties : pourquoi / comment",
+      "Enjeux sourcés (biodiversité, climat, économie, énergie)",
+      "Acteur : la DIREN, service du Pays",
+      "Outils : Plan climat, STPGD, Politique de l'eau, aire marine",
+      "Limite : écart entre plans et réalisation",
+      "Conclusion personnelle"
+    ],
+    "erreurs_frequentes": [
+      "Rester dans les généralités",
+      "Oublier que l'environnement relève du Pays"
+    ],
+    "relances": [
+      "Quelle politique environnementale vous semble la plus urgente ?",
+      "Quel rôle pour un ingénieur de l'ISPF ?"
+    ],
+    "sources": [
+      {
+        "titre": "Sujets antérieurs – Interne et intégration (attachés 2001-2011)",
+        "url": "https://www.service-public.pf/dti/sujets-anterieurs-concours/interne-integration-sp91/",
+        "precision": "Entretien avec le jury attachés 2006, p. 6, n° 49"
+      },
+      {
+        "titre": "Fiche 7.2.23 Direction de l'environnement (DIREN) - rapport sur l'activité des services 2024",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/02/7.2.23-DIRECTION-DE-L_ENVIRONNEMENT-_DIREN_.pdf",
+        "precision": "DIREN"
+      },
+      {
+        "titre": "Rapport du Président de la Polynésie française à l'Assemblée de la Polynésie française - Année 2025 (extraits §1.2.8 PPE, §1.2.9 PCPF, §1.2.10 SAGE, §1.2.16 Tainui Atea, §1.2.17 STPGD, §1.2.18 Politique de l'eau)",
+        "url": "https://www.service-public.pf/wp-content/uploads/2026/09/01.2.16_Tainui_Atea.pdf",
+        "precision": "§1.2.8, §1.2.9, §1.2.16, §1.2.17, §1.2.18"
+      },
+      {
+        "titre": "La petite fourmi de feu",
+        "url": "https://www.service-public.pf/diren/prevenir/especes-envahissantes/pff/",
+        "precision": "petite fourmi de feu"
+      },
+      {
+        "titre": "Évolution du climat en Polynésie française selon la TRACC - Archipel des Tuamotu (note d'accompagnement)",
+        "url": "https://www.drias-climat.fr/document/Note_accompagnement_Tuamotu_2026-05-21.pdf",
+        "precision": "atolls, constats Takaroa"
+      }
+    ],
+    "origine": "annale",
+    "annale_ref": {
+      "concours": "Concours d'attaché de la FPPF (session de février-mars 2006 ; sujets classés par la DTI dans « Sujets antérieurs – Interne et intégration »)",
+      "annee": 2006,
+      "epreuve": "Oral – « Sujets pour l'oral du concours d'Attaché – Session de février mars 2006 » (question tirée au sort portant sur les problèmes politiques, économiques, financiers et sociaux du monde contemporain)",
+      "url": "https://www.service-public.pf/dti/wp-content/uploads/sites/60/2022/06/Entretien_avec_le_jury_Attache_2006-2.pdf"
+    },
+    "stabilite": "chiffre-date",
+    "fiche": "env-09",
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30 (annale_ref corrigé d'après ann-03 : libellés concours/épreuve)"
+  }
+]

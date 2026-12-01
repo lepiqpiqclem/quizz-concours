@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cours — révision concours PF</title>
+<link rel="stylesheet" href="style.css">
+<!-- shortcut: Markdown rendu via CDN, donc il faut Internet ; embarquer marked.min.js dans app/ si le site doit marcher hors ligne. -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+</head>
+<body>
+<header>
+  <h1>Cours de première lecture</h1>
+  <p class="sub"><a href="./">← Quiz</a> · Un module par jour, puis le quiz du thème le jour même, à J+3 et à J+7.</p>
+</header>
+<main>
+  <nav aria-label="Modules"><ol id="modules" class="modules"></ol></nav>
+  <article id="module" class="cours"></article>
+</main>
+<script>
+"use strict";
+// Fichiers de cours : ajouter ici tout nouveau cours/<NN-slug>.md.
+const MODULES = [
+  ["README", "Méthode de révision"], ["00-carte-generale", "Carte générale"], ["01-histoire-express", "Histoire express"],
+  ["02-institutions", "Institutions du Pays"], ["03-qui-fait-quoi", "Qui fait quoi : État, Pays, communes"],
+  ["04-droit-public", "Notions de droit public"], ["05-lois-du-pays-budget-controles", "Lois du pays, budget, contrôles"],
+  ["06-fonction-publique", "Fonction publique de la PF"], ["07-ispf", "L'ISPF"], ["08-economie", "Économie"],
+  ["09-demographie-societe", "Démographie et société"], ["10-geographie-culture", "Géographie et culture"],
+  ["11-environnement", "Environnement"], ["12-actualite-2026", "Actualité 2026"], ["13-reussir-entretien", "Réussir l'entretien"],
+];
+const liste = document.getElementById("modules"), art = document.getElementById("module");
+for (const [f, nom] of MODULES) {
+  const a = document.createElement("a");
+  a.href = "#" + f; a.textContent = (f === "README" ? "" : f.slice(0, 2) + " · ") + nom;
+  const li = document.createElement("li");
+  li.append(a); liste.append(li);
+}
+async function afficher() {
+  const f = decodeURIComponent(location.hash.slice(1)) || "README";
+  if (!MODULES.some(([m]) => m === f)) { art.textContent = "Module inconnu."; return; }
+  for (const a of liste.querySelectorAll("a")) a.toggleAttribute("aria-current", a.hash === "#" + f);
+  try {
+    const r = await fetch(`../cours/${f}.md`);
+    if (!r.ok) throw new Error(r.status);
+    // Contenu Markdown du dépôt lui-même (fiable) : innerHTML acceptable ici.
+    art.innerHTML = marked.parse(await r.text());
+    // Les liens relatifs du Markdown (img/…) pointent vers cours/, pas vers app/.
+    for (const n of art.querySelectorAll("img[src^='img/']")) n.src = "../cours/" + n.getAttribute("src");
+    for (const n of art.querySelectorAll("a[href^='img/']")) n.href = "../cours/" + n.getAttribute("href");
+  } catch { art.textContent = "Module pas encore disponible."; }
+  window.scrollTo(0, 0);
+}
+addEventListener("hashchange", afficher);
+afficher();
+</script>
+</body>
+</html>

@@ -1,0 +1,2004 @@
+[
+  {
+    "id": "hist-q001",
+    "theme": "histoire",
+    "sous_theme": "peuplement",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Un membre du jury vous demande : « Quand la Polynésie orientale a-t-elle été peuplée ? » Comment répondez-vous, sachant que les datations font débat ?",
+    "explication": "Il ne faut pas donner une date unique comme certaine. Les synthèses anciennes (encore reprises par des ressources grand public) plaçaient les Marquises vers le Ier siècle ou 300 ap. J.-C. et la Société vers 300 : c'est la chronologie « longue », aujourd'hui fortement révisée. La méta-analyse de Wilmshurst et al. (PNAS, 2011), portant sur 1 434 datations radiocarbone et ne retenant que les échantillons fiables à vie courte, propose une chronologie « courte » : Société vers 1025-1120, puis dispersion vers le reste de la Polynésie orientale (NZ, Hawaï, Rapa Nui) en 1190-1290. La génomique (Nature, 2021) converge globalement (Tuamotu ~1110, Marquises du Sud ~1140), mais P. Kirch rappelle que ces dates sont des bornes « les plus récentes possibles ». Le consensus penche vers la chronologie courte, sans être définitif. Attention : ces sources scientifiques n'ont pas pu être consultées directement par l'équipe documentaire.",
+    "points_cles": [
+      "Distinguer chronologie longue (Marquises ~Ier-IIIe s.) et chronologie courte (Société ~1025-1120)",
+      "Raison de la révision : sélection d'échantillons fiables à vie courte, meilleure calibration",
+      "Convergence partielle de la génomique (2021), dates à lire comme bornes récentes",
+      "Ne pas trancher : présenter le débat et l'état du consensus",
+      "Analogie possible avec la critique de la qualité des données en statistique"
+    ],
+    "erreurs_frequentes": [
+      "Affirmer une date unique comme certaine",
+      "Confondre la culture Lapita (Polynésie occidentale, ~900-800 av. J.-C. aux Tonga-Samoa) et le peuplement de la Polynésie orientale"
+    ],
+    "relances": [
+      "Pourquoi les datations anciennes étaient-elles trop hautes ?",
+      "Quel lien faites-vous avec le métier de statisticien à l'ISPF ?",
+      "Où se situent les premiers habitants : Société ou Marquises ?"
+    ],
+    "sources": [
+      {
+        "titre": "High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia (PNAS 108(5):1815-1820)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267",
+        "precision": "résumé et discussion (chronologie courte, 1 434 datations)"
+      },
+      {
+        "titre": "Paths and timings of the peopling of Polynesia inferred from genomic networks (Nature 597:522-526) + commentaire P. Kirch (News & Views)",
+        "url": "https://media.nature.com/original/magazine-assets/d41586-021-01719-z/d41586-021-01719-z.pdf",
+        "precision": "résultats génomiques et commentaire de P. Kirch"
+      },
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur le peuplement (chronologie longue)"
+      }
+    ],
+    "fiche": "hist-01",
+    "stabilite": "texte-evolutif",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q002",
+    "theme": "histoire",
+    "sous_theme": "contacts-europeens",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel navigateur européen est le premier à aborder Tahiti, en 1767 ?",
+    "propositions": [
+      "Louis-Antoine de Bougainville",
+      "James Cook",
+      "Samuel Wallis",
+      "Álvaro de Mendaña"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Le Britannique Samuel Wallis (HMS Dolphin) aborde Tahiti en 1767. Bougainville n'arrive qu'en 1768 (il forge le mythe de la « Nouvelle-Cythère ») ; Cook vient en 1769 observer le transit de Vénus ; Mendaña aborde les Marquises en 1595, pas Tahiti.",
+    "erreurs_frequentes": [
+      "Présenter Bougainville comme le « découvreur » de Tahiti",
+      "Confondre Samuel Wallis et le territoire de Wallis-et-Futuna"
+    ],
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur les premiers contacts européens (1595-1769)"
+      }
+    ],
+    "fiche": "hist-02",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire"
+  },
+  {
+    "id": "hist-q003",
+    "theme": "histoire",
+    "sous_theme": "missionnaires",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Les premiers missionnaires protestants de la London Missionary Society (LMS) débarquent à Tahiti (navire Duff) en :",
+    "propositions": [
+      "1767",
+      "1797",
+      "1815",
+      "1842"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "La mission de la LMS arrive le 5 mars 1797 à bord du Duff. 1767 est l'arrivée de Wallis ; 1815 la victoire de Pomare II à Fei Pi ; 1842 l'établissement du protectorat français.",
+    "erreurs_frequentes": [
+      "Confondre l'arrivée des missionnaires (1797) et la conversion de Pomare II / victoire de Fei Pi (1815)"
+    ],
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur la London Missionary Society"
+      }
+    ],
+    "fiche": "hist-02",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire"
+  },
+  {
+    "id": "hist-q004",
+    "theme": "histoire",
+    "sous_theme": "pomare",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Comment expliquer l'unification de Tahiti sous la dynastie Pomare au début du XIXe siècle ?",
+    "explication": "À la veille du contact, Tahiti n'est pas un État unifié mais un ensemble de chefferies rivales. Les Pomare s'appuient sur l'alliance avec les Européens : armes à feu, appui des missionnaires de la LMS (arrivés en 1797). Pomare II assure sa domination par la victoire de Fei Pi (Punaauia, 1815), se convertit au christianisme et dote le royaume de lois écrites inspirées par les missionnaires. Le royaume Pomare est donc en grande partie une construction du contact. Sous Pomare IV (reine de 1827 à 1877), l'influence britannique domine, avec le missionnaire-consul George Pritchard, jusqu'à la crise de 1842.",
+    "points_cles": [
+      "Situation pré-contact : chefferies rivales, pas d'État unifié",
+      "Alliance avec les Européens : armes, appui missionnaire (LMS, 1797)",
+      "Victoire de Fei Pi (1815) et conversion de Pomare II",
+      "Lois écrites inspirées par les missionnaires",
+      "Pomare IV (1827-1877) et influence britannique jusqu'en 1842"
+    ],
+    "erreurs_frequentes": [
+      "Avancer une date précise pour le « code Pomare » sans réserve (source primaire non consultée)"
+    ],
+    "relances": [
+      "Quel rôle les missionnaires ont-ils joué dans la langue et l'identité tahitiennes ?",
+      "Pourquoi la France intervient-elle à partir de 1838-1842 ?"
+    ],
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "parties sur la LMS et la dynastie Pomare"
+      }
+    ],
+    "fiche": "hist-02",
+    "stabilite": "stable",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire"
+  },
+  {
+    "id": "hist-q005",
+    "theme": "histoire",
+    "sous_theme": "jarnac",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Que prévoit la convention de Jarnac conclue en 1847 entre la France et le Royaume-Uni ?",
+    "propositions": [
+      "La cession définitive de Tahiti à la France",
+      "La reconnaissance du protectorat français sur Tahiti-Moorea et l'engagement de respecter l'indépendance des Îles-sous-le-Vent",
+      "Le partage des Marquises entre les deux puissances",
+      "Le versement d'une indemnité au consul George Pritchard"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "La convention de Jarnac (1847) entérine le protectorat sur Tahiti-Moorea et garantit l'indépendance des Îles-sous-le-Vent (Huahine, Ra'iatea-Taha'a, Bora Bora) ; elle ne sera abrogée qu'en 1887. La cession de Tahiti date de 1880. Les Marquises sont prises par la France seule en 1842. L'indemnité à Pritchard relève du règlement de l'affaire Pritchard (crise ouverte par son expulsion en 1844), pas de Jarnac.",
+    "erreurs_frequentes": [
+      "Croire que le protectorat de 1842 couvrait les Îles-sous-le-Vent"
+    ],
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur la convention de Jarnac (1847) et son abrogation (1887)"
+      }
+    ],
+    "fiche": "hist-03",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire"
+  },
+  {
+    "id": "hist-q006",
+    "theme": "histoire",
+    "sous_theme": "protectorat",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "ouverte",
+    "enonce": "Expliquez la différence entre le protectorat établi sur Tahiti en 1842 et l'annexion de 1880.",
+    "explication": "Sous le protectorat, la reine Pomare IV conserve sa souveraineté intérieure (lois tahitiennes, juges, chefs) tandis que la France gère les relations extérieures et la défense ; en pratique, le représentant français étend progressivement son emprise. Le protectorat, établi en 1842 (la même année que la prise de possession des Marquises en mai), ne couvre que Tahiti-Moorea : les Îles-sous-le-Vent restent indépendantes (Jarnac, 1847). L'annexion du 29 juin 1880 met fin à cette fiction : Pomare V cède ses États à la France, la loi du 30 décembre 1880 ratifie l'annexion ; la souveraineté devient française. Le protectorat apparaît ainsi comme une étape vers l'annexion.",
+    "points_cles": [
+      "Protectorat : souveraineté interne conservée, tutelle extérieure (défense, relations extérieures)",
+      "Emprise française croissante de fait",
+      "Périmètre limité : Tahiti-Moorea, pas les Îles-sous-le-Vent (Jarnac 1847)",
+      "Annexion : cession par Pomare V le 29 juin 1880, loi du 30 décembre 1880",
+      "Marquises françaises dès 1842, avant Tahiti"
+    ],
+    "erreurs_frequentes": [
+      "Dater l'annexion de Tahiti de 1842",
+      "Penser que l'annexion de 1880 couvre tous les archipels"
+    ],
+    "relances": [
+      "Pourquoi l'annexion proclamée par Dupetit-Thouars en 1843 a-t-elle été désavouée ?",
+      "Qu'est devenu le statut des Îles-sous-le-Vent après 1880 ?"
+    ],
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "parties sur le protectorat (1842) et l'annexion (1880)"
+      }
+    ],
+    "fiche": "hist-03",
+    "stabilite": "stable",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire"
+  },
+  {
+    "id": "hist-q007",
+    "theme": "histoire",
+    "sous_theme": "pritchard",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Qu'est-ce que l'« affaire Pritchard » et pourquoi les dates de la guerre franco-tahitienne varient-elles selon les sources ?",
+    "explication": "George Pritchard, missionnaire puis consul britannique, conseille la reine Pomare IV dans sa résistance à la France. Après la déposition de la reine et l'annexion proclamée par Dupetit-Thouars (novembre 1843, désavouée par Paris qui maintient le protectorat), Pritchard est expulsé en 1844 : crise diplomatique franco-britannique, réglée par une indemnité, qui met à l'épreuve l'entente cordiale de la monarchie de Juillet. À Tahiti, la guerre franco-tahitienne commence en 1844. Sa fin est datée de 1846 (fin des combats) ou de 1847 (retour de la reine qui accepte le protectorat) : les deux bornes sont défendables. Les sources disponibles sur ces événements sont secondaires et n'ont pas été vérifiées sur document primaire ; il faut donc rester prudent sur les dates fines (mois de l'expulsion, batailles).",
+    "points_cles": [
+      "Pritchard : missionnaire-consul britannique, conseiller de Pomare IV",
+      "Annexion de novembre 1843 désavouée, maintien du protectorat",
+      "Expulsion de 1844 : crise franco-britannique, indemnité",
+      "Guerre 1844-1846 ou 1844-1847 selon le critère retenu (fin des combats / retour de la reine)",
+      "Prudence sur les dates non vérifiées en source primaire"
+    ],
+    "erreurs_frequentes": [
+      "Présenter une seule date de fin comme la seule exacte",
+      "Croire que Paris a validé l'annexion de 1843"
+    ],
+    "relances": [
+      "Que révèle cette affaire de la rivalité franco-britannique dans le Pacifique ?",
+      "Comment citeriez-vous une date dont les sources divergent dans une publication officielle ?"
+    ],
+    "sources": [
+      {
+        "titre": "Franco-Tahitian War ; Dupetit-Thouars (Encyclopaedia Universalis)",
+        "url": "https://en.wikipedia.org/wiki/Franco-Tahitian_War",
+        "precision": "Franco-Tahitian War (déroulement, affaire Pritchard)"
+      },
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur la guerre franco-tahitienne"
+      }
+    ],
+    "fiche": "hist-03",
+    "stabilite": "stable",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire (S8 et S10, toutes deux Wikipédia ; S10 non vérifiée)"
+  },
+  {
+    "id": "hist-q008",
+    "theme": "histoire",
+    "sous_theme": "annexion",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Le 29 juin 1880 :",
+    "propositions": [
+      "La reine Pomare IV signe l'acte de protectorat",
+      "Le roi Pomare V cède ses États à la France",
+      "Les Îles-sous-le-Vent sont annexées",
+      "Les Établissements français de l'Océanie deviennent territoire d'outre-mer"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Le 29 juin 1880, Pomare V cède la souveraineté de Tahiti et dépendances à la France ; la loi du 30 décembre 1880 ratifie l'annexion. Le protectorat date de 1842 (Pomare IV). Les Îles-sous-le-Vent, protégées par la convention de Jarnac jusqu'à son abrogation en 1887, ne sont pas concernées en 1880. Le statut de TOM date de 1946.",
+    "erreurs_frequentes": [
+      "Confondre 1842 (protectorat) et 1880 (annexion)",
+      "Étendre l'annexion de 1880 aux Îles-sous-le-Vent"
+    ],
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur l'annexion de 1880 (cession du 29 juin, loi du 30 décembre 1880)"
+      }
+    ],
+    "fiche": "hist-04",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire"
+  },
+  {
+    "id": "hist-q009",
+    "theme": "histoire",
+    "sous_theme": "iles-sous-le-vent",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : l'annexion de 1880 a rattaché à la France l'ensemble des îles de la Société, Îles-sous-le-Vent comprises.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. La cession de 1880 ne concerne que les États Pomare (Tahiti, Moorea et dépendances). L'indépendance des Îles-sous-le-Vent était garantie par la convention de Jarnac (1847), qui n'est abrogée qu'en 1887 ; leur rattachement est postérieur et s'est heurté à une résistance armée.",
+    "erreurs_frequentes": [
+      "Reprendre l'erreur de certains sites qui datent l'annexion des Îles-sous-le-Vent du 29 juin 1880"
+    ],
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "parties sur l'annexion de 1880 et l'abrogation de la convention de Jarnac (1887)"
+      }
+    ],
+    "fiche": "hist-04",
+    "stabilite": "stable",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire"
+  },
+  {
+    "id": "hist-q010",
+    "theme": "histoire",
+    "sous_theme": "construction-territoriale",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Pourquoi la Polynésie française est-elle composée de cinq archipels ? Retracez sa construction territoriale en signalant les dates incertaines.",
+    "explication": "L'unité territoriale actuelle est l'œuvre de la colonisation entre 1842 et le tout début du XXe siècle : prise de possession des Marquises (mai 1842), protectorat sur Tahiti (1842), cession des États Pomare (29 juin 1880, loi du 30 décembre 1880), rattachement des autres archipels par étapes (Rapa, protectorat dès 1867 ; Gambier ; Îles-sous-le-Vent après l'abrogation de Jarnac en 1887 et une longue résistance armée ; enfin Rurutu et Rimatara, autour de 1900-1901). Les décrets du 28 décembre 1885 organisent l'ensemble en Établissements français de l'Océanie. Plusieurs dates restent incertaines dans les sources : annexion des Gambier (1881 selon la majorité, 1891 selon une autre chronologie), texte formalisant le statut des Îles-sous-le-Vent après la « pacification » de 1897 (non retrouvé), dates de Rurutu/Rimatara (sources secondaires).",
+    "points_cles": [
+      "Rattachements successifs 1842-1901 (Marquises, Tahiti, puis autres archipels)",
+      "1880 : cession des seuls États Pomare",
+      "Îles-sous-le-Vent : abrogation de Jarnac (1887), résistance armée jusqu'en 1897 (Teraupo'o)",
+      "Décrets de 1885 : unité administrative des EFO",
+      "Signaler les divergences (Gambier 1881/1891, texte post-1897 non retrouvé)"
+    ],
+    "erreurs_frequentes": [
+      "Dater l'ensemble des rattachements de 1880",
+      "Ignorer la résistance des Îles-sous-le-Vent"
+    ],
+    "relances": [
+      "Quelle place la mémoire de la résistance des Îles-sous-le-Vent occupe-t-elle aujourd'hui ?",
+      "Quand s'éteint la dynastie Pomare ?"
+    ],
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "parties sur l'annexion de 1880, les décrets de 1885 et les archipels"
+      },
+      {
+        "titre": "Du protectorat à l'annexion. La lente « pacification » des Îles Sous-le-Vent (Polynésie), 1880-1897 ; Leewards War ; chronologies Rurutu/Rimatara/Rapa/Gambier",
+        "url": "https://shs.cairn.info/article/MOND_132_0233/pdf?lang=fr",
+        "precision": "pacification des Îles-sous-le-Vent 1880-1897, chronologies des archipels"
+      }
+    ],
+    "fiche": "hist-04",
+    "stabilite": "stable",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q011",
+    "theme": "histoire",
+    "sous_theme": "france-libre",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "À quelle date les Établissements français de l'Océanie se rallient-ils à la France libre ?",
+    "propositions": [
+      "18 juin 1940",
+      "22 juillet 1940",
+      "2 septembre 1940",
+      "19 septembre 1940"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "La date commémorée du ralliement des EFO est le 2 septembre 1940. Le 18 juin 1940 est l'appel du général de Gaulle ; le 22 juillet 1940 correspond au ralliement des Nouvelles-Hébrides ; le 19 septembre 1940 à celui de la Nouvelle-Calédonie.",
+    "erreurs_frequentes": [
+      "Confondre avec la date de ralliement de la Nouvelle-Calédonie"
+    ],
+    "sources": [
+      {
+        "titre": "N°12 - 2 septembre 1940 : le ralliement des EFO à la France libre - bibliographie et films documentaires",
+        "url": "https://maisondelaculture.pf/n12-2-septembre-1940-le-ralliement-des-efo-a-la-france-libre-bibliographie-et-films-documentaires",
+        "precision": "présentation du dossier n° 12 (ralliement du 2 septembre 1940)"
+      }
+    ],
+    "fiche": "hist-05",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q012",
+    "theme": "histoire",
+    "sous_theme": "france-libre",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Dans le Pacifique, dans quel ordre les colonies françaises se rallient-elles à la France libre en 1940 ?",
+    "propositions": [
+      "Nouvelle-Calédonie, EFO, Nouvelles-Hébrides",
+      "EFO, Nouvelle-Calédonie, Nouvelles-Hébrides",
+      "Nouvelles-Hébrides, Nouvelle-Calédonie, EFO",
+      "Nouvelles-Hébrides, EFO, Nouvelle-Calédonie"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Les Nouvelles-Hébrides se rallient les premières (22 juillet 1940), les EFO ensuite (2 septembre 1940), puis la Nouvelle-Calédonie (19 septembre 1940). Les EFO sont donc la deuxième colonie du Pacifique à rallier la France libre.",
+    "erreurs_frequentes": [
+      "Croire que la Nouvelle-Calédonie s'est ralliée la première"
+    ],
+    "sources": [
+      {
+        "titre": "N°12 - 2 septembre 1940 : le ralliement des EFO à la France libre - bibliographie et films documentaires",
+        "url": "https://maisondelaculture.pf/n12-2-septembre-1940-le-ralliement-des-efo-a-la-france-libre-bibliographie-et-films-documentaires",
+        "precision": "présentation du dossier n° 12 (chronologie des ralliements du Pacifique)"
+      }
+    ],
+    "fiche": "hist-05",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q013",
+    "theme": "histoire",
+    "sous_theme": "premiere-guerre-mondiale",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel événement touche directement Papeete le 22 septembre 1914 ?",
+    "propositions": [
+      "Le bombardement de la ville par des croiseurs allemands",
+      "Un débarquement japonais",
+      "L'arrivée de la grippe espagnole",
+      "L'installation d'une base américaine"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Le 22 septembre 1914, Papeete est bombardée par l'escadre allemande de von Spee (croiseurs Scharnhorst et Gneisenau). La grippe espagnole frappe Tahiti en 1918-1919 ; la base américaine est installée à Bora Bora en 1942 ; il n'y a pas eu de débarquement japonais.",
+    "erreurs_frequentes": [
+      "Situer à Bora Bora des combats de la Seconde Guerre mondiale"
+    ],
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur la Première Guerre mondiale"
+      }
+    ],
+    "fiche": "hist-05",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire"
+  },
+  {
+    "id": "hist-q014",
+    "theme": "histoire",
+    "sous_theme": "economie-coloniale",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Sur quelles ressources reposait l'économie des Établissements français de l'Océanie (fin XIXe - milieu XXe siècle) ?",
+    "explication": "L'économie coloniale des EFO repose sur le coprah, la vanille et la nacre, et à partir de 1911 sur le phosphate de Makatea (Tuamotu), exploité jusqu'en 1966. Des travailleurs chinois arrivent dès 1865. La fin de l'exploitation de Makatea (1966) coïncide avec le début des essais du CEP, qui transforme ensuite l'économie.",
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur l'économie des EFO"
+      }
+    ],
+    "fiche": "hist-05",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "points_cles": [
+      "Coprah, vanille, nacre",
+      "Phosphate de Makatea (1911-1966)",
+      "Arrivée de travailleurs chinois dès 1865",
+      "Transition vers l'économie du CEP après 1966"
+    ],
+    "relances": [
+      "Où se trouve Makatea ?",
+      "Quelle activité prend le relais à partir de 1966 ?"
+    ],
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire"
+  },
+  {
+    "id": "hist-q015",
+    "theme": "histoire",
+    "sous_theme": "france-libre",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "jury",
+    "enonce": "Quel sens donnez-vous à la commémoration du 2 septembre 1940, et en quoi la Seconde Guerre mondiale prépare-t-elle le statut de 1946 ?",
+    "explication": "Le ralliement du 2 septembre 1940 est un coup de force des partisans gaullistes, motivé notamment par le rejet des lois d'exception de Vichy, des rivalités de notables et le poids des réseaux anglophones et commerciaux, légitimé ensuite par un plébiscite. Sa commémoration exprime la fierté de l'engagement volontaire (Bataillon du Pacifique : Bir Hakeim en 1942, Italie, Provence) et est reprise par toutes les sensibilités politiques. La guerre ouvre le territoire au monde américain (base de Bora Bora) et fait émerger une génération d'anciens combattants qui revendique l'égalité des droits ; la métropole a une dette morale. Avec Brazzaville (1944) et la Constitution de 1946, les EFO deviennent territoire d'outre-mer avec une assemblée élue. Les résultats chiffrés du plébiscite et la date exacte du scrutin (1er ou 2 septembre) varient selon les sources : les citer avec prudence.",
+    "points_cles": [
+      "Ralliement = coup de force gaulliste légitimé par un plébiscite",
+      "Motifs : rejet des lois de Vichy, rivalités locales, réseaux anglophones",
+      "Engagement du Bataillon du Pacifique (Bir Hakeim 1942)",
+      "Anciens combattants et revendication d'égalité (Pouvanaa)",
+      "Débouché : TOM en 1946",
+      "Prudence sur les chiffres du plébiscite"
+    ],
+    "erreurs_frequentes": [
+      "Présenter le ralliement comme spontané et unanime sans contexte",
+      "Avancer les chiffres du plébiscite comme certains"
+    ],
+    "relances": [
+      "Que se passe-t-il à Bora Bora pendant la guerre ?",
+      "Quel lien faites-vous avec la carrière de Pouvanaa a Oopa ?"
+    ],
+    "sources": [
+      {
+        "titre": "N°12 - 2 septembre 1940 : le ralliement des EFO à la France libre - bibliographie et films documentaires",
+        "url": "https://maisondelaculture.pf/n12-2-septembre-1940-le-ralliement-des-efo-a-la-france-libre-bibliographie-et-films-documentaires",
+        "precision": "présentation du dossier n° 12 (contexte du ralliement)"
+      },
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "parties sur la Seconde Guerre mondiale et 1946"
+      }
+    ],
+    "fiche": "hist-05",
+    "stabilite": "stable",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q016",
+    "theme": "histoire",
+    "sous_theme": "revision-2018",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Qu'a décidé la Cour de révision et de réexamen le 25 octobre 2018 dans l'affaire Pouvanaa a Oopa ?",
+    "propositions": [
+      "Elle a rejeté la requête et confirmé la condamnation de 1959",
+      "Elle a réduit la peine prononcée en 1959",
+      "Elle a annulé l'arrêt de 1959 et déchargé la mémoire de Pouvanaa",
+      "Elle a renvoyé l'affaire devant une nouvelle cour d'assises"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "L'arrêt du 25 octobre 2018 « DIT la requête en révision fondée, ANNULE l'arrêt [...] du 21 octobre 1959 [...] DÉCHARGE sa mémoire » : des faits nouveaux créaient un doute sur sa culpabilité. La requête n'a pas été rejetée, la peine n'a pas été simplement réduite et, Pouvanaa étant décédé en 1977, il n'y a pas eu de renvoi pour un nouveau procès.",
+    "erreurs_frequentes": [
+      "Croire que la révision a été rejetée ou la condamnation confirmée"
+    ],
+    "sources": [
+      {
+        "titre": "Cour de révision et de réexamen, 25 octobre 2018, n° 14 RE1 087 (Pouvanaa a Oopa)",
+        "url": "https://www.dalloz-actualite.fr/document/cour-de-revision-25-oct-2018-n-14-re1-087",
+        "precision": "dispositif de l'arrêt du 25 octobre 2018"
+      }
+    ],
+    "fiche": "hist-06",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q017",
+    "theme": "histoire",
+    "sous_theme": "pouvanaa",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle peine la cour criminelle de Polynésie française prononce-t-elle contre Pouvanaa a Oopa le 21 octobre 1959 ?",
+    "propositions": [
+      "La réclusion criminelle à perpétuité",
+      "8 ans de réclusion criminelle et 15 ans d'interdiction de séjour",
+      "15 ans de réclusion criminelle et 8 ans d'interdiction de séjour",
+      "Une simple peine d'inéligibilité"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Pouvanaa est condamné le 21 octobre 1959 à 8 ans de réclusion criminelle et 15 ans d'interdiction de séjour, après son arrestation du 11 octobre 1958 consécutive aux tentatives d'incendie de Papeete. L'inversion 15/8 est un piège fréquent ; il ne s'agit ni d'une perpétuité ni d'une simple inéligibilité.",
+    "erreurs_frequentes": [
+      "Inverser les durées (8 ans de réclusion / 15 ans d'interdiction de séjour)",
+      "Parler de condamnation pour « sédition »"
+    ],
+    "sources": [
+      {
+        "titre": "Cour de révision et de réexamen, 25 octobre 2018, n° 14 RE1 087 (Pouvanaa a Oopa)",
+        "url": "https://www.dalloz-actualite.fr/document/cour-de-revision-25-oct-2018-n-14-re1-087",
+        "precision": "rappel de la procédure (arrêt du 21 octobre 1959)"
+      }
+    ],
+    "fiche": "hist-06",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "date d'arrestation de Pouvanaa (11/10/1958) non confirmée par S19"
+  },
+  {
+    "id": "hist-q018",
+    "theme": "histoire",
+    "sous_theme": "revision-2018",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : la procédure de révision du procès de Pouvanaa a été engagée en 2014 par la garde des Sceaux, à la demande de l'Assemblée de la Polynésie française.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. En 2014, la garde des Sceaux saisit la commission de révision à la demande de l'Assemblée de la Polynésie française ; la procédure aboutit à l'arrêt d'annulation du 25 octobre 2018.",
+    "sources": [
+      {
+        "titre": "Cour de révision et de réexamen, 25 octobre 2018, n° 14 RE1 087 (Pouvanaa a Oopa)",
+        "url": "https://www.dalloz-actualite.fr/document/cour-de-revision-25-oct-2018-n-14-re1-087",
+        "precision": "rappel de la procédure de révision (saisine de 2014)"
+      }
+    ],
+    "fiche": "hist-06",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q019",
+    "theme": "histoire",
+    "sous_theme": "pouvanaa",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel parti Pouvanaa a Oopa fonde-t-il en 1949, l'année de son élection comme député ?",
+    "propositions": [
+      "Le Tahoeraa Huiraatira",
+      "Le Rassemblement démocratique des populations tahitiennes (RDPT)",
+      "Le Tavini Huiraatira",
+      "Le Here Ai'a"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Pouvanaa fonde le RDPT en novembre 1949 ; le parti obtient 17 des 25 sièges en 1953 et est dissous en 1963. Le Tahoeraa (Flosse) et le Front de libération / Tavini (Temaru) datent de 1977 ; le Here Ai'a est le parti de John Teariki.",
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur Pouvanaa a Oopa et le RDPT"
+      }
+    ],
+    "fiche": "hist-06",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire"
+  },
+  {
+    "id": "hist-q020",
+    "theme": "histoire",
+    "sous_theme": "pouvanaa",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Présentez Pouvanaa a Oopa et expliquez pourquoi il est surnommé « Metua ».",
+    "explication": "Né à Huahine en 1895, ancien combattant de 1918, Pouvanaa a Oopa devient après 1945 la figure majeure de la vie politique : affaire du « Ville d'Amiens » (1947), député (1949), fondateur du RDPT (1949), vice-président du conseil de gouvernement après la loi-cadre Defferre. Il appelle à voter « non » au référendum de 1958, est arrêté le 11 octobre 1958 après des tentatives d'incendie à Papeete et condamné le 21 octobre 1959 à 8 ans de réclusion et 15 ans d'interdiction de séjour. Revenu à Tahiti en 1968, sénateur en 1971, il meurt le 10 janvier 1977. « Metua » (le père) : père de l'autonomie, figure tutélaire revendiquée par tous les partis. En 2018, la Cour de révision annule sa condamnation et décharge sa mémoire.",
+    "points_cles": [
+      "Ancien combattant, revendication d'égalité puis d'autonomie",
+      "Député et fondateur du RDPT (1949)",
+      "Arrestation (1958) et condamnation (1959)",
+      "Retour en 1968, sénateur en 1971, décès en 1977",
+      "Metua = père de l'autonomie, figure consensuelle",
+      "Annulation de la condamnation en 2018"
+    ],
+    "erreurs_frequentes": [
+      "Oublier l'issue de la révision de 2018 (annulation)"
+    ],
+    "relances": [
+      "Quel lien certains font-ils entre sa mise à l'écart et l'implantation du CEP ?",
+      "Quelle était la portée du référendum de 1958 ?"
+    ],
+    "sources": [
+      {
+        "titre": "Cour de révision et de réexamen, 25 octobre 2018, n° 14 RE1 087 (Pouvanaa a Oopa)",
+        "url": "https://www.dalloz-actualite.fr/document/cour-de-revision-25-oct-2018-n-14-re1-087",
+        "precision": "rappel des faits et de la procédure"
+      },
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur Pouvanaa a Oopa"
+      }
+    ],
+    "fiche": "hist-06",
+    "stabilite": "stable",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "biographie reposant pour l'essentiel sur S8 (Wikipédia, fiabilité 5) ; seuls condamnation, décès et révision sont couverts par S19, à confirmer sur source primaire"
+  },
+  {
+    "id": "hist-q021",
+    "theme": "histoire",
+    "sous_theme": "revision-2018",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Quelle est, selon vous, la portée de l'arrêt de révision du 25 octobre 2018 pour la Polynésie française ?",
+    "explication": "Sur le plan juridique, l'arrêt annule la condamnation de 1959 et décharge la mémoire de Pouvanaa : des faits nouveaux (armes possiblement placées à son insu) créent un doute sur sa culpabilité. C'est un rare exemple de révision posthume d'un procès à forte dimension politique. Sur le plan mémoriel, il apporte une réparation symbolique, reconnaît l'irrégularité du procès et contribue à l'apaisement ; il s'inscrit dans un mouvement plus large de reconnaissance (fait nucléaire, discours de 2021). Il nourrit aussi une lecture politique de 1958 : la mise à l'écart de Pouvanaa précède la décision d'implanter le CEP (1962).",
+    "points_cles": [
+      "Annulation et décharge de mémoire (doute sur la culpabilité, faits nouveaux)",
+      "Révision posthume rare",
+      "Initiative de l'Assemblée de la PF (2014)",
+      "Réparation symbolique et apaisement mémoriel",
+      "Mise en perspective avec le CEP et les reconnaissances ultérieures"
+    ],
+    "erreurs_frequentes": [
+      "Affirmer que la révision a établi l'innocence par un nouveau procès"
+    ],
+    "relances": [
+      "Pourquoi a-t-il fallu attendre 2014 pour engager la révision ?",
+      "Connaissez-vous d'autres gestes mémoriels de l'État envers la Polynésie ?"
+    ],
+    "sources": [
+      {
+        "titre": "Cour de révision et de réexamen, 25 octobre 2018, n° 14 RE1 087 (Pouvanaa a Oopa)",
+        "url": "https://www.dalloz-actualite.fr/document/cour-de-revision-25-oct-2018-n-14-re1-087",
+        "precision": "motifs et dispositif de l'arrêt"
+      },
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "décision de créer le CEP (27 juillet 1962)"
+      }
+    ],
+    "fiche": "hist-06",
+    "stabilite": "stable",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q022",
+    "theme": "histoire",
+    "sous_theme": "cep",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Combien d'essais nucléaires la France a-t-elle réalisés en Polynésie française ?",
+    "propositions": [
+      "17",
+      "147",
+      "193",
+      "210"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "193 essais ont eu lieu en Polynésie (1966-1996). 210 est le total des essais français, Sahara compris (17 essais en Algérie) ; 147 correspond aux seuls essais souterrains en Polynésie.",
+    "erreurs_frequentes": [
+      "Donner 210, qui inclut les 17 essais du Sahara"
+    ],
+    "sources": [
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - rappel historique des essais 1960-1996"
+      }
+    ],
+    "fiche": "hist-07",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q023",
+    "theme": "histoire",
+    "sous_theme": "cep",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Comment se répartissent les essais nucléaires réalisés en Polynésie française ?",
+    "propositions": [
+      "46 atmosphériques (1966-1974) puis 147 souterrains (1975-1996)",
+      "147 atmosphériques puis 46 souterrains",
+      "4 atmosphériques puis 13 souterrains",
+      "Uniquement des essais souterrains, de 1966 à 1996"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "46 essais atmosphériques sont réalisés de 1966 (Aldébaran, 2 juillet 1966) à 1974, puis 147 essais souterrains de 1975 à 1996, soit 193. La répartition 4 atmosphériques / 13 souterrains concerne le Sahara (Reggane, In Ekker). Les essais polynésiens n'ont pas été uniquement souterrains.",
+    "erreurs_frequentes": [
+      "Inverser les deux chiffres",
+      "Confondre avec la répartition des essais au Sahara"
+    ],
+    "sources": [
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - rappel historique des essais 1960-1996"
+      }
+    ],
+    "fiche": "hist-07",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q024",
+    "theme": "histoire",
+    "sous_theme": "cep",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Le dernier essai nucléaire français, « Xouthos », a eu lieu :",
+    "propositions": [
+      "le 2 juillet 1966 à Moruroa",
+      "le 27 janvier 1996 à Moruroa",
+      "le 27 janvier 1996 à Fangataufa",
+      "en 1974 à Fangataufa"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Xouthos, dernier essai, a eu lieu le 27 janvier 1996 à Fangataufa. Le 2 juillet 1966 est la date du premier tir en Polynésie (Aldébaran) ; 1974 marque la fin des essais atmosphériques. Le piège classique est de situer le dernier tir à Moruroa.",
+    "erreurs_frequentes": [
+      "Situer le dernier essai à Moruroa"
+    ],
+    "sources": [
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - rappel historique (premier et dernier essai)"
+      }
+    ],
+    "fiche": "hist-07",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q025",
+    "theme": "histoire",
+    "sous_theme": "cep",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : la décision d'implanter le Centre d'expérimentation du Pacifique (CEP) à Moruroa et Fangataufa a été prise par le Conseil de défense le 27 juillet 1962.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Vrai. Le Conseil de défense du 27 juillet 1962 décide la construction du CEP en Polynésie et retient les atolls de Moruroa et Fangataufa (Tuamotu), dans le contexte de l'indépendance de l'Algérie qui met fin aux essais au Sahara. Le premier tir n'intervient qu'en 1966.",
+    "erreurs_frequentes": [
+      "Confondre la date de décision (1962) et celle du premier tir (1966)"
+    ],
+    "sources": [
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - rappel historique (décision du 27 juillet 1962)"
+      }
+    ],
+    "fiche": "hist-07",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q026",
+    "theme": "histoire",
+    "sous_theme": "cep",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Pourquoi la France passe-t-elle des essais atmosphériques aux essais souterrains en 1975, et pourquoi interrompt-elle les essais en 1992 ?",
+    "explication": "Les essais atmosphériques (1966-1974), sous ballon, sur barge ou largués, provoquent des retombées sur des îles habitées et suscitent une forte pression internationale : condamnation par l'Assemblée générale de l'ONU (1972), saisine de la Cour internationale de justice par l'Australie et la Nouvelle-Zélande (1973). La France passe donc aux essais souterrains à partir de 1975 (147 essais jusqu'en 1996). La contestation se poursuit (sabotage du Rainbow Warrior de Greenpeace par la DGSE à Auckland, 10 juillet 1985). En 1992, François Mitterrand décide un moratoire ; une dernière campagne a lieu en 1995-1996 avant l'arrêt définitif.",
+    "points_cles": [
+      "Retombées des tirs atmosphériques",
+      "Pression internationale (ONU 1972, CIJ 1973)",
+      "Passage au souterrain en 1975",
+      "Rainbow Warrior (1985)",
+      "Moratoire de 1992 (Mitterrand), dernière campagne 1995-1996, fin en janvier 1996"
+    ],
+    "erreurs_frequentes": [
+      "Croire que les essais souterrains ont débuté dès 1966"
+    ],
+    "relances": [
+      "Pourquoi la reprise de 1995 a-t-elle suscité des émeutes à Papeete ?",
+      "Quelles îles habitées ont été touchées par des retombées ?"
+    ],
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur le CEP (passage au souterrain, Rainbow Warrior, moratoire)"
+      },
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - chronologie des essais"
+      }
+    ],
+    "fiche": "hist-07",
+    "stabilite": "stable",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "repose sur S8 (Wikipédia, fiabilité 5) pour ONU 1972, CIJ 1973, Rainbow Warrior, moratoire 1992 ; campagne 1995-1996 issue de S22 non vérifiée ; à confirmer sur source primaire"
+  },
+  {
+    "id": "hist-q027",
+    "theme": "histoire",
+    "sous_theme": "economie-nucleaire",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "ouverte",
+    "enonce": "Quel a été l'impact du CEP sur l'économie et la société polynésiennes ?",
+    "explication": "Le CEP provoque un afflux de capitaux et d'emplois (militaires, travaux), une hausse des salaires et des prix et une forte dépendance aux transferts de l'État : on parle d'« économie de rente nucléaire ». La société se transforme : essor du salariat, migration des archipels vers Tahiti (Papeete, Faa'a), urbanisation, déstructuration des économies insulaires. Après 1996, la perte des flux est compensée par le Pacte de progrès et une dotation globale (DGDE, devenue DGA en 2011). Politiquement, le nucléaire structure le clivage autonomistes / indépendantistes. L'économie actuelle, tertiarisée et administrée, en garde la marque.",
+    "points_cles": [
+      "Afflux de capitaux, emplois, hausse des salaires et des prix",
+      "Dépendance aux transferts publics (rente nucléaire)",
+      "Exode des archipels vers Tahiti, urbanisation",
+      "Compensation après 1996 (Pacte de progrès, DGDE puis DGA)",
+      "Clivage politique structuré par le nucléaire"
+    ],
+    "erreurs_frequentes": [
+      "Réduire l'héritage du CEP à la seule dimension sanitaire"
+    ],
+    "relances": [
+      "Quelles séries statistiques permettraient de mesurer cet impact ?",
+      "Qu'est-ce que la DGA ?"
+    ],
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur le CEP et ses conséquences économiques"
+      },
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - contexte historique"
+      }
+    ],
+    "fiche": "hist-07",
+    "stabilite": "stable",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "repose sur S8 (Wikipédia, fiabilité 5) et sur des mécanismes non sourcés de la fiche (DGDE/DGA, Pacte de progrès) ; à confirmer sur source primaire"
+  },
+  {
+    "id": "hist-q028",
+    "theme": "histoire",
+    "sous_theme": "economie-nucleaire",
+    "difficulte": "expert",
+    "niveau": "argumenter",
+    "type": "situation",
+    "enonce": "Votre chef de département à l'ISPF vous demande de concevoir une page de données « Le CEP en chiffres » pour le public. Quels chiffres retenez-vous, comment les sourcez-vous et quels pièges évitez-vous ?",
+    "explication": "Retenir des chiffres issus de sources institutionnelles vérifiées (synthèse du rapport du Sénat 2026) : décision du 27 juillet 1962 ; 193 essais en Polynésie (46 atmosphériques 1966-1974, 147 souterrains 1975-1996) sur 210 au total ; premier tir le 2 juillet 1966 (Aldébaran), dernier le 27 janvier 1996 (Xouthos, Fangataufa). Pièges : confondre 193 et 210, situer le dernier tir à Moruroa, reprendre sans précaution des chiffres non recoupés (nombre de personnes exposées, dates de 1995). Citer la source et sa date pour chaque chiffre, signaler les estimations, et faire relire. Pour l'impact économique, préférer les séries de l'ISPF (emploi, migrations internes) à des affirmations qualitatives.",
+    "points_cles": [
+      "Sources institutionnelles vérifiées et datées",
+      "Chiffres clés : 1962, 193 = 46 + 147, 210 au total, 1966 et 1996",
+      "Pièges : 193/210, Moruroa/Fangataufa",
+      "Signaler les estimations non recoupées",
+      "Relecture et mise à jour (débat parlementaire en cours)"
+    ],
+    "erreurs_frequentes": [
+      "Mélanger chiffres officiels et estimations de presse sans le dire"
+    ],
+    "relances": [
+      "Comment présenteriez-vous un chiffre contesté ?",
+      "Quelles données sanitaires seraient pertinentes et qui les détient ?"
+    ],
+    "sources": [
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - rappel historique des essais 1960-1996"
+      }
+    ],
+    "fiche": "hist-07",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q029",
+    "theme": "histoire",
+    "sous_theme": "loi-morin",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Sur quel principe repose le droit à réparation institué par la loi « Morin » du 5 janvier 2010 ?",
+    "propositions": [
+      "Une faute de l'État qui doit être prouvée par la victime",
+      "Une présomption de causalité sous conditions de lieu, de temps et de pathologie",
+      "Une indemnisation forfaitaire de tous les résidents de Polynésie",
+      "Un mécanisme assurantiel financé par la CPS"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "La loi n° 2010-2 du 5 janvier 2010 institue une présomption de causalité : la victime qui remplit des conditions de lieu, de temps et de pathologie bénéficie d'une présomption, que l'administration peut renverser. Elle n'exige pas la preuve d'une faute, n'indemnise pas forfaitairement tous les résidents, et la CPS n'en est pas le financeur (elle réclame au contraire le remboursement des frais qu'elle a supportés).",
+    "erreurs_frequentes": [
+      "Croire que la victime doit prouver le lien individuel entre son cancer et les essais"
+    ],
+    "sources": [
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - présentation de la loi du 5 janvier 2010"
+      }
+    ],
+    "fiche": "hist-08",
+    "stabilite": "texte-evolutif",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q030",
+    "theme": "histoire",
+    "sous_theme": "civen",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Entre 2010 et 2017, quelle part des demandes d'indemnisation présentées au CIVEN a abouti ?",
+    "propositions": [
+      "Environ 3 %",
+      "Environ 25 %",
+      "Environ 44 %",
+      "Environ 75 %"
+    ],
+    "reponses": [
+      0
+    ],
+    "explication": "Seulement 3 % des 1 216 demandes ont été indemnisées entre 2010 et 2017, en raison du critère du « risque négligeable ». Après sa suppression en 2017, le taux d'indemnisation atteint 44,2 % (d'où le distracteur à 44 %).",
+    "erreurs_frequentes": [
+      "Confondre le taux de 2010-2017 (3 %) et celui d'après 2017 (44,2 %)"
+    ],
+    "sources": [
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - bilan de la loi Morin"
+      }
+    ],
+    "fiche": "hist-08",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q031",
+    "theme": "histoire",
+    "sous_theme": "loi-morin",
+    "difficulte": "difficile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quelle évolution du régime d'indemnisation intervient en 2019 ?",
+    "propositions": [
+      "La création du CIVEN",
+      "L'extension de la zone à l'ensemble du territoire polynésien",
+      "La suppression du critère du « risque négligeable »",
+      "L'introduction d'un critère de dose d'1 millisievert par an"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Le seuil d'1 mSv/an est introduit en 2019 (par la loi de finances pour 2019, votée fin 2018). L'extension à tout le territoire polynésien date de 2013, la suppression du « risque négligeable » de 2017 ; le CIVEN existe depuis la loi de 2010 (AAI depuis 2015).",
+    "erreurs_frequentes": [
+      "Attribuer le seuil d'1 mSv à la loi de 2010"
+    ],
+    "sources": [
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - évolutions de la loi Morin (2013, 2017, 2019)"
+      }
+    ],
+    "fiche": "hist-08",
+    "stabilite": "texte-evolutif",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q032",
+    "theme": "histoire",
+    "sous_theme": "macron-2021",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : dans son discours de Papeete de juillet 2021, Emmanuel Macron a présenté les excuses de la France et demandé pardon aux Polynésiens pour les essais nucléaires.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Le Président a reconnu que « la Nation a une dette à l'égard de la Polynésie française », que l'on ne pouvait pas dire que les essais « étaient propres » et voulu « briser ce silence » (ouverture des archives, renforcement du CIVEN), mais sans pardon ni excuses. C'est la commission d'enquête de l'Assemblée nationale (2025) qui demande que la Nation demande « pardon ».",
+    "erreurs_frequentes": [
+      "Confondre la reconnaissance d'une « dette » (2021) et la demande de pardon (commission d'enquête 2025)"
+    ],
+    "sources": [
+      {
+        "titre": "Discours du Président Emmanuel Macron depuis Papeete",
+        "url": "https://www.elysee.fr/emmanuel-macron/2021/07/28/discours-du-president-emmanuel-macron-depuis-papeete",
+        "precision": "texte du discours"
+      },
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - recommandations de la commission d'enquête"
+      }
+    ],
+    "fiche": "hist-08",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q033",
+    "theme": "histoire",
+    "sous_theme": "ppl-victimes",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Au 30 novembre 2026, où en est la proposition de loi visant à reconnaître les victimes des essais nucléaires et à améliorer leur indemnisation ?",
+    "propositions": [
+      "Elle a été promulguée en janvier 2026",
+      "Elle a été rejetée par le Sénat",
+      "Adoptée par l'Assemblée nationale (29 janvier 2026) puis modifiée par le Sénat (28 mai 2026), elle attend sa deuxième lecture à l'Assemblée, prévue le 1er décembre 2026",
+      "Elle a été déclarée contraire à la Constitution"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Déposée le 2 décembre 2025 (n° 2172), la PPL est adoptée à l'unanimité par l'Assemblée le 29 janvier 2026, puis adoptée avec modifications par le Sénat le 28 mai 2026 ; la deuxième lecture à l'Assemblée est inscrite au 1er décembre 2026. Elle n'est donc ni promulguée, ni rejetée, ni censurée à cette date. À actualiser après le 1er décembre 2026.",
+    "erreurs_frequentes": [
+      "Considérer la loi comme définitivement adoptée",
+      "Dater l'adoption à l'Assemblée du 26 janvier 2026 (date reprise par certains médias)"
+    ],
+    "sources": [
+      {
+        "titre": "Dossier législatif - Reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation (17e législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/victimes_exposition_essais_nucleaires_ameliorer_indemnisation_17e",
+        "precision": "étapes de la procédure législative"
+      },
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - adoption au Sénat"
+      }
+    ],
+    "fiche": "hist-08",
+    "stabilite": "actualite",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q034",
+    "theme": "histoire",
+    "sous_theme": "ppl-victimes",
+    "difficulte": "expert",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Au 30 novembre 2026, parmi ces mesures, lesquelles figurent dans la proposition de loi sur les victimes des essais nucléaires (texte adopté par le Sénat le 28 mai 2026, en attente de 2e lecture à l'Assemblée le 1er décembre 2026) ? (plusieurs réponses)",
+    "propositions": [
+      "Suppression du critère d'1 mSv au profit d'une présomption irréfragable",
+      "Indemnisation des victimes « par ricochet »",
+      "Remboursement par l'État des frais engagés par la Polynésie (CPS)",
+      "Rétablissement du critère du « risque négligeable »"
+    ],
+    "reponses": [
+      0,
+      1,
+      2
+    ],
+    "explication": "La PPL supprime le seuil d'1 mSv au profit d'une présomption irréfragable, ouvre l'indemnisation aux victimes par ricochet et prévoit le remboursement par l'État des frais supportés par la Polynésie (CPS). Le Sénat a ajouté une durée de séjour minimale de 6 mois pendant la période atmosphérique. Le « risque négligeable », supprimé en 2017, n'est pas rétabli. Texte non définitif au 30 novembre 2026.",
+    "erreurs_frequentes": [
+      "Oublier que le texte peut encore évoluer en deuxième lecture"
+    ],
+    "sources": [
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - contenu de la PPL et modifications du Sénat"
+      }
+    ],
+    "fiche": "hist-08",
+    "stabilite": "actualite",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q035",
+    "theme": "histoire",
+    "sous_theme": "loi-morin",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Pourquoi le droit à indemnisation des victimes des essais repose-t-il sur une présomption, et pourquoi le débat porte-t-il sur les moyens de la renverser ?",
+    "explication": "Il est scientifiquement impossible de prouver individuellement le lien entre un cancer et les retombées : la loi de 2010 présume donc la causalité dès lors que des conditions de lieu, de temps et de pathologie sont remplies. Tout dépend alors de la possibilité de renverser la présomption : le critère du « risque négligeable » a abouti à 3 % d'indemnisations (2010-2017) ; supprimé en 2017, il a été remplacé en 2019 par un seuil d'1 mSv/an. La commission d'enquête de 2025 y voit des « verrous budgétaires » ; la PPL de 2025-2026 propose une présomption irréfragable.",
+    "points_cles": [
+      "Impossibilité de la preuve individuelle",
+      "Présomption sous conditions (lieu, temps, pathologie)",
+      "Risque négligeable (3 % de 2010 à 2017), supprimé en 2017",
+      "Seuil d'1 mSv (2019)",
+      "Critique de 2025 et présomption irréfragable proposée"
+    ],
+    "erreurs_frequentes": [
+      "Confondre présomption simple et présomption irréfragable"
+    ],
+    "relances": [
+      "Qu'est-ce qu'une présomption irréfragable ?",
+      "Quel rôle joue le CIVEN ?"
+    ],
+    "sources": [
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - bilan de la loi Morin et contenu de la PPL"
+      }
+    ],
+    "fiche": "hist-08",
+    "stabilite": "texte-evolutif",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q036",
+    "theme": "histoire",
+    "sous_theme": "commission-enquete-2025",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "(Question posée au 30 novembre 2026, avant la 2e lecture de la proposition de loi à l'Assemblée prévue le 1er décembre 2026.) La commission d'enquête de l'Assemblée nationale (2025) appelle à passer « d'une logique de solidarité à une logique de responsabilité ». Qu'en pensez-vous ?",
+    "explication": "Logique de solidarité : l'État indemnise par générosité, sous conditions restrictives (risque négligeable, seuil d'1 mSv). Logique de responsabilité : l'État répare un risque qu'il a imposé, d'où une présomption irréfragable, l'indemnisation des victimes par ricochet, le remboursement des frais supportés par la CPS. La commission (rapport du 10 juin 2025, 45 recommandations) juge la loi Morin insuffisante et demande que la Nation demande pardon. En 2021, le Président avait reconnu une « dette » sans excuses. La PPL qui en découle est adoptée à l'unanimité à l'Assemblée et modifiée au Sénat ; elle n'est pas définitive au 30 novembre 2026. Le candidat doit rester factuel et nuancé (coût estimé ~350 M€ pour le stock et plus de 100 M€ par an).",
+    "points_cles": [
+      "Définir solidarité vs responsabilité",
+      "Rapport du 10 juin 2025, 45 recommandations, demande de pardon",
+      "Dette reconnue en 2021 sans excuses",
+      "Traduction législative : PPL 2025-2026, non définitive",
+      "Enjeux de coût et neutralité du fonctionnaire"
+    ],
+    "erreurs_frequentes": [
+      "Prendre parti de façon militante",
+      "Présenter la PPL comme loi promulguée"
+    ],
+    "relances": [
+      "Quel est le coût estimé de la réforme ?",
+      "Quelles données seraient utiles pour éclairer ce débat ?"
+    ],
+    "sources": [
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - conclusions de la commission d'enquête et contenu de la PPL"
+      },
+      {
+        "titre": "Discours du Président Emmanuel Macron depuis Papeete",
+        "url": "https://www.elysee.fr/emmanuel-macron/2021/07/28/discours-du-president-emmanuel-macron-depuis-papeete",
+        "precision": "texte du discours (« dette »)"
+      },
+      {
+        "titre": "Dossier législatif - Reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation (17e législature)",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/victimes_exposition_essais_nucleaires_ameliorer_indemnisation_17e",
+        "precision": "étapes de la procédure"
+      }
+    ],
+    "fiche": "hist-08",
+    "stabilite": "actualite",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q037",
+    "theme": "histoire",
+    "sous_theme": "macron-2021",
+    "difficulte": "intermediaire",
+    "niveau": "expliquer",
+    "type": "ouverte",
+    "enonce": "Quels sont les principaux messages et engagements du discours d'Emmanuel Macron à Papeete en juillet 2021 ?",
+    "explication": "Reconnaissance : « la Nation a une dette à l'égard de la Polynésie française » ; les essais n'étaient pas « propres » ; volonté de « briser ce silence ». Engagements : ouverture des archives (sauf informations proliférantes), renforcement du CIVEN et démarche d'« aller vers » les victimes dans les archipels, prise en charge de la dépollution. Le Président cite le bilan de l'indemnisation (11 dossiers aboutis à son élection, 186 finalisés sur 416 déposés). Il ne présente ni pardon ni excuses. Le discours est daté du 27 juillet 2021 heure de Papeete, publié le 28 juillet (heure de Paris).",
+    "points_cles": [
+      "« Dette » de la Nation",
+      "Fin du silence, essais pas « propres »",
+      "Archives, CIVEN, aller vers les victimes, dépollution",
+      "Pas de pardon ni d'excuses",
+      "Décalage de date 27/28 juillet (fuseau horaire)"
+    ],
+    "erreurs_frequentes": [
+      "Affirmer que le Président a demandé pardon"
+    ],
+    "relances": [
+      "Qu'a demandé ensuite la commission d'enquête de 2025 ?",
+      "Pourquoi l'ouverture des archives est-elle importante ?"
+    ],
+    "sources": [
+      {
+        "titre": "Discours du Président Emmanuel Macron depuis Papeete",
+        "url": "https://www.elysee.fr/emmanuel-macron/2021/07/28/discours-du-president-emmanuel-macron-depuis-papeete",
+        "precision": "texte du discours"
+      }
+    ],
+    "fiche": "hist-08",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q038",
+    "theme": "histoire",
+    "sous_theme": "memoire",
+    "difficulte": "expert",
+    "niveau": "analyser",
+    "type": "situation",
+    "enonce": "Lors d'une réunion, un élu cite « 108 millions d'euros versés et 1 538 dossiers acceptés » au titre de la loi Morin et demande à l'ISPF de confirmer ces chiffres. Comment procédez-vous ?",
+    "explication": "Identifier la source : ces chiffres (1 538 dossiers acceptés de 2010 à 2025, 108 M€ versés depuis 2010, taux d'indemnisation de 44,2 % après 2017) figurent dans la synthèse du rapport du Sénat n° 640 (2025-2026). Préciser leur période de référence et leur producteur (CIVEN, non l'ISPF), rappeler qu'ils sont susceptibles d'évoluer (dossiers en cours, PPL en deuxième lecture au 1er décembre 2026). Ne pas les « certifier » au nom de l'ISPF s'il n'en est pas producteur : orienter vers la source, citer précisément, et proposer si besoin un éclairage complémentaire à partir des données de l'ISPF.",
+    "points_cles": [
+      "Retrouver la source primaire (synthèse Sénat, données CIVEN)",
+      "Préciser période et producteur",
+      "Ne pas certifier un chiffre produit par un autre organisme",
+      "Signaler l'évolution possible (dossiers, réforme législative)",
+      "Neutralité et rigueur de l'agent public"
+    ],
+    "erreurs_frequentes": [
+      "Confirmer de mémoire sans source",
+      "Mélanger nombre de demandes et nombre de dossiers acceptés"
+    ],
+    "relances": [
+      "Quelle différence entre producteur et diffuseur d'une statistique ?",
+      "Comment réagiriez-vous si le chiffre cité était erroné ?"
+    ],
+    "sources": [
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - bilan chiffré 2010-2025"
+      }
+    ],
+    "fiche": "hist-08",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q039",
+    "theme": "histoire",
+    "sous_theme": "1977",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Que met en place la loi du 12 juillet 1977 en Polynésie française ?",
+    "propositions": [
+      "L'autonomie interne avec un président du gouvernement élu",
+      "L'autonomie de gestion administrative et financière",
+      "Le statut de « pays d'outre-mer »",
+      "La création des communes"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "La loi du 12 juillet 1977 instaure l'autonomie de gestion administrative et financière ; le conseil de gouvernement reste présidé par le haut-commissaire, avec un vice-président élu (Francis Sanford). L'autonomie interne et le président du gouvernement datent de 1984 ; le « pays d'outre-mer » de 2004 ; les communes de la loi du 24 décembre 1971.",
+    "erreurs_frequentes": [
+      "Confondre autonomie de gestion (1977) et autonomie interne (1984)"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport d'information n° 135 (2022-2023) - Rencontre avec les maires d'outre-mer (intervention d'É. Fritch) ; rapports parlementaires sur les statuts",
+        "url": "https://www.senat.fr/rap/r22-135/r22-1357.html",
+        "precision": "rapport d'information - rappel des statuts successifs"
+      },
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur l'évolution statutaire"
+      }
+    ],
+    "fiche": "hist-09",
+    "stabilite": "regle-institutionnelle",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q040",
+    "theme": "histoire",
+    "sous_theme": "1984",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "La loi du 6 septembre 1984 accorde à la Polynésie l'autonomie interne. Qui devient le premier président du gouvernement ?",
+    "propositions": [
+      "Francis Sanford",
+      "Pouvanaa a Oopa",
+      "Gaston Flosse",
+      "Oscar Temaru"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "Gaston Flosse devient le premier président du gouvernement le 14 septembre 1984. Francis Sanford était vice-président du conseil de gouvernement sous le statut de 1977 ; Pouvanaa a été vice-président du conseil de gouvernement en 1957-1958 ; Oscar Temaru n'accède à la présidence qu'en 2004.",
+    "erreurs_frequentes": [
+      "Faire de Sanford le premier président du gouvernement"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport d'information n° 135 (2022-2023) - Rencontre avec les maires d'outre-mer (intervention d'É. Fritch) ; rapports parlementaires sur les statuts",
+        "url": "https://www.senat.fr/rap/r22-135/r22-1357.html",
+        "precision": "rapport d'information - rappel des statuts successifs"
+      },
+      {
+        "titre": "Liste des présidents de la Polynésie française",
+        "url": "https://fr.wikipedia.org/wiki/Liste_des_présidents_de_la_Polynésie_française",
+        "precision": "liste des présidents (1984)"
+      }
+    ],
+    "fiche": "hist-09",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire (S28 ; S25 ne cite pas le titulaire)"
+  },
+  {
+    "id": "hist-q041",
+    "theme": "histoire",
+    "sous_theme": "executif",
+    "difficulte": "difficile",
+    "niveau": "comprendre",
+    "type": "qcm",
+    "enonce": "Quelle succession de titres a porté le chef de l'exécutif local polynésien ?",
+    "propositions": [
+      "Président du gouvernement (1977), vice-président du conseil de gouvernement (1984), président de la Polynésie française (2004)",
+      "Vice-président du conseil de gouvernement (jusqu'en 1984), président du gouvernement (1984-2004), président de la Polynésie française (depuis 2004)",
+      "Président de la Polynésie française (depuis 1984), président du gouvernement (depuis 2004)",
+      "Haut-commissaire (jusqu'en 1996), puis président de la Polynésie française"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Jusqu'en 1984, l'exécutif local est un vice-président du conseil de gouvernement (le conseil étant présidé par le représentant de l'État). Le statut de 1984 crée le président du gouvernement (1984-2004) ; le statut de 2004 crée le président de la Polynésie française. Le haut-commissaire représente l'État et n'est pas le chef de l'exécutif local depuis 1984.",
+    "erreurs_frequentes": [
+      "Parler de « président de la Polynésie française » pour Flosse en 1984"
+    ],
+    "sources": [
+      {
+        "titre": "Président de la Polynésie française",
+        "url": "https://fr.wikipedia.org/wiki/Président_de_la_Polynésie_française",
+        "precision": "article - historique de la fonction"
+      },
+      {
+        "titre": "Rapport d'information n° 135 (2022-2023) - Rencontre avec les maires d'outre-mer (intervention d'É. Fritch) ; rapports parlementaires sur les statuts",
+        "url": "https://www.senat.fr/rap/r22-135/r22-1357.html",
+        "precision": "rapport d'information - rappel des statuts successifs"
+      }
+    ],
+    "fiche": "hist-09",
+    "stabilite": "regle-institutionnelle",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q042",
+    "theme": "histoire",
+    "sous_theme": "statut",
+    "difficulte": "difficile",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Retracez en deux minutes l'évolution statutaire de la Polynésie française depuis 1946.",
+    "explication": "1946 : les EFO deviennent TOM avec une assemblée élue. 1957 : conseil de gouvernement (loi-cadre Defferre) et nom de Polynésie française. 1958 : choix du maintien comme TOM puis recul des compétences locales (ordonnance de décembre 1958). 1977 : autonomie de gestion (vice-président élu, haut-commissaire président du conseil). 1984 : autonomie interne, président du gouvernement (Flosse). 1990 : ajustements. 1996 : autonomie renforcée par loi organique. 2003-2004 : révision constitutionnelle (art. 74) puis loi organique du 27 février 2004 : « pays d'outre-mer » au sein de la République, président de la Polynésie française, lois du pays. 2007 et 2011 : réformes contre l'instabilité. 2019 : reconnaissance de la contribution de la Polynésie à la dissuasion nucléaire. Fil conducteur : transfert progressif de compétences, lié au contexte nucléaire (CEP puis compensation). Certaines références de textes (1990, 2007, 2011, 2019) restent à vérifier sur Légifrance.",
+    "points_cles": [
+      "Jalons : 1946, 1958, 1977, 1984, 1996, 2004",
+      "Montée en puissance de l'exécutif local (vice-président, président du gouvernement, président de la PF)",
+      "2004 : « pays d'outre-mer », mais juridiquement collectivité d'outre-mer de l'art. 74",
+      "Réformes de stabilité 2007 et 2011",
+      "Lien avec le nucléaire (contrepartie, compensation, reconnaissance 2019)"
+    ],
+    "erreurs_frequentes": [
+      "Faire du « pays d'outre-mer » une catégorie juridique distincte",
+      "Confondre la loi de 1990 (ordinaire) et la loi organique de 1996"
+    ],
+    "relances": [
+      "Pourquoi une loi organique est-elle exigée depuis 1992 pour les TOM ?",
+      "Que sont les lois du pays ?"
+    ],
+    "sources": [
+      {
+        "titre": "Rapport d'information n° 135 (2022-2023) - Rencontre avec les maires d'outre-mer (intervention d'É. Fritch) ; rapports parlementaires sur les statuts",
+        "url": "https://www.senat.fr/rap/r22-135/r22-1357.html",
+        "precision": "rapport d'information - rappel des statuts successifs"
+      },
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur l'évolution statutaire"
+      }
+    ],
+    "fiche": "hist-09",
+    "stabilite": "regle-institutionnelle",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q043",
+    "theme": "histoire",
+    "sous_theme": "instabilite",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Combien de gouvernements se sont succédé en Polynésie française entre 2004 et 2013 ?",
+    "propositions": [
+      "4",
+      "7",
+      "13",
+      "21"
+    ],
+    "reponses": [
+      2
+    ],
+    "explication": "13 gouvernements se succèdent entre 2004 et 2013, au gré des motions de défiance et des changements d'alliances (alternance Flosse, Temaru, Tong Sang) ; aucun président n'achève son mandat sur cette période.",
+    "erreurs_frequentes": [
+      "Sous-estimer l'ampleur de l'instabilité"
+    ],
+    "sources": [
+      {
+        "titre": "Président de la Polynésie française",
+        "url": "https://fr.wikipedia.org/wiki/Président_de_la_Polynésie_française",
+        "precision": "article - instabilité 2004-2013"
+      }
+    ],
+    "fiche": "hist-10",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire (S29)"
+  },
+  {
+    "id": "hist-q044",
+    "theme": "histoire",
+    "sous_theme": "fritch",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel parti Édouard Fritch fonde-t-il en février 2016 après avoir quitté le Tahoeraa Huiraatira ?",
+    "propositions": [
+      "Le Tavini Huiraatira",
+      "Le Tapura Huiraatira",
+      "O Porinetia To Tatou Ai'a",
+      "Le Here Ai'a"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Édouard Fritch, président depuis le 12 septembre 2014, rompt avec Gaston Flosse et fonde le Tapura Huiraatira le 20 février 2016 ; il est réélu en 2018 et reste président jusqu'au 12 mai 2023. Le Tavini est le parti indépendantiste d'Oscar Temaru ; O Porinetia To Tatou Ai'a est associé à Gaston Tong Sang ; le Here Ai'a à John Teariki.",
+    "erreurs_frequentes": [
+      "Attribuer à Fritch le Tahoeraa, qu'il a quitté"
+    ],
+    "sources": [
+      {
+        "titre": "Liste des présidents de la Polynésie française",
+        "url": "https://fr.wikipedia.org/wiki/Liste_des_présidents_de_la_Polynésie_française",
+        "precision": "liste des présidents (Édouard Fritch)"
+      },
+      {
+        "titre": "Président de la Polynésie française",
+        "url": "https://fr.wikipedia.org/wiki/Président_de_la_Polynésie_française",
+        "precision": "article - présidence Fritch"
+      }
+    ],
+    "fiche": "hist-10",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire (S28, S29)"
+  },
+  {
+    "id": "hist-q045",
+    "theme": "histoire",
+    "sous_theme": "brotherson",
+    "difficulte": "facile",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Au 30 novembre 2026, la présidence de la Polynésie française est exercée, depuis le 12 mai 2023, par :",
+    "propositions": [
+      "Édouard Fritch (Tapura Huiraatira)",
+      "Oscar Temaru (Tavini Huiraatira)",
+      "Gaston Tong Sang",
+      "Moetai Brotherson (Tavini Huiraatira)"
+    ],
+    "reponses": [
+      3
+    ],
+    "explication": "Moetai Brotherson, ancien député, issu du Tavini Huiraatira, est président depuis le 12 mai 2023, succédant à Édouard Fritch. Oscar Temaru, leader historique du Tavini, a été président à plusieurs reprises entre 2004 et 2013. Information à actualiser avant l'oral.",
+    "erreurs_frequentes": [
+      "Confondre le leader historique du Tavini (Temaru) et l'actuel président"
+    ],
+    "sources": [
+      {
+        "titre": "Liste des présidents de la Polynésie française",
+        "url": "https://fr.wikipedia.org/wiki/Liste_des_présidents_de_la_Polynésie_française",
+        "precision": "liste des présidents (2023)"
+      },
+      {
+        "titre": "Président de la Polynésie française",
+        "url": "https://fr.wikipedia.org/wiki/Président_de_la_Polynésie_française",
+        "precision": "article - président en fonction"
+      }
+    ],
+    "fiche": "hist-10",
+    "stabilite": "actualite",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire (S28, S29 ; S30 presse non vérifiée)"
+  },
+  {
+    "id": "hist-q046",
+    "theme": "histoire",
+    "sous_theme": "instabilite",
+    "difficulte": "expert",
+    "niveau": "connaitre",
+    "type": "vrai_faux",
+    "enonce": "Vrai ou faux : Nuihau Laurey a été élu président de la Polynésie française par l'assemblée en 2014.",
+    "propositions": [
+      "Vrai",
+      "Faux"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Faux. Nuihau Laurey n'a assuré qu'un intérim (5-12 septembre 2014), entre la perte de ses mandats par Gaston Flosse à la suite d'une condamnation définitive et l'élection d'Édouard Fritch le 12 septembre 2014.",
+    "sources": [
+      {
+        "titre": "Liste des présidents de la Polynésie française",
+        "url": "https://fr.wikipedia.org/wiki/Liste_des_présidents_de_la_Polynésie_française",
+        "precision": "liste des présidents (septembre 2014)"
+      }
+    ],
+    "fiche": "hist-10",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire (S28)"
+  },
+  {
+    "id": "hist-q047",
+    "theme": "histoire",
+    "sous_theme": "instabilite",
+    "difficulte": "difficile",
+    "niveau": "analyser",
+    "type": "jury",
+    "enonce": "Comment expliquez-vous l'instabilité gouvernementale qu'a connue la Polynésie entre 2004 et 2013, et comment y a-t-on remédié ?",
+    "explication": "Causes : majorités étroites produites par le mode de scrutin de 2004 (prime majoritaire par sections), fragmentation partisane, ralliements et transfuges, motions de défiance répétées ; alternance Flosse / Temaru / Tong Sang ; 13 gouvernements, aucun président n'achève son mandat. Conséquences : investissements en panne, difficultés face à la crise de 2008. Remèdes : réformes statutaires de 2007 (défiance « constructive ») et 2011 (prime majoritaire, circonscription unique à sections, encadrement de la défiance) ; retour à la stabilité après 2013 (Flosse puis Fritch 2014-2023, Brotherson depuis 2023, avec des tensions au sein de sa majorité en 2026).",
+    "points_cles": [
+      "Mode de scrutin et majorités étroites",
+      "Transfuges et motions de défiance",
+      "13 gouvernements de 2004 à 2013",
+      "Réformes 2007 et 2011",
+      "Stabilisation après 2013",
+      "Conséquences économiques"
+    ],
+    "erreurs_frequentes": [
+      "Attribuer l'instabilité à un seul homme politique"
+    ],
+    "relances": [
+      "Qu'est-ce qu'une motion de défiance « constructive » ?",
+      "La majorité actuelle est-elle stable ?"
+    ],
+    "sources": [
+      {
+        "titre": "Président de la Polynésie française",
+        "url": "https://fr.wikipedia.org/wiki/Président_de_la_Polynésie_française",
+        "precision": "article - instabilité 2004-2013"
+      },
+      {
+        "titre": "Liste des présidents de la Polynésie française",
+        "url": "https://fr.wikipedia.org/wiki/Liste_des_présidents_de_la_Polynésie_française",
+        "precision": "liste des présidents"
+      },
+      {
+        "titre": "Rapport d'information n° 135 (2022-2023) - Rencontre avec les maires d'outre-mer (intervention d'É. Fritch) ; rapports parlementaires sur les statuts",
+        "url": "https://www.senat.fr/rap/r22-135/r22-1357.html",
+        "precision": "rapport d'information - réformes statutaires"
+      }
+    ],
+    "fiche": "hist-10",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q048",
+    "theme": "histoire",
+    "sous_theme": "partis",
+    "difficulte": "intermediaire",
+    "niveau": "comprendre",
+    "type": "ouverte",
+    "enonce": "Quel est le clivage structurant de la vie politique polynésienne depuis les années 1970 ? Illustrez par les grandes figures.",
+    "explication": "Le clivage oppose les autonomistes, favorables à l'autonomie au sein de la République (Gaston Flosse et le Tahoeraa Huiraatira fondé en 1977 ; Édouard Fritch et le Tapura Huiraatira depuis 2016), aux indépendantistes (Oscar Temaru, maire de Faa'a, et le Front de libération de la Polynésie devenu Tavini Huiraatira, fondé en 1977 ; Moetai Brotherson, président depuis 2023). Il est structuré par la question nucléaire (accord et compensations d'un côté, opposition au CEP de l'autre). Avant, Pouvanaa (RDPT, dissous en 1963), puis John Teariki et Francis Sanford incarnent l'autonomisme. Les grandes mairies (Pirae, Faa'a) servent de bases aux leaders.",
+    "points_cles": [
+      "Autonomistes vs indépendantistes",
+      "Flosse / Tahoeraa (1977), Fritch / Tapura (2016)",
+      "Temaru / Tavini (1977), Brotherson (2023)",
+      "Rôle structurant du nucléaire",
+      "Héritage de Pouvanaa, Teariki, Sanford"
+    ],
+    "erreurs_frequentes": [
+      "Classer Pouvanaa parmi les indépendantistes sans nuance"
+    ],
+    "relances": [
+      "Quelle place tient la question de la réinscription à l'ONU dans ce clivage ?"
+    ],
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "parties sur la vie politique contemporaine"
+      },
+      {
+        "titre": "Liste des présidents de la Polynésie française",
+        "url": "https://fr.wikipedia.org/wiki/Liste_des_présidents_de_la_Polynésie_française",
+        "precision": "liste des présidents"
+      }
+    ],
+    "fiche": "hist-10",
+    "stabilite": "actualite",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire (S8, S28)"
+  },
+  {
+    "id": "hist-q049",
+    "theme": "histoire",
+    "sous_theme": "identite",
+    "difficulte": "intermediaire",
+    "niveau": "connaitre",
+    "type": "qcm",
+    "enonce": "Quel événement de 1963 marque l'affirmation d'une institution polynésienne vis-à-vis de la métropole ?",
+    "propositions": [
+      "La création du Tavini Huiraatira",
+      "L'autonomie de l'Église protestante (Église évangélique de Polynésie française)",
+      "La reconnaissance du tahitien comme langue régionale",
+      "La création des communes"
+    ],
+    "reponses": [
+      1
+    ],
+    "explication": "Le 1er septembre 1963, l'Église protestante devient autonome (Église évangélique de Polynésie française, aujourd'hui Église protestante mā'ohi). Le Front de libération de la Polynésie (futur Tavini) date de 1977 ; le tahitien devient langue régionale en 1980 ; les communes sont créées par la loi du 24 décembre 1971.",
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "partie sur l'affirmation identitaire"
+      }
+    ],
+    "fiche": "hist-11",
+    "stabilite": "chiffre-date",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "brouillon",
+    "verification": "source unique de fiabilité 5 (Wikipédia), à confirmer sur source primaire"
+  },
+  {
+    "id": "hist-q050",
+    "theme": "histoire",
+    "sous_theme": "reinscription-2013",
+    "difficulte": "expert",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Que savez-vous de la réinscription de la Polynésie française sur la liste des territoires non autonomes de l'ONU en 2013, et quelle en est la portée ?",
+    "explication": "Par la résolution 67/265 du 17 mai 2013, l'Assemblée générale de l'ONU réaffirme le droit du peuple polynésien à l'autodétermination et réinscrit la Polynésie sur la liste des territoires non autonomes, à la demande des indépendantistes (Tavini), contre l'avis de la France qui ne participe pas aux travaux du comité de décolonisation (C-24) sur ce territoire. Le même jour, Gaston Flosse, hostile à la démarche, est élu président. Portée : aucune modification du statut juridique interne ; tribune internationale (examen annuel par le C-24 et la 4e commission), pression sur l'État (nucléaire, ressources). La France considère qu'il s'agit d'une affaire interne. Contrairement à la Nouvelle-Calédonie, aucun référendum d'autodétermination n'a été organisé. Prudence : le texte de la résolution n'a pas pu être consulté directement par l'équipe documentaire ; seule la date de l'élection de Flosse est vérifiée.",
+    "points_cles": [
+      "Résolution 67/265 du 17 mai 2013 (à vérifier sur le texte)",
+      "Demande indépendantiste, opposition de la France",
+      "Pas d'effet sur le statut interne",
+      "Examen annuel C-24 / 4e commission",
+      "Différence avec la Nouvelle-Calédonie (pas de référendum)",
+      "Neutralité du candidat"
+    ],
+    "erreurs_frequentes": [
+      "Croire que la réinscription change le statut juridique de la Polynésie",
+      "Confondre avec les référendums calédoniens"
+    ],
+    "relances": [
+      "Quelle a été la position de l'assemblée de la Polynésie après mai 2013 ?",
+      "Que prévoit l'article 53 de la Constitution ?"
+    ],
+    "sources": [
+      {
+        "titre": "Résolution A/RES/67/265 « L'autodétermination de la Polynésie française »",
+        "url": "https://digitallibrary.un.org/record/755481",
+        "precision": "résolution A/RES/67/265"
+      },
+      {
+        "titre": "Liste des présidents de la Polynésie française",
+        "url": "https://fr.wikipedia.org/wiki/Liste_des_présidents_de_la_Polynésie_française",
+        "precision": "liste des présidents (17 mai 2013)"
+      }
+    ],
+    "fiche": "hist-11",
+    "stabilite": "texte-evolutif",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  },
+  {
+    "id": "hist-q051",
+    "theme": "histoire",
+    "sous_theme": "chronologie",
+    "difficulte": "intermediaire",
+    "niveau": "argumenter",
+    "type": "jury",
+    "enonce": "Citez cinq dates clés de l'histoire de la Polynésie française et justifiez votre choix.",
+    "explication": "Exemple de sélection argumentée : 1797 (arrivée des missionnaires de la LMS : christianisation, écrit, royaume Pomare) ; 1880 (cession des États Pomare le 29 juin, loi du 30 décembre : annexion) ; 1966 (premier essai au CEP, 2 juillet : bascule économique, sociale et politique ; décision prise le 27 juillet 1962) ; 1984 (autonomie interne, premier président du gouvernement) ; 2018 (annulation de la condamnation de Pouvanaa : réparation mémorielle). Alternatives valables : 1842 (protectorat), 1940 (ralliement à la France libre le 2 septembre), 1946 (TOM), 1996 (dernier essai), 2004 (statut d'autonomie), 2021 (discours sur la « dette »). L'important est de structurer : ruptures (1842, 1880, 1962-1966), conquêtes statutaires (1946, 1984, 2004), réparations (2018, indemnisation des victimes depuis 2010).",
+    "points_cles": [
+      "Dates exactes et événements correctement associés",
+      "Justification de chaque choix",
+      "Structuration : ruptures / conquêtes statutaires / réparations",
+      "Éviter les dates incertaines ou les présenter avec réserve (peuplement, Gambier, nom de 1957)"
+    ],
+    "erreurs_frequentes": [
+      "Confondre 1842 (protectorat), 1880 (annexion) et 1957 (nom « Polynésie française »)",
+      "Confondre président du gouvernement (1984) et président de la Polynésie française (2004)"
+    ],
+    "relances": [
+      "Quelle date choisiriez-vous pour l'histoire économique ?",
+      "Laquelle de ces dates fait encore débat aujourd'hui ?"
+    ],
+    "sources": [
+      {
+        "titre": "Histoire de la Polynésie française (article encyclopédique)",
+        "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_Polynésie_française",
+        "precision": "article (chronologie générale)"
+      },
+      {
+        "titre": "Indemnisation des victimes des essais nucléaires menés entre 1960 et 1996 - synthèse du rapport n° 640 (2025-2026) sur la PPL visant à reconnaître les victimes",
+        "url": "https://www.senat.fr/rap/l25-640/l25-640-syn.pdf",
+        "precision": "synthèse - rappel historique des essais"
+      },
+      {
+        "titre": "Cour de révision et de réexamen, 25 octobre 2018, n° 14 RE1 087 (Pouvanaa a Oopa)",
+        "url": "https://www.dalloz-actualite.fr/document/cour-de-revision-25-oct-2018-n-14-re1-087",
+        "precision": "arrêt du 25 octobre 2018"
+      },
+      {
+        "titre": "Rapport d'information n° 135 (2022-2023) - Rencontre avec les maires d'outre-mer (intervention d'É. Fritch) ; rapports parlementaires sur les statuts",
+        "url": "https://www.senat.fr/rap/r22-135/r22-1357.html",
+        "precision": "rapport d'information - statuts successifs"
+      }
+    ],
+    "fiche": "hist-chrono",
+    "stabilite": "stable",
+    "origine": "creee",
+    "annale_ref": null,
+    "date_verification": "2026-11-30",
+    "statut": "verifiee",
+    "verification": "ok 2026-11-30"
+  }
+]
